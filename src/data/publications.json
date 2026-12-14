@@ -544,7 +544,12 @@
     "authors": "Lee, D., Lee, S., & Shon, S.",
     "title": "Optimization of Truss Structures Using Quantum-Inspired Metaheuristics Algorithms",
     "venue": "International Online Conference on Buildings (IOCBD) 2023",
-    "date": "2023-10"
+    "date": "2023-10",
+    "pdf": "2023-10_IOCBD_Lee_certificate.pdf",
+    "pdfLabel": {
+      "ko": "참가증명서",
+      "en": "Certificate"
+    }
   },
   {
     "type": "ic",

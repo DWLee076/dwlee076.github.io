@@ -44,7 +44,7 @@ const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
         {!p.doi && link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="Link" />}</a>}
-        {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">PDF</a>}
+        {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">{p.pdfLabel ? <T ko={p.pdfLabel.ko} en={p.pdfLabel.en} /> : "PDF"}</a>}
         {data.map((d) => <a class="btn" href={d.doi ? `https://doi.org/${d.doi}` : d.url} target="_blank" rel="noopener">{d.kind === "code" ? "Code" : "Data"}</a>)}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}
       </div>
