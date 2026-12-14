@@ -1,50 +1,152 @@
 [
   {
-    "section": { "ko": "학력", "en": "Education" },
+    "section": {
+      "ko": "학력",
+      "en": "Education"
+    },
     "items": [
-      { "when": "2016.03 – 2022.08", "ko": "공학박사, 한국기술교육대학교 창의융합공학협동과정", "en": "Ph.D., Interdisciplinary Program in Creative Engineering, KOREATECH", "detail": "Thesis: Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures" },
-      { "when": "2014.03 – 2016.02", "ko": "공학석사, 한국기술교육대학교 창의융합공학협동과정", "en": "M.S., Interdisciplinary Program in Creative Engineering, KOREATECH", "detail": "Thesis: Dynamic Buckling Characteristics of the Shell-typed Shallow Truss Structures" },
-      { "when": "2008.03 – 2014.02", "ko": "학사, 한국기술교육대학교 건축공학부", "en": "B.S., School of Architectural Engineering, KOREATECH" }
+      {
+        "when": "2016.03 – 2022.08",
+        "ko": "공학박사, 한국기술교육대학교 창의융합공학협동과정",
+        "en": "Ph.D., Interdisciplinary Program in Creative Engineering, KOREATECH",
+        "detail": "Thesis: Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures"
+      },
+      {
+        "when": "2014.03 – 2016.02",
+        "ko": "공학석사, 한국기술교육대학교 창의융합공학협동과정",
+        "en": "M.S., Interdisciplinary Program in Creative Engineering, KOREATECH",
+        "detail": "Thesis: Dynamic Buckling Characteristics of the Shell-typed Shallow Truss Structures"
+      },
+      {
+        "when": "2008.03 – 2014.02",
+        "ko": "학사, 한국기술교육대학교 건축공학부",
+        "en": "B.S., School of Architectural Engineering, KOREATECH"
+      }
     ]
   },
   {
-    "section": { "ko": "경력", "en": "Experience" },
+    "section": {
+      "ko": "경력",
+      "en": "Experience"
+    },
     "items": [
-      { "when": "2025.10 – 2025.12", "ko": "방문연구원, 도쿄대학교 지진연구소(ERI)", "en": "Visiting Researcher, Earthquake Research Institute (ERI), The University of Tokyo" },
-      { "when": "2025.08 – 2027.05", "ko": "기술이사, 한국공간구조학회", "en": "Technical Director, Korean Association for Spatial Structures" },
-      { "when": "2022.09 – 현재", "ko": "박사후연구원, 한국기술교육대학교 디자인·건축공학부", "en": "Postdoctoral Researcher, School of Industrial Design & Architectural Engineering, KOREATECH" },
-      { "when": "2016.09 – 2022.08", "ko": "시간강사, 한국기술교육대학교 디자인·건축공학부", "en": "Part Time Lecturer, School of Industrial Design & Architectural Engineering, KOREATECH", "detailKo": "건축구조의 이해 및 실습(1학기), 구조설계 및 실습(2학기)", "detail": "Understanding and Practice of Architectural Structure (Spring); Structural Design and Practice (Fall)" }
+      {
+        "when": "2025.10 – 2025.12",
+        "ko": "방문연구원, 도쿄대학교 지진연구소(ERI)",
+        "en": "Visiting Researcher, Earthquake Research Institute (ERI), The University of Tokyo"
+      },
+      {
+        "when": "2025.08 – 2027.05",
+        "ko": "기술이사, 한국공간구조학회",
+        "en": "Technical Director, Korean Association for Spatial Structures"
+      },
+      {
+        "when": "2022.09 – 현재",
+        "ko": "박사후연구원, 한국기술교육대학교 건축공학과",
+        "en": "Postdoctoral Researcher, Department of Architectural Engineering, KOREATECH"
+      },
+      {
+        "when": "2016.09 – 2022.08",
+        "ko": "시간강사, 한국기술교육대학교 디자인·건축공학부",
+        "en": "Part Time Lecturer, School of Industrial Design & Architectural Engineering, KOREATECH",
+        "detailKo": "건축구조의 이해 및 실습(1학기), 구조설계 및 실습(2학기)",
+        "detail": "Understanding and Practice of Architectural Structure (Spring); Structural Design and Practice (Fall)"
+      }
     ]
   },
   {
-    "section": { "ko": "편집 및 학회 활동", "en": "Editorial & Academic Service" },
+    "section": {
+      "ko": "편집 및 학회 활동",
+      "en": "Editorial & Academic Service"
+    },
     "items": [
-      { "when": "~ 2026.11", "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)", "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)" },
-      { "when": "~ 2025.11", "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance", "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance" },
-      { "when": "2025.05", "ko": "좌장, 한국공간구조학회 2025 춘계학술발표대회", "en": "Session Chairman, KASS 2025 Spring Conference", "detail": "Performance-based Optimization Technology" },
-      { "when": "2024.05", "ko": "좌장, 한국공간구조학회 2024 춘계학술발표대회", "en": "Session Chairman, KASS 2024 Spring Conference", "detail": "Steel and Concrete Large Span Technology" }
+      {
+        "when": "~ 2026.11",
+        "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)",
+        "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)"
+      },
+      {
+        "when": "~ 2025.11",
+        "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance",
+        "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance"
+      },
+      {
+        "when": "2025.05",
+        "ko": "좌장, 한국공간구조학회 2025 춘계학술발표대회",
+        "en": "Session Chairman, KASS 2025 Spring Conference",
+        "detail": "Performance-based Optimization Technology"
+      },
+      {
+        "when": "2024.05",
+        "ko": "좌장, 한국공간구조학회 2024 춘계학술발표대회",
+        "en": "Session Chairman, KASS 2024 Spring Conference",
+        "detail": "Steel and Concrete Large Span Technology"
+      }
     ]
   },
   {
-    "section": { "ko": "수상", "en": "Awards" },
+    "section": {
+      "ko": "수상",
+      "en": "Awards"
+    },
     "awards": true,
     "items": []
   },
   {
-    "section": { "ko": "특강", "en": "Outreach — Special Lectures" },
+    "section": {
+      "ko": "특강",
+      "en": "Outreach — Special Lectures"
+    },
     "items": [
-      { "when": "2024.07", "ko": "일신여자고등학교", "en": "Il-shin Girls' High School" },
-      { "when": "2023.12", "ko": "성화중학교", "en": "Sung-hwa Middle School" },
-      { "when": "2023.07", "ko": "일신여자고등학교", "en": "Il-shin Girls' High School" },
-      { "when": "2022.11", "ko": "주성중학교", "en": "Ju-sung Middle School" }
+      {
+        "when": "2024.07",
+        "ko": "일신여자고등학교",
+        "en": "Il-shin Girls' High School"
+      },
+      {
+        "when": "2023.12",
+        "ko": "성화중학교",
+        "en": "Sung-hwa Middle School"
+      },
+      {
+        "when": "2023.07",
+        "ko": "일신여자고등학교",
+        "en": "Il-shin Girls' High School"
+      },
+      {
+        "when": "2022.11",
+        "ko": "주성중학교",
+        "en": "Ju-sung Middle School"
+      }
     ]
   },
   {
-    "section": { "ko": "자격", "en": "Licenses" },
+    "section": {
+      "ko": "자격",
+      "en": "Licenses"
+    },
     "items": [
-      { "when": "2019.04", "ko": "초경량비행장치 조종자", "en": "Pilot of an Ultra Light Vehicle", "detailKo": "한국교통안전공단", "detail": "Korea Transportation Safety Authority" },
-      { "when": "2014.05", "ko": "Steel House Framer", "en": "Steel House Framer", "detailKo": "한국철강협회", "detail": "Korea Iron & Steel Association" },
-      { "when": "2013.08", "ko": "건축기사", "en": "Engineer Architecture", "detailKo": "국토교통부", "detail": "Ministry of Land, Infrastructure and Transport" }
+      {
+        "when": "2019.04",
+        "ko": "초경량비행장치 조종자",
+        "en": "Pilot of an Ultra Light Vehicle",
+        "detailKo": "한국교통안전공단",
+        "detail": "Korea Transportation Safety Authority"
+      },
+      {
+        "when": "2014.05",
+        "ko": "Steel House Framer",
+        "en": "Steel House Framer",
+        "detailKo": "한국철강협회",
+        "detail": "Korea Iron & Steel Association"
+      },
+      {
+        "when": "2013.08",
+        "ko": "건축기사",
+        "en": "Engineer Architecture",
+        "detailKo": "국토교통부",
+        "detail": "Ministry of Land, Infrastructure and Transport"
+      }
     ]
   }
 ]

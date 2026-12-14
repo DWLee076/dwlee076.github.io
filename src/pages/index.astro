@@ -12,7 +12,7 @@ const nameEn = `${site.firstName} ${site.lastName}`;
 ---
 <Base active="about">
   <h1 class="title">
-    {site.nameKo ? <><span class="ko"><b>{site.nameKo}</b></span><span class="en"><b>{site.firstName}</b> {site.lastName}</span></>
+    {site.nameKo ? <><span class="ko"><b>{site.nameKo}</b> <span style="font-size:.5em;color:var(--muted)">{site.firstName} {site.lastName}</span></span><span class="en"><b>{site.firstName}</b> {site.lastName}</span></>
                  : <><b>{site.firstName}</b> {site.lastName}</>}
   </h1>
   <p class="desc"><T ko={site.taglineKo} en={site.tagline} /></p>
@@ -27,7 +27,7 @@ const nameEn = `${site.firstName} ${site.lastName}`;
   </div>
   <div class="ko">{site.bioKo.map((p) => <p>{p}</p>)}</div>
   <div class="en">{site.bio.map((p) => <p>{p}</p>)}</div>
-  <div class="kw">{profile.keywords.map((k) => <span class="tag">{k}</span>)}</div>
+  <div class="kw">{profile.coreKeywords.map((k) => <span class="tag"><T ko={k.ko} en={k.en} /></span>)}</div>
   <div class="clear"></div>
 
   <h2><a href={`${base}/news/`}><T ko="최근 소식" en="news" /></a></h2>

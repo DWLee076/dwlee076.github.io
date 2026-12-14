@@ -11,5 +11,27 @@
     "Seismic design",
     "TMD",
     "Timber"
+  ],
+  "coreKeywords": [
+    {
+      "ko": "구조 최적화",
+      "en": "Structural Optimization"
+    },
+    {
+      "ko": "양자 기반 알고리즘",
+      "en": "Quantum-inspired Algorithms"
+    },
+    {
+      "ko": "인공지능·머신러닝",
+      "en": "AI & Machine Learning"
+    },
+    {
+      "ko": "지진 응답 예측",
+      "en": "Seismic Response Prediction"
+    },
+    {
+      "ko": "목재·강재 하이브리드 구조",
+      "en": "Timber–Steel Hybrid Structures"
+    }
   ]
 }
