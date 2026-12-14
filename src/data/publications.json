@@ -399,7 +399,8 @@
     "venueEn": "Journal of the Architectural Institute of Korea Structure & Construction, 33(9), pp.3-10",
     "doi": "10.5659/JAIK_SC.2017.33.9.3",
     "role": "제1저자",
-    "year": 2017
+    "year": 2017,
+    "pdf": "2017-09_JAIK_Lee.pdf"
   },
   {
     "type": "dj",
@@ -434,42 +435,57 @@
   {
     "type": "tech",
     "year": 2025,
-    "abbr": "KSSC",
+    "date": "2025-10-01",
+    "title": "재료의 역학적 특성을 고려한 목재-강재 하이브리드 트러스 구조의 설계 방법론 소개",
+    "titleEn": "An Introduction to a Design Methodology for Timber-Steel Hybrid Truss Structures Based on the Mechanical Characteristics of the Materials",
     "authors": "Seong, J., & Lee, D.",
-    "title": "An Introduction to a Design Methodology for Timber-Steel Hybrid Truss Structures Based on the Mechanical Characteristics of the Materials",
-    "venue": "Journal of the Korean Society of Steel Construction, 37(5), pp.18-23"
+    "pdf": "2025-10_KSSC_Seong.pdf",
+    "venue": "한국강구조학회지, 37(5), pp.18-23",
+    "venueEn": "Journal of the Korean Society of Steel Construction, 37(5), pp.18-23"
   },
   {
     "type": "tech",
     "year": 2021,
-    "abbr": "KAIS",
-    "authors": "Shon, S., Lee, D., Ha, J. & Lee, S.",
-    "title": "Quantum-bit and Operators of Quantum-inspired Search Algorithm",
-    "venue": "Journal of Korea Academia-Industrial Cooperation Society, 21(4), pp.10-15"
+    "date": "2021-12-01",
+    "title": "양자비트와 양자기반 탐색 알고리즘의 연산자",
+    "titleEn": "Quantum-bit and Operators of Quantum-inspired Search Algorithm",
+    "authors": "Shon, S., Lee, D., Ha, J., & Lee, S.",
+    "pdf": "2021-12_KASS_Shon.pdf",
+    "venue": "한국공간구조학회지, 21(4), pp.10-15",
+    "venueEn": "Journal of Korean Association for Spatial Structures, 21(4), pp.10-15"
   },
   {
     "type": "tech",
     "year": 2016,
-    "abbr": "KASS",
+    "date": "2016-06-01",
+    "title": "얕은 공간트러스 돔의 구조안정성과 설계",
+    "titleEn": "Structural Stability and Design of Shallow Spatial Truss Dome",
     "authors": "Shon, S., Choi, S., Ha, H., Lee, D., & Kwak, E.",
-    "title": "Structural Stability and Design of Shallow Spatial Truss Dome",
-    "venue": "Journal of Korean Association for Spatial Structures, 16(2), pp.4-11"
+    "pdf": "2016-06_KASS_Shon.pdf",
+    "venue": "한국공간구조학회지, 16(2), pp.4-11",
+    "venueEn": "Journal of Korean Association for Spatial Structures, 16(2), pp.4-11"
   },
   {
     "type": "tech",
     "year": 2015,
-    "abbr": "KASS",
+    "date": "2015-12-15",
+    "title": "연성 막 개폐지붕의 구동원리와 기술현황",
+    "titleEn": "Technical Status and Driving Mechanism of Retractable Membrane Roof",
     "authors": "Hwang, K., Shon, S., Lee, D., & Lee, S.",
-    "title": "Technical Status and Driving Mechanism of Retractable Membrane Roof",
-    "venue": "Journal of Korean Association for Spatial Structures, 15(4), pp.18-23"
+    "pdf": "2015-12_KASS_Hwang.pdf",
+    "venue": "한국공간구조학회지, 15(4), pp.18-23",
+    "venueEn": "Journal of Korean Association for Spatial Structures, 15(4), pp.18-23"
   },
   {
     "type": "tech",
     "year": 2015,
-    "abbr": "KASS",
+    "date": "2015-12-01",
+    "title": "강성개폐식 지붕구조물의 개폐유형과 현황",
+    "titleEn": "Technical Status and Classification of Steel Retractable Roof",
     "authors": "Shon, S., Hwang, K., Lee, D., & Lee, S.",
-    "title": "Technical Status and Classification of Steel Retractable Roof",
-    "venue": "Journal of Korean Association for Spatial Structures, 15(4), pp.12-17"
+    "pdf": "2015-12_KASS_Shon.pdf",
+    "venue": "한국공간구조학회지, 15(4), pp.12-17",
+    "venueEn": "Journal of Korean Association for Spatial Structures, 15(4), pp.12-17"
   },
   {
     "type": "ic",
