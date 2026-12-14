@@ -1977,5 +1977,31 @@
     "venue": "대한민국 공개특허 제10-2021-0090771호 (출원 2020.01.10)",
     "venueEn": "KR Patent Application Publication 10-2021-0090771 (filed 2020-01-10)",
     "url": "https://patents.google.com/patent/KR20210090771A/ko"
+  },
+  {
+    "type": "th",
+    "year": 2022,
+    "date": "2022-08",
+    "abbr": "박사학위",
+    "abbrEn": "Ph.D.",
+    "title": "트러스 구조물의 중량 최적화를 위한 양자 전산 기반 Q-HS 알고리즘 개발",
+    "titleEn": "Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures",
+    "authors": "이돈우",
+    "venue": "공학박사 학위논문, 한국기술교육대학교 일반대학원 창의융합공학협동과정 (지도교수: 이승재)",
+    "venueEn": "Ph.D. Dissertation, Interdisciplinary Program in Creative Engineering, KOREATECH (Advisor: Seungjae Lee)",
+    "url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=d15afd9b48061302ffe0bdc3ef48d419"
+  },
+  {
+    "type": "th",
+    "year": 2016,
+    "date": "2016-02",
+    "abbr": "석사학위",
+    "abbrEn": "M.S.",
+    "title": "얕은 쉘형 트러스 구조물의 동적좌굴특성에 관한 연구",
+    "titleEn": "Dynamic Buckling Characteristics of the Shell-typed Shallow Truss Structures",
+    "authors": "이돈우",
+    "venue": "공학석사 학위논문, 한국기술교육대학교 대학원 창의융합공학협동과정 (지도교수: 이승재)",
+    "venueEn": "M.S. Thesis, Interdisciplinary Program in Creative Engineering, KOREATECH (Advisor: Seungjae Lee)",
+    "url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=736acc5d8686c06cffe0bdc3ef48d419"
   }
 ]

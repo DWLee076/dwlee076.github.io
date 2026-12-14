@@ -133,7 +133,7 @@ table.news td.d{width:110px;color:var(--muted);font-weight:400;white-space:nowra
 .pub{display:flex;gap:1rem;padding:.65rem 0}
 .abbr{flex:0 0 112px}
 .abbr span{display:block;text-align:center;font-size:.72rem;font-weight:600;color:#fff;background:var(--accent);border-radius:3px;padding:.2rem .3rem;line-height:1.3}
-.abbr span.c-dom{background:#00369f}.abbr span.c-conf{background:#2a8c4a}.abbr span.c-tech{background:#c77700}.abbr span.c-pat{background:#666}
+.abbr span.c-dom{background:#00369f}.abbr span.c-conf{background:#2a8c4a}.abbr span.c-tech{background:#c77700}.abbr span.c-pat{background:#666}.abbr span.c-th{background:#6b3fa0}
 html[data-theme=dark] .abbr span.c-dom{background:#3b6fd6}
 .pt{font-weight:500}
 .pa{font-size:.92rem}

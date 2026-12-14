@@ -9,19 +9,19 @@ const data = datasets.filter((d) => d.paper && (d.paper === p.doi || d.paper ===
 const TYPES = {
   ij: ["International Journal", ""], dj: ["Domestic Journal", "c-dom"],
   ic: ["International Conference", "c-conf"], dc: ["Domestic Conference", "c-conf"],
-  tech: ["Technical Article", "c-tech"], pat: ["Patent", "c-pat"],
+  tech: ["Technical Article", "c-tech"], pat: ["Patent", "c-pat"], th: ["Thesis", "c-th"],
 };
 const [, cls] = TYPES[p.type];
 const label = names.types[p.type];
 const authors = (p.authors || "").replace(/&/g, "&amp;").replace(/Lee, D\.|이돈우/g, "<b>$&</b>");
 const link = p.doi ? `https://doi.org/${p.doi}` : p.url;
 const pdf = p.pdf ? (p.pdf.startsWith("http") ? p.pdf : `${base}/files/papers/${p.pdf}`) : "";
-const kind = p.type === "pat" ? "patent" : p.type === "ic" || p.type === "dc" ? "inproceedings" : "article";
+const kind = p.type === "th" ? (/^Ph/.test(p.abbrEn || "") ? "phdthesis" : "mastersthesis") : p.type === "pat" ? "patent" : p.type === "ic" || p.type === "dc" ? "inproceedings" : "article";
 const key = ((p.authors || "Lee").split(",")[0] + (p.year || "") + p.title.split(" ")[0]).replace(/[^A-Za-z0-9]/g, "");
 const bib = `@${kind}{${key},
   title  = {${p.titleEn || p.title}},
   author = {${(p.authors || "").replace(/,? &/g, " and")}},
-  ${kind === "inproceedings" ? "booktitle" : "journal"} = {${p.venueEn || p.venue || ""}},
+  ${kind === "inproceedings" ? "booktitle" : kind.endsWith("thesis") ? "school" : "journal"} = {${kind.endsWith("thesis") ? "Korea University of Technology and Education" : p.venueEn || p.venue || ""}},
   year   = {${p.year || ""}}${p.doi ? `,\n  doi    = {${p.doi}}` : ""}
 }`;
 const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(" ").toLowerCase();
@@ -30,7 +30,7 @@ const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(
   <div class="abbr">
     {p.index
       ? <span class={/SCOPUS/.test(p.index) ? "c-scopus" : /KCI/.test(p.index) ? "c-kci" : ""}>{p.index}</span>
-      : <span class={cls}>{p.abbr || <T ko={label.ko} en={label.en} />}</span>}
+      : <span class={cls}>{p.abbr && p.abbrEn ? <T ko={p.abbr} en={p.abbrEn} /> : p.abbr || <T ko={label.ko} en={label.en} />}</span>}
   </div>
   <div style="flex:1;min-width:0">
     <div class="pt">
@@ -43,7 +43,7 @@ const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(
     {(link || pdf || p.year) && (
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
-        {!p.doi && link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="Link" />}</a>}
+        {!p.doi && link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : p.type === "th" ? "RISS" : <T ko="원문" en="Link" />}</a>}
         {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">{p.pdfLabel ? <T ko={p.pdfLabel.ko} en={p.pdfLabel.en} /> : p.type === "pat" ? <T ko="특허공보" en="Gazette" /> : "PDF"}</a>}
         {data.map((d) => <a class="btn" href={d.doi ? `https://doi.org/${d.doi}` : d.url} target="_blank" rel="noopener">{d.kind === "code" ? "Code" : "Data"}</a>)}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}

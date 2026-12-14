@@ -20,6 +20,7 @@
     "ic": { "ko": "국제 학술대회", "en": "International Conference" },
     "dc": { "ko": "국내 학술대회", "en": "Domestic Conference" },
     "tech": { "ko": "기술기사", "en": "Technical Article" },
-    "pat": { "ko": "특허", "en": "Patent" }
+    "pat": { "ko": "특허", "en": "Patent" },
+    "th": { "ko": "학위논문", "en": "Thesis" }
   }
 }
