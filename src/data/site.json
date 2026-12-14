@@ -35,5 +35,8 @@
   "noindex": true,
   "newsInclude": [
     "scie"
+  ],
+  "publicationTypes": [
+    "ij"
   ]
 }

@@ -2,35 +2,40 @@
 import Base from "../layouts/Base.astro";
 import Pub from "../components/Pub.astro";
 import T from "../components/T.astro";
-import pubs from "../data/publications.json";
+import allPubs from "../data/publications.json";
+import site from "../data/site.json";
 
-const count = (types) => pubs.filter((p) => p.year && types.includes(p.type)).length;
+// Which categories are shown is set by "publicationTypes" in site.json (ij, dj, ic, dc, tech, pat).
+// Entries of other types stay in publications.json but are not shown. Unpublished work is never listed.
+const shown = new Set(site.publicationTypes ?? ["ij", "dj", "ic", "dc", "tech", "pat"]);
+const pubs = allPubs.filter((p) => shown.has(p.type) && p.year && !p.status);
+const count = (types) => pubs.filter((p) => types.includes(p.type)).length;
 const stats = [
   ["국제 학술지", "Int'l Journals", count(["ij"])],
   ["국내 학술지", "Domestic Journals", count(["dj"])],
   ["학술대회 발표", "Conference Papers", count(["ic", "dc"])],
   ["기술기사", "Technical Articles", count(["tech"])],
   ["특허", "Patents", count(["pat"])],
-];
-const PENDING = "Under Review / In Preparation";
+].filter(([, , n]) => n > 0);
 const groups = {};
-for (const p of pubs) (groups[p.year || PENDING] ||= []).push(p);
+for (const p of pubs) (groups[p.year] ||= []).push(p);
 for (const g of Object.values(groups)) g.sort((a, b) => (a.type === b.type ? (b.date || "").localeCompare(a.date || "") : 0));
-const keys = Object.keys(groups).sort((a, b) => (a === PENDING ? -1 : b === PENDING ? 1 : +b - +a));
-const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "International Journal"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]];
+const keys = Object.keys(groups).sort((a, b) => +b - +a);
+const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "International Journal"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]]
+  .filter(([k]) => k === "all" || (k === "conf" ? count(["ic", "dc"]) : count([k])) > 0);
 ---
 <Base title="publications" active="publications">
   <h1 class="title"><T ko="연구실적" en="publications" /></h1>
-  <p class="desc"><T ko="학술지 논문, 학술대회 발표, 기술기사, 특허 목록입니다. 본인 이름은 <b>굵은 밑줄</b>로 표시됩니다." en="Journal articles, conference presentations, technical articles and patents. <b>D. Lee</b> is underlined." html /></p>
+  <p class="desc"><T ko="게재된 연구실적 목록입니다. 본인 이름은 <b>굵은 밑줄</b>로 표시됩니다." en="Published research outputs. <b>D. Lee</b> is underlined." html /></p>
   <div class="stats">{stats.map(([ko, en, n]) => <div class="stat"><b>{n}</b><span><T ko={ko} en={en} /></span></div>)}</div>
   <input class="search" id="q" placeholder="제목, 저자, 학술지로 검색 (예: truss, LSTM, Buildings)" data-ph-ko="제목, 저자, 학술지로 검색 (예: truss, LSTM, Buildings)" data-ph-en="Search title, author, journal…  (e.g. truss, LSTM, Buildings)" />
-  <div class="filters" id="filters">
+  <div class="filters" id="filters" hidden={filters.length <= 2}>
     {filters.map(([k, ko, en]) => <button class={`chip${k === "all" ? " on" : ""}`} data-k={k} type="button"><T ko={ko} en={en} /></button>)}
   </div>
   <div id="publist">
     {keys.map((k) => (
       <div class="yeargroup">
-        <div class="pubyear">{k === PENDING ? <T ko="심사 중 · 준비 중" en={PENDING} /> : k}</div>
+        <div class="pubyear">{k}</div>
         {groups[k].map((p) => <Pub p={p} />)}
       </div>
     ))}

@@ -31,8 +31,6 @@ const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
   <div style="flex:1;min-width:0">
     <div class="pt">
       {p.title}
-      {p.status === "submit" && <span class="badge wip"><T ko="심사 중" en="Under Review" /></span>}
-      {p.status === "ing" && <span class="badge wip"><T ko="준비 중" en="In Preparation" /></span>}
       {p.index && <span class="badge">{p.index}</span>}
       {p.award && <span class="badge">🏆 <T ko={Object.values(names.awards).find((a) => a.en === p.award)?.ko || p.award} en={p.award} /></span>}
     </div>
@@ -41,7 +39,7 @@ const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
     {(link || pdf || p.year) && (
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
-        {link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="HTML" />}</a>}
+        {!p.doi && link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="Link" />}</a>}
         {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">PDF</a>}
         {data.map((d) => <a class="btn" href={d.doi ? `https://doi.org/${d.doi}` : d.url} target="_blank" rel="noopener">{d.kind === "code" ? "Code" : "Data"}</a>)}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}
