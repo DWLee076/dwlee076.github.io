@@ -64,6 +64,9 @@ const filters = [["all", "전체", "All"], ["scie", "SCIE", "SCIE"], ["scopus", 
         if (shown) any = true;
       });
       document.getElementById("empty")!.hidden = any;
+      // Number the visible entries, newest = highest
+      const vis = [...document.querySelectorAll<HTMLElement>(".pub")].filter((el) => !el.hidden);
+      vis.forEach((el, i) => (el.querySelector(".pn")!.textContent = `[${vis.length - i}]`));
     }
     document.getElementById("filters")!.addEventListener("click", (e) => {
       const b = (e.target as HTMLElement).closest<HTMLElement>(".chip");
@@ -73,5 +76,6 @@ const filters = [["all", "전체", "All"], ["scie", "SCIE", "SCIE"], ["scopus", 
       apply();
     });
     q.addEventListener("input", apply);
+    apply();
   </script>
 </Base>

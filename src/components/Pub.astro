@@ -27,6 +27,7 @@ const bib = `@${kind}{${key},
 const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(" ").toLowerCase();
 ---
 <div class="pub" data-type={p.type} data-index={p.index || ""} data-search={search}>
+  <div class="pn" aria-hidden="true"></div>
   <div class="abbr">
     {p.index
       ? <span class={/SCOPUS/.test(p.index) ? "c-scopus" : /KCI/.test(p.index) ? "c-kci" : ""}>{p.index}</span>
