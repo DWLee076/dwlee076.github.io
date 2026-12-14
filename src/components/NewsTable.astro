@@ -3,7 +3,7 @@ import T from "./T.astro";
 import { allNews, fmtKo, fmtEn } from "../lib/news";
 const { limit } = Astro.props;
 const KIND = {
-  paper: ["논문", "paper"], conference: ["학회", "talk"], patent: ["특허", "patent"],
+  scie: ["SCIE", "SCIE"], paper: ["논문", "paper"], conference: ["학회", "talk"], patent: ["특허", "patent"],
   award: ["수상", "award"], manual: ["소식", "news"], data: ["데이터", "data"],
 };
 const items = limit ? allNews().slice(0, limit) : allNews();
@@ -11,7 +11,7 @@ const items = limit ? allNews().slice(0, limit) : allNews();
 <table class="news">
   {items.map((n) => (
     <tr>
-      <td class="d"><T ko={fmtKo(n.date)} en={fmtEn(n.date)} /></td>
+      <td class="d" style="width:120px"><T ko={fmtKo(n.date)} en={fmtEn(n.date)} /></td>
       <td><span class="kind"><T ko={KIND[n.kind][0]} en={KIND[n.kind][1]} /></span><T ko={n.ko} en={n.en} html /></td>
     </tr>
   ))}

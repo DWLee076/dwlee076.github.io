@@ -33,7 +33,8 @@
     "title": "Integrated Experimental and Data-Driven Approach to Strength Prediction of Mortars Incorporating Thermally Activated Construction Waste Powder",
     "venue": "International Journal of Concrete Structures and Materials, 20(1), 29",
     "doi": "10.1186/s40069-025-00871-4",
-    "date": "2026-03"
+    "date": "2026-03-13",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -44,7 +45,8 @@
     "venue": "Scientific Reports, 16, 1055",
     "doi": "10.1038/s41598-025-30625-x",
     "selected": true,
-    "date": "2026-01"
+    "date": "2026-01-03",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -54,7 +56,8 @@
     "title": "Efficient Hyperparameter Optimization Using Metaheuristics for Machine Learning in Truss Steel Structure Cross-Section Prediction",
     "venue": "Buildings, 15(15), 2791",
     "doi": "10.3390/buildings15152791",
-    "date": "2025-08"
+    "date": "2025-08-07",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -64,7 +67,8 @@
     "title": "Performance Improvement of Seismic Response Prediction Using the LSTM-PINN Hybrid Method",
     "venue": "Biomimetics, 10(8), 490",
     "doi": "10.3390/biomimetics10080490",
-    "date": "2025-07"
+    "date": "2025-07-24",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -74,7 +78,8 @@
     "title": "Comparative Study on Hyperparameter Tuning for Predicting Concrete Compressive Strength",
     "venue": "Buildings, 15(13), 2173",
     "doi": "10.3390/buildings15132173",
-    "date": "2025-06"
+    "date": "2025-06-22",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -84,7 +89,8 @@
     "title": "The Optimal Cost Design of Reinforced Concrete Beams Using an Artificial Neural Network - The Effectiveness of Cost-Optimized Training Data",
     "venue": "Buildings, 15(9), 1577",
     "doi": "10.3390/buildings15091577",
-    "date": "2025-05"
+    "date": "2025-05-07",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -95,7 +101,8 @@
     "venue": "Journal of Asian Architecture and Building Engineering, 24(6), pp.5435-5450",
     "doi": "10.1080/13467581.2024.2445595",
     "selected": true,
-    "date": "2024-12"
+    "date": "2024-12-23",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -105,7 +112,8 @@
     "title": "Optimal Design of Formulas for a Single Degree of Freedom Tuned Mass Damper Parameter Using a Genetic Algorithm and H2 Norm",
     "venue": "Biomimetics, 9(8), 450",
     "doi": "10.3390/biomimetics9080450",
-    "date": "2024-07"
+    "date": "2024-07-24",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -115,7 +123,8 @@
     "title": "Comparative analysis of cement grade and cement strength as input features for machine learning-based concrete strength prediction",
     "venue": "Case Studies in Construction Materials, 21, e03557",
     "doi": "10.1016/j.cscm.2024.e03557",
-    "date": "2024-12"
+    "date": "2024-12",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -125,7 +134,8 @@
     "title": "Optimal Design of Truss Structures for Sustainable Carbon Emission Reduction in Korean Construction",
     "venue": "Sustainability, 16(14), 5830",
     "doi": "10.3390/su16145830",
-    "date": "2024-07"
+    "date": "2024-07-09",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -134,7 +144,9 @@
     "authors": "Kim, J., Lee, D., & Ubysz, A.",
     "title": "Investigating the Effect of Elevated Temperatures on the Utilization of Demolished Paving Block Powder as Supplementary Cementitious Materials",
     "venue": "Revista de la Construccion, 23(1), pp.151-163",
-    "doi": "10.7764/RDLC.23.1.151"
+    "doi": "10.7764/RDLC.23.1.151",
+    "date": "2024",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -145,7 +157,8 @@
     "venue": "Biomimetics, 9(1), 11",
     "doi": "10.3390/biomimetics9010011",
     "selected": true,
-    "date": "2023-12"
+    "date": "2023-12-27",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -155,7 +168,8 @@
     "title": "Weight Optimization of Discrete Truss Structures Using Quantum-Based HS Algorithm",
     "venue": "Buildings, 13(9), 2132",
     "doi": "10.3390/buildings13092132",
-    "date": "2023-08"
+    "date": "2023-08-22",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -165,7 +179,8 @@
     "title": "Size and Topology Optimization of Truss Structures Using Quantum-Based HS Algorithm",
     "venue": "Buildings, 13(6), 1436",
     "doi": "10.3390/buildings13061436",
-    "date": "2023-05"
+    "date": "2023-05-31",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -175,7 +190,8 @@
     "title": "An Advanced Crow Search Algorithm for Solving Global Optimization Problem",
     "venue": "Applied Sciences, 13(11), 6628",
     "doi": "10.3390/app13116628",
-    "date": "2023-05"
+    "date": "2023-05-30",
+    "index": "SCIE"
   },
   {
     "type": "ij",
@@ -185,7 +201,8 @@
     "title": "Utilization of Different Forms of Demolished Clay Brick and Granite Wastes for Better Performance in Cement Composites",
     "venue": "Buildings, 13(1), 165",
     "doi": "10.3390/buildings13010165",
-    "date": "2023-01"
+    "date": "2023-01-09",
+    "index": "SCIE"
   },
   {
     "type": "dj",

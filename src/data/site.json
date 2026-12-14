@@ -32,5 +32,8 @@
   "addressKo": "충청남도 천안시 동남구 병천면 충절로 1600 (한국기술교육대학교) 2공학관 111호 (우: 31253)",
   "newsSince": 2022,
   "newsOnHome": 6,
-  "noindex": true
+  "noindex": true,
+  "newsInclude": [
+    "scie"
+  ]
 }
