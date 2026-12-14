@@ -27,11 +27,14 @@ const bib = `@${kind}{${key},
 const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
 ---
 <div class="pub" data-type={p.type} data-search={search}>
-  <div class="abbr"><span class={cls}>{p.abbr || <T ko={label.ko} en={label.en} />}</span></div>
+  <div class="abbr">
+    {p.index
+      ? <span class={/SCOPUS/.test(p.index) ? "c-scopus" : /KCI/.test(p.index) ? "c-kci" : ""}>{p.index}</span>
+      : <span class={cls}>{p.abbr || <T ko={label.ko} en={label.en} />}</span>}
+  </div>
   <div style="flex:1;min-width:0">
     <div class="pt">
       {p.title}
-      {p.index && <span class="badge">{p.index}</span>}
       {p.award && <span class="badge">🏆 <T ko={Object.values(names.awards).find((a) => a.en === p.award)?.ko || p.award} en={p.award} /></span>}
     </div>
     {p.authors && <div class="pa" set:html={authors} />}
