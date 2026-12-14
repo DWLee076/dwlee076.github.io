@@ -43,7 +43,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
 
 /* about */
 .profile{float:right;width:250px;margin:0 0 1rem 1.6rem;text-align:center}
-.avatar{width:100%;aspect-ratio:1/1.15;border-radius:6px;background:linear-gradient(135deg,var(--accent-soft),var(--soft));
+.avatar{width:100%;aspect-ratio:3/4;border-radius:6px;background:linear-gradient(135deg,var(--accent-soft),var(--soft));
   display:flex;align-items:center;justify-content:center;font-size:3.4rem;font-weight:200;color:var(--accent);border:1px solid var(--line)}
 .addr{font-size:.82rem;color:var(--muted);margin-top:.6rem;line-height:1.45}
 @media(max-width:720px){.profile{float:none;width:200px;margin:0 auto 1.4rem}}

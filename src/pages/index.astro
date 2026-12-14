@@ -1,13 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import T from "../components/T.astro";
-import Pub from "../components/Pub.astro";
 import NewsTable from "../components/NewsTable.astro";
 import site from "../data/site.json";
 import profile from "../data/profile.json";
-import pubs from "../data/publications.json";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const selected = pubs.filter((p) => p.selected);
 const nameEn = `${site.firstName} ${site.lastName}`;
 ---
 <Base active="about">
@@ -33,9 +30,6 @@ const nameEn = `${site.firstName} ${site.lastName}`;
   <h2><a href={`${base}/news/`}><T ko="최근 소식" en="news" /></a></h2>
   <NewsTable limit={site.newsOnHome} />
   <p style="text-align:right;font-size:.85rem"><a href={`${base}/news/`}><T ko="전체 소식 보기 →" en="All news →" /></a></p>
-
-  <h2><a href={`${base}/publications/`}><T ko="대표 논문" en="selected publications" /></a></h2>
-  {selected.map((p) => <Pub p={p} />)}
 
   <div class="social">
     <a href={`mailto:${site.email}`}>✉ <T ko="이메일" en="Email" /></a>

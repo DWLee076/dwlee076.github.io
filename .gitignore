@@ -5,3 +5,7 @@ mockup/
 .claude/
 .DS_Store
 Thumbs.db
+/*.jpg
+/*.jpeg
+/*.png
+/*.pdf
