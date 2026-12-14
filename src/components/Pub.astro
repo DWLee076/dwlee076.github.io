@@ -13,7 +13,7 @@ const TYPES = {
 };
 const [, cls] = TYPES[p.type];
 const label = names.types[p.type];
-const authors = (p.authors || "").replace(/&/g, "&amp;").replace(/Lee, D\./g, "<b>Lee, D.</b>");
+const authors = (p.authors || "").replace(/&/g, "&amp;").replace(/Lee, D\.|이돈우/g, "<b>$&</b>");
 const link = p.doi ? `https://doi.org/${p.doi}` : p.url;
 const pdf = p.pdf ? (p.pdf.startsWith("http") ? p.pdf : `${base}/files/papers/${p.pdf}`) : "";
 const kind = p.type === "pat" ? "patent" : p.type === "ic" || p.type === "dc" ? "inproceedings" : "article";
@@ -38,13 +38,13 @@ const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(
       {p.award && <span class="badge">🏆 <T ko={Object.values(names.awards).find((a) => a.en === p.award)?.ko || p.award} en={p.award} /></span>}
     </div>
     {p.authors && <div class="pa" set:html={authors} />}
-    {p.venue && <div class="pv">{p.venueEn ? <T ko={p.venue} en={p.venueEn} /> : p.venue}{p.year ? `, ${p.year}` : ""}</div>}
+    {p.venue && <div class="pv">{p.venueEn ? <T ko={p.venue} en={p.venueEn} /> : p.venue}{p.year && p.type !== "pat" ? `, ${p.year}` : ""}</div>}
     {p.titleEn && <div class="pv ko" style="font-style:normal">{p.titleEn}</div>}
     {(link || pdf || p.year) && (
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
         {!p.doi && link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="Link" />}</a>}
-        {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">{p.pdfLabel ? <T ko={p.pdfLabel.ko} en={p.pdfLabel.en} /> : "PDF"}</a>}
+        {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">{p.pdfLabel ? <T ko={p.pdfLabel.ko} en={p.pdfLabel.en} /> : p.type === "pat" ? <T ko="특허공보" en="Gazette" /> : "PDF"}</a>}
         {data.map((d) => <a class="btn" href={d.doi ? `https://doi.org/${d.doi}` : d.url} target="_blank" rel="noopener">{d.kind === "code" ? "Code" : "Data"}</a>)}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}
       </div>
