@@ -1884,5 +1884,98 @@
     "venueEn": "WO 2017/146318 A1 (PCT/KR2016/007836, filed 2016-07-19)",
     "url": "https://patents.google.com/patent/WO2017146318A1/ko",
     "pdf": "2017-08_WO_2017-146318.pdf"
+  },
+  {
+    "type": "pat",
+    "year": 2013,
+    "date": "2013-12",
+    "abbr": "KR 출원",
+    "title": "내,여진 성능이 향상된 건축용 무용접 트러스 구조물",
+    "titleEn": "Building non-welding truss structures",
+    "authors": "이승재, 이돈우",
+    "venue": "대한민국 공개특허 제10-2015-0072142호 (출원 2013.12.19)",
+    "venueEn": "KR Patent Application Publication 10-2015-0072142 (filed 2013-12-19)",
+    "url": "https://patents.google.com/patent/KR20150072142A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "date": "2015-04",
+    "abbr": "KR 출원",
+    "title": "이종의 섬유강화플라스틱으로 보강되는 콘크리트 구조물",
+    "titleEn": "Concrete Structure Reinforced by Different FRP Types",
+    "authors": "이승재, 손수덕, 곽의신, 이돈우",
+    "venue": "대한민국 공개특허 제10-2016-0120115호 (출원 2015.04.07)",
+    "venueEn": "KR Patent Application Publication 10-2016-0120115 (filed 2015-04-07)",
+    "url": "https://patents.google.com/patent/KR20160120115A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "date": "2015-04",
+    "abbr": "KR 출원",
+    "title": "횡변위와 수직변위 제어 및 수직하중 지지성능을 갖는 지진저감용 면진 모듈",
+    "authors": "이승재, 손수덕, 곽의신, 이돈우",
+    "venue": "대한민국 공개특허 제10-2016-0120119호 (출원 2015.04.07)",
+    "venueEn": "KR Patent Application Publication 10-2016-0120119 (filed 2015-04-07)",
+    "url": "https://patents.google.com/patent/KR20160120119A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2016,
+    "date": "2016-02",
+    "abbr": "KR 출원",
+    "title": "링크형 가새 구조물을 이용한 개구부 보강구조 및 이를 이용한 개구부 보강방법",
+    "authors": "이승재, 손수덕, 이돈우, 곽의신, 진상욱, 하현주",
+    "venue": "대한민국 공개특허 제10-2017-0101030호 (출원 2016.02.26)",
+    "venueEn": "KR Patent Application Publication 10-2017-0101030 (filed 2016-02-26)",
+    "url": "https://patents.google.com/patent/KR20170101030A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "date": "2017-11",
+    "abbr": "KR 출원",
+    "title": "연성개폐식 구조물에 적용되는 트롤리",
+    "titleEn": "Trolley for membrane folding structure",
+    "authors": "이승재, 손수덕, 진상욱, 이돈우, 김윤진, 최규철, 황경주, 이유한",
+    "venue": "대한민국 공개특허 제10-2019-0051588호 (출원 2017.11.07)",
+    "venueEn": "KR Patent Application Publication 10-2019-0051588 (filed 2017-11-07)",
+    "url": "https://patents.google.com/patent/KR20190051588A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "date": "2017-12",
+    "abbr": "KR 출원",
+    "title": "외장재 설치를 위한 건축용 바탕철물",
+    "titleEn": "Structural steel frame for building exterior materials installation",
+    "authors": "이승재, 손수덕, 이돈우, 곽의신, 진상욱, 하현주, 최규철",
+    "venue": "대한민국 공개특허 제10-2019-0074139호 (출원 2017.12.19)",
+    "venueEn": "KR Patent Application Publication 10-2019-0074139 (filed 2017-12-19)",
+    "url": "https://patents.google.com/patent/KR20190074139A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2018,
+    "date": "2018-01",
+    "abbr": "KR 출원",
+    "title": "막구조물의 막 장력 모니터링 방법",
+    "authors": "이승재, 손수덕, 진상욱, 곽의신, 이돈우, 하현주, 최서원, 최규철",
+    "venue": "대한민국 공개특허 제10-2019-0088592호 (출원 2018.01.19)",
+    "venueEn": "KR Patent Application Publication 10-2019-0088592 (filed 2018-01-19)",
+    "url": "https://patents.google.com/patent/KR20190088592A/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "date": "2020-01",
+    "abbr": "KR 출원",
+    "title": "독거노인 전용 원격 모니터링 IoT 모듈러 하우스 시스템",
+    "titleEn": "Modular house system using I.o.T. to monitor behavior of the Elderly",
+    "authors": "이승재, 손수덕, 이돈우, 하현주, 서건호, 김병준, 최봉영",
+    "venue": "대한민국 공개특허 제10-2021-0090771호 (출원 2020.01.10)",
+    "venueEn": "KR Patent Application Publication 10-2021-0090771 (filed 2020-01-10)",
+    "url": "https://patents.google.com/patent/KR20210090771A/ko"
   }
 ]
