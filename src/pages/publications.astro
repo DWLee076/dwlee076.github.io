@@ -10,8 +10,10 @@ import site from "../data/site.json";
 const shown = new Set(site.publicationTypes ?? ["ij", "dj", "ic", "dc", "tech", "pat"]);
 const pubs = allPubs.filter((p) => shown.has(p.type) && p.year && !p.status);
 const count = (types) => pubs.filter((p) => types.includes(p.type)).length;
+const countIdx = (re) => pubs.filter((p) => p.type === "ij" && re.test(p.index || "")).length;
 const stats = [
-  ["국제 학술지", "Int'l Journals", count(["ij"])],
+  ["SCIE", "SCIE", countIdx(/SCIE/)],
+  ["SCOPUS", "SCOPUS", countIdx(/^(?!.*SCIE).*SCOPUS/)],
   ["국내 학술지", "Domestic Journals", count(["dj"])],
   ["학술대회 발표", "Conference Papers", count(["ic", "dc"])],
   ["기술기사", "Technical Articles", count(["tech"])],
@@ -21,8 +23,8 @@ const groups = {};
 for (const p of pubs) (groups[p.year] ||= []).push(p);
 for (const g of Object.values(groups)) g.sort((a, b) => (a.type === b.type ? (b.date || "").localeCompare(a.date || "") : 0));
 const keys = Object.keys(groups).sort((a, b) => +b - +a);
-const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "International Journal"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]]
-  .filter(([k]) => k === "all" || (k === "conf" ? count(["ic", "dc"]) : count([k])) > 0);
+const filters = [["all", "전체", "All"], ["scie", "SCIE", "SCIE"], ["scopus", "SCOPUS", "SCOPUS"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]]
+  .filter(([k]) => k === "all" || (k === "conf" ? count(["ic", "dc"]) : k === "scie" ? countIdx(/SCIE/) : k === "scopus" ? countIdx(/^(?!.*SCIE).*SCOPUS/) : count([k])) > 0);
 ---
 <Base title="publications" active="publications">
   <h1 class="title"><T ko="연구실적" en="publications" /></h1>
@@ -45,14 +47,14 @@ const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "Internati
   <script>
     const q = document.getElementById("q") as HTMLInputElement;
     let filt = "all";
-    const match = (t: string) => filt === "all" || t === filt || (filt === "conf" && (t === "ic" || t === "dc"));
+    const match = (t: string, i: string) => filt === "all" || t === filt || (filt === "conf" && (t === "ic" || t === "dc")) || (t === "ij" && (filt === "scie" ? /SCIE/.test(i) : filt === "scopus" && !/SCIE/.test(i) && /SCOPUS/.test(i)));
     function apply() {
       const s = q.value.trim().toLowerCase();
       let any = false;
       document.querySelectorAll<HTMLElement>(".yeargroup").forEach((g) => {
         let shown = 0;
         g.querySelectorAll<HTMLElement>(".pub").forEach((el) => {
-          const ok = match(el.dataset.type!) && (!s || el.dataset.search!.includes(s));
+          const ok = match(el.dataset.type!, el.dataset.index || "") && (!s || el.dataset.search!.includes(s));
           el.hidden = !ok;
           if (ok) shown++;
         });
