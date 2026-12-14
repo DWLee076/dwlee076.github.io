@@ -1,15 +1,36 @@
 [
   {
-    "period": "2023.06 – 현재",
+    "period": "2026.03 – 2031.02",
     "role": "PI",
+    "titleKo": "실시간 구조물 헬스모니터링을 위한 양자 영감 그래프 신경망 기반 물리정보 역문제 해법",
+    "title": "",
+    "program": "세종과학펠로우십",
+    "funding": "NRF, Ministry of Science and ICT",
+    "fundingKo": "한국연구재단 (과학기술정보통신부)"
+  },
+  {
+    "period": "2023.06 – 2026.05",
+    "role": "PI",
+    "titleKo": "트러스 및 돔구조물의 최적 설계를 위한 양자 전산 기반 최적화 알고리즘 개발 및 신경망 구조를 이용한 위상 예측",
     "title": "Development of Quantum-Based Optimization Algorithm for Optimal Design of Truss and Dome Structures and Prediction of Topology Using Neural Network",
+    "program": "학문균형발전지원사업(창의도전)",
     "funding": "National Research Foundation of Korea (NRF), Ministry of Education",
     "fundingKo": "한국연구재단 (교육부)"
   },
   {
-    "period": "2024.05 – 현재",
+    "period": "2026.04 – 2030.12",
     "role": "RA",
+    "titleKo": "200m급 목구조 대공간 건축물 건설 기술 개발",
+    "title": "",
+    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
+    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
+  },
+  {
+    "period": "2024.05 – 2029.04",
+    "role": "RA",
+    "titleKo": "목강 하이브리드 전개형 가변형상 구조물의 형태 및 응력의 최적제어",
     "title": "Optimal Form-finding and Stress Control of Deployable Type Variable-geometry Structures with Timber and Steel Hybrid",
+    "program": "개인기초연구(중견)",
     "funding": "NRF, Ministry of Science and ICT",
     "fundingKo": "한국연구재단 (과학기술정보통신부)"
   },
@@ -35,18 +56,18 @@
     "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
   },
   {
-    "period": "2014.05 – 2017.04",
-    "role": "RA",
-    "title": "Development of Structural System Based on Innovative and Material Saving Steel Panel",
-    "funding": "NRF, Ministry of Science and ICT",
-    "fundingKo": "한국연구재단 (과학기술정보통신부)"
-  },
-  {
     "period": "2015.06 – 2016.05",
     "role": "RA",
     "title": "Development of Earthquake Resistant Performance Guaranteed Non-welded Building Hardware Using Earthquake Energy Absorption Bracket",
     "funding": "Korea Technology and Information Promotion Agency for SMEs",
     "fundingKo": "중소기업기술정보진흥원"
+  },
+  {
+    "period": "2014.05 – 2017.04",
+    "role": "RA",
+    "title": "Development of Structural System Based on Innovative and Material Saving Steel Panel",
+    "funding": "NRF, Ministry of Science and ICT",
+    "fundingKo": "한국연구재단 (과학기술정보통신부)"
   },
   {
     "period": "2012.04 – 2015.02",

@@ -4,6 +4,8 @@ import T from "../components/T.astro";
 import profile from "../data/profile.json";
 import projects from "../data/projects.json";
 const en = (s) => s.replace("현재", "Current");
+const now = new Date().toISOString().slice(0, 7).replace("-", ".");
+const ongoing = (p) => { const e = p.period.split("–")[1]?.trim() || ""; return e === "현재" || e >= now; };
 ---
 <Base title="research" active="research">
   <h1 class="title"><T ko="연구" en="research" /></h1>
@@ -14,8 +16,8 @@ const en = (s) => s.replace("현재", "Current");
   <div class="cv"><ul>
     {projects.map((p) => (
       <li><div class="when"><T ko={p.period} en={en(p.period)} /></div>
-        <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}><T ko={p.role === "PI" ? "연구책임자" : "참여연구원"} en={p.role} /></span>{p.title}
-          <div class="sub"><T ko={p.fundingKo} en={p.funding} /></div></div></li>
+        <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}><T ko={p.role === "PI" ? "연구책임자" : "참여연구원"} en={p.role} /></span><T ko={p.titleKo || p.title} en={p.title || p.titleKo} />{ongoing(p) && <span class="live"><T ko="수행 중" en="Ongoing" /></span>}
+          <div class="sub"><T ko={p.program ? `${p.fundingKo} · ${p.program}` : p.fundingKo} en={p.funding} /></div></div></li>
     ))}
   </ul></div>
 </Base>
