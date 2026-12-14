@@ -1,11 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
-import news from "../data/news.json";
+import T from "../components/T.astro";
+import NewsTable from "../components/NewsTable.astro";
 ---
 <Base title="news" active="news">
-  <h1 class="title">news</h1>
-  <p class="desc">Updates on papers, awards, talks and activities.</p>
-  <table class="news">
-    {news.map((n) => <tr><td class="d">{n.date}</td><td set:html={n.text} /></tr>)}
-  </table>
+  <h1 class="title"><T ko="소식" en="news" /></h1>
+  <p class="desc"><T ko="논문 게재, 수상, 학회 발표, 주요 활동 소식입니다." en="Updates on papers, awards, talks and activities." /></p>
+  <NewsTable />
 </Base>

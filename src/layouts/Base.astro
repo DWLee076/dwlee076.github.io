@@ -1,34 +1,62 @@
 ---
 import "../styles/global.css";
+import T from "../components/T.astro";
 import site from "../data/site.json";
 const { title, active } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const nav = ["about", "news", "publications", "research", "cv", "contact"];
+const nav = [
+  ["about", "소개", "about"],
+  ["news", "소식", "news"],
+  ["publications", "연구실적", "publications"],
+  ["research", "연구", "research"],
+  ["cv", "이력", "cv"],
+  ["contact", "연락처", "contact"],
+];
 const href = (n) => (n === "about" ? `${base}/` : `${base}/${n}/`);
-const updated = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const updated = new Date();
+const updKo = `${updated.getFullYear()}.${String(updated.getMonth() + 1).padStart(2, "0")}.${String(updated.getDate()).padStart(2, "0")}`;
+const updEn = updated.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const nameEn = `${site.firstName} ${site.lastName}`;
+const nameKo = site.nameKo || nameEn;
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title ? `${title} | ${site.firstName} ${site.lastName}` : `${site.firstName} ${site.lastName} | Structural Engineering`}</title>
+  <title>{title ? `${title} | ${nameKo}` : `${nameKo} | Structural Engineering`}</title>
   <meta name="description" content="Donwoo Lee — structural engineering researcher at KOREATECH." />
   {site.noindex && <meta name="robots" content="noindex, nofollow" />}
   <script is:inline>
-    try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+    try {
+      var d = document.documentElement;
+      if (localStorage.getItem("theme") === "dark") d.dataset.theme = "dark";
+      if (localStorage.getItem("lang") === "en") { d.dataset.lang = "en"; d.lang = "en"; }
+    } catch (e) {}
+    function setLang(l) {
+      var d = document.documentElement;
+      if (l === "en") d.dataset.lang = "en"; else delete d.dataset.lang;
+      d.lang = l;
+      try { localStorage.setItem("lang", l); } catch (e) {}
+      document.querySelectorAll("[data-ph-ko]").forEach(function (el) { el.placeholder = el.dataset["ph" + (l === "en" ? "En" : "Ko")]; });
+    }
+    document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.dataset.lang === "en" ? "en" : "ko"); });
   </script>
 </head>
 <body>
   <nav><div class="nav-in">
-    <a class="brand" href={href("about")}><b>{site.firstName}</b> {site.lastName}</a>
+    <a class="brand" href={href("about")}>
+      {site.nameKo ? <><span class="ko"><b>{site.nameKo}</b></span><span class="en"><b>{site.firstName}</b> {site.lastName}</span></>
+                   : <><b>{site.firstName}</b> {site.lastName}</>}
+    </a>
     <button class="burger" aria-label="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links">
-      {nav.map((n) => <a href={href(n)} class={active === n ? "on" : ""}>{n}</a>)}
+      {nav.map(([n, ko, en]) => <a href={href(n)} class={active === n ? "on" : ""}><T ko={ko} en={en} /></a>)}
+      <button class="lang" title="한국어 / English" onclick="setLang(document.documentElement.dataset.lang==='en'?'ko':'en')"><T ko="EN" en="한국어" /></button>
       <button class="theme" title="dark / light" onclick="const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">◐</button>
     </div>
   </div></nav>
   <main><slot /></main>
-  <footer>© {new Date().getFullYear()} {site.firstName} {site.lastName} · Last updated {updated}</footer>
+  <footer>© {updated.getFullYear()} {nameKo} · <T ko={`최종 업데이트 ${updKo}`} en={`Last updated ${updEn}`} /></footer>
 </body>
 </html>

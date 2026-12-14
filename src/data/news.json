@@ -1,34 +1,53 @@
 [
   {
-    "date": "Jan 2026",
-    "text": "Paper on a qubit-based crow search algorithm published in <i>Scientific Reports</i>."
+    "_comment": "Only news that is NOT a publication or award goes here. Papers, conferences, patents and awards appear on the news list automatically.",
+    "date": "2025-12",
+    "ko": "도쿄대학교 지진연구소(ERI) 방문연구를 마쳤습니다 (2025.10–12).",
+    "en": "Completed visiting research at the Earthquake Research Institute (ERI), The University of Tokyo (Oct–Dec 2025)."
   },
   {
-    "date": "Dec 2025",
-    "text": "Completed visiting research at the Earthquake Research Institute (ERI), The University of Tokyo (Oct–Dec 2025)."
+    "date": "2025-10",
+    "ko": "도쿄대학교 지진연구소(ERI)에서 방문연구를 시작했습니다.",
+    "en": "Started visiting research at the Earthquake Research Institute (ERI), The University of Tokyo."
   },
   {
-    "date": "Nov 2025",
-    "text": "Five papers received the <b>Best / Excellent Paper Awards</b> at the KASS 2025 Fall Conference."
+    "date": "2025-08",
+    "ko": "한국공간구조학회 기술이사로 선임되었습니다 (~2027.05).",
+    "en": "Appointed Technical Director of the Korean Association for Spatial Structures (KASS) (until May 2027)."
   },
   {
-    "date": "Aug 2025",
-    "text": "Appointed Technical Director of the Korean Association for Spatial Structures (KASS)."
+    "date": "2025-05",
+    "ko": "한국공간구조학회 2025 춘계학술발표대회 좌장 — <i>Performance-based Optimization Technology</i> 세션",
+    "en": "Session Chairman at the KASS 2025 Spring Conference — <i>Performance-based Optimization Technology</i>."
   },
   {
-    "date": "Jun 2025",
-    "text": "Five presentations at APCS 2025 (Asian Pacific Conference on Shell and Spatial Structures)."
+    "date": "2024-05",
+    "ko": "한국공간구조학회 2024 춘계학술발표대회 좌장 — <i>Steel and Concrete Large Span Technology</i> 세션",
+    "en": "Session Chairman at the KASS 2024 Spring Conference — <i>Steel and Concrete Large Span Technology</i>."
   },
   {
-    "date": "May 2025",
-    "text": "Session Chairman at the KASS 2025 Spring Conference — <i>Performance-based Optimization Technology</i>."
+    "date": "2024-07",
+    "ko": "일신여자고등학교 특강",
+    "en": "Special lecture at Il-shin Girls' High School."
   },
   {
-    "date": "2025",
-    "text": "Guest editor, <i>Buildings</i> Special Issue “Advanced Structural Techniques for Seismic and Wind Resilience” (2nd Edition)."
+    "date": "2023-12",
+    "ko": "성화중학교 특강",
+    "en": "Special lecture at Sung-hwa Middle School."
   },
   {
-    "date": "Apr 2025",
-    "text": "Encouragement Award from the Architectural Institute of Korea (AIK)."
+    "date": "2023-06",
+    "ko": "연구책임자(PI)로 한국연구재단 과제 수행을 시작했습니다 — 양자 기반 최적화 알고리즘을 이용한 트러스·돔 구조 최적설계",
+    "en": "Started an NRF-funded project as Principal Investigator on quantum-based optimization for truss and dome structures."
+  },
+  {
+    "date": "2022-09",
+    "ko": "한국기술교육대학교 박사후연구원으로 임용되었습니다.",
+    "en": "Joined KOREATECH as a Postdoctoral Researcher."
+  },
+  {
+    "date": "2022-08",
+    "ko": "한국기술교육대학교에서 박사학위를 취득했습니다.",
+    "en": "Received a Ph.D. from KOREATECH."
   }
 ]

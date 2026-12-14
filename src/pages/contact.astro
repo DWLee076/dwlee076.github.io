@@ -1,15 +1,18 @@
 ---
 import Base from "../layouts/Base.astro";
+import T from "../components/T.astro";
 import site from "../data/site.json";
 ---
 <Base title="contact" active="contact">
-  <h1 class="title">contact</h1>
-  <p class="desc">If you have any questions, please send me an email.</p>
+  <h1 class="title"><T ko="연락처" en="contact" /></h1>
+  <p class="desc"><T ko="문의사항이 있으시면 이메일로 연락 주세요." en="If you have any questions, please send me an email." /></p>
   <div class="cv"><ul>
-    <li><div class="when">Email</div><div class="what"><a href={`mailto:${site.email}`}>{site.email}</a></div></li>
-    <li><div class="when">Institution</div><div class="what">{site.institution}</div></li>
-    <li><div class="when">Address</div><div class="what">{site.address}<div class="sub">{site.addressKo}</div></div></li>
-    <li><div class="when">Profiles</div><div class="what">
+    <li><div class="when"><T ko="이메일" en="Email" /></div><div class="what"><a href={`mailto:${site.email}`}>{site.email}</a></div></li>
+    <li><div class="when"><T ko="소속" en="Institution" /></div><div class="what"><T ko={site.institutionKo} en={site.institution} /></div></li>
+    <li><div class="when"><T ko="주소" en="Address" /></div><div class="what">
+      <T ko={site.addressKo} en={site.address} />
+      <div class="sub"><T ko={site.address} en={site.addressKo} /></div></div></li>
+    <li><div class="when"><T ko="프로필" en="Profiles" /></div><div class="what">
       <a href={site.scholar} target="_blank" rel="noopener">Google Scholar</a> ·
       <a href={site.orcid} target="_blank" rel="noopener">ORCID {site.orcidId}</a></div></li>
   </ul></div>

@@ -1,157 +1,50 @@
 [
   {
-    "section": "Education",
+    "section": { "ko": "학력", "en": "Education" },
     "items": [
-      {
-        "when": "Mar 2016 – Aug 2022",
-        "what": "Ph.D., Interdisciplinary Program in Creative Engineering, KOREATECH",
-        "detail": "Thesis: Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures"
-      },
-      {
-        "when": "Mar 2014 – Feb 2016",
-        "what": "M.S., Interdisciplinary Program in Creative Engineering, KOREATECH",
-        "detail": "Thesis: Dynamic Buckling Characteristics of the Shell-typed Shallow Truss Structures"
-      },
-      {
-        "when": "Mar 2008 – Feb 2014",
-        "what": "B.S., School of Architectural Engineering, KOREATECH"
-      }
+      { "when": "2016.03 – 2022.08", "ko": "공학박사, 한국기술교육대학교 창의융합공학협동과정", "en": "Ph.D., Interdisciplinary Program in Creative Engineering, KOREATECH", "detail": "Thesis: Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures" },
+      { "when": "2014.03 – 2016.02", "ko": "공학석사, 한국기술교육대학교 창의융합공학협동과정", "en": "M.S., Interdisciplinary Program in Creative Engineering, KOREATECH", "detail": "Thesis: Dynamic Buckling Characteristics of the Shell-typed Shallow Truss Structures" },
+      { "when": "2008.03 – 2014.02", "ko": "학사, 한국기술교육대학교 건축공학부", "en": "B.S., School of Architectural Engineering, KOREATECH" }
     ]
   },
   {
-    "section": "Experience",
+    "section": { "ko": "경력", "en": "Experience" },
     "items": [
-      {
-        "when": "Oct 2025 – Dec 2025",
-        "what": "Visiting Researcher, Earthquake Research Institute (ERI), The University of Tokyo"
-      },
-      {
-        "when": "Aug 2025 – May 2027",
-        "what": "Technical Director, Korean Association for Spatial Structures"
-      },
-      {
-        "when": "Sep 2022 – Current",
-        "what": "Postdoctoral Researcher, School of Industrial Design & Architectural Engineering, KOREATECH"
-      },
-      {
-        "when": "Sep 2016 – Aug 2022",
-        "what": "Part Time Lecturer, School of Industrial Design & Architectural Engineering, KOREATECH",
-        "detail": "Understanding and Practice of Architectural Structure; Structural Design and Practice"
-      }
+      { "when": "2025.10 – 2025.12", "ko": "방문연구원, 도쿄대학교 지진연구소(ERI)", "en": "Visiting Researcher, Earthquake Research Institute (ERI), The University of Tokyo" },
+      { "when": "2025.08 – 2027.05", "ko": "기술이사, 한국공간구조학회", "en": "Technical Director, Korean Association for Spatial Structures" },
+      { "when": "2022.09 – 현재", "ko": "박사후연구원, 한국기술교육대학교 디자인·건축공학부", "en": "Postdoctoral Researcher, School of Industrial Design & Architectural Engineering, KOREATECH" },
+      { "when": "2016.09 – 2022.08", "ko": "시간강사, 한국기술교육대학교 디자인·건축공학부", "en": "Part Time Lecturer, School of Industrial Design & Architectural Engineering, KOREATECH", "detailKo": "건축구조의 이해 및 실습(1학기), 구조설계 및 실습(2학기)", "detail": "Understanding and Practice of Architectural Structure (Spring); Structural Design and Practice (Fall)" }
     ]
   },
   {
-    "section": "Editorial & Academic Service",
+    "section": { "ko": "편집 및 학회 활동", "en": "Editorial & Academic Service" },
     "items": [
-      {
-        "when": "~ Nov 2026",
-        "what": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)"
-      },
-      {
-        "when": "~ Nov 2025",
-        "what": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance"
-      },
-      {
-        "when": "May 2025",
-        "what": "Session Chairman, KASS 2025 Spring Conference",
-        "detail": "Performance-based Optimization Technology"
-      },
-      {
-        "when": "May 2024",
-        "what": "Session Chairman, KASS 2024 Spring Conference",
-        "detail": "Steel and Concrete Large Span Technology"
-      }
+      { "when": "~ 2026.11", "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)", "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance (2nd Edition)" },
+      { "when": "~ 2025.11", "ko": "Editor, <i>Buildings</i> 특별호 — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance", "en": "Editor, <i>Buildings</i> — Advanced Structural Techniques for Seismic and Wind Resilience: Innovations in Safety and Performance" },
+      { "when": "2025.05", "ko": "좌장, 한국공간구조학회 2025 춘계학술발표대회", "en": "Session Chairman, KASS 2025 Spring Conference", "detail": "Performance-based Optimization Technology" },
+      { "when": "2024.05", "ko": "좌장, 한국공간구조학회 2024 춘계학술발표대회", "en": "Session Chairman, KASS 2024 Spring Conference", "detail": "Steel and Concrete Large Span Technology" }
     ]
   },
   {
-    "section": "Awards",
+    "section": { "ko": "수상", "en": "Awards" },
+    "awards": true,
+    "items": []
+  },
+  {
+    "section": { "ko": "특강", "en": "Outreach — Special Lectures" },
     "items": [
-      {
-        "when": "Nov 2025",
-        "what": "Best Paper Award, KASS",
-        "detail": "Derivation of Pareto Optimal Front for Reinforced Concrete Frame Structure Using NSGA-Ⅱ"
-      },
-      {
-        "when": "Nov 2025",
-        "what": "Excellent Paper Award ×4, KASS",
-        "detail": "GNN drift prediction · PS-QDE truss optimization · Embodied carbon truss framework · Physics-informed deep learning"
-      },
-      {
-        "when": "Apr 2025",
-        "what": "Encouragement Award, AIK",
-        "detail": "Study on the Necessity of a Safety Review in Steps Through the Demolition Simulation of Buildings"
-      },
-      {
-        "when": "Mar 2025",
-        "what": "Excellent Paper Award, KASS",
-        "detail": "A Study on the Hyper-parameter Optimization Using Meta-heuristics Algorithm"
-      },
-      {
-        "when": "Feb 2023",
-        "what": "KOREATECH President's Award",
-        "detail": "Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures"
-      },
-      {
-        "when": "Mar 2022",
-        "what": "Excellent Paper Award ×2, KASS",
-        "detail": "Q-HS benchmark convergence · Drone protective cage using carbon materials"
-      },
-      {
-        "when": "Nov 2018",
-        "what": "Excellent Paper Award, KAIS",
-        "detail": "Performance Evaluation Robot for Large Space Membrane Structures with ICT Drones"
-      },
-      {
-        "when": "Mar 2017",
-        "what": "Excellent Paper Award, KASS",
-        "detail": "Horizontal Displacement Following Ability of Welded and Non-welded Building Hardware"
-      },
-      {
-        "when": "Mar 2016",
-        "what": "Excellent Paper Award, KSMI",
-        "detail": "Dynamical Instability and Critical Load of SDOF Space-Structures under the Beating Load"
-      }
+      { "when": "2024.07", "ko": "일신여자고등학교", "en": "Il-shin Girls' High School" },
+      { "when": "2023.12", "ko": "성화중학교", "en": "Sung-hwa Middle School" },
+      { "when": "2023.07", "ko": "일신여자고등학교", "en": "Il-shin Girls' High School" },
+      { "when": "2022.11", "ko": "주성중학교", "en": "Ju-sung Middle School" }
     ]
   },
   {
-    "section": "Outreach — Special Lectures",
+    "section": { "ko": "자격", "en": "Licenses" },
     "items": [
-      {
-        "when": "Jul 2024",
-        "what": "Il-shin Girls' High School"
-      },
-      {
-        "when": "Dec 2023",
-        "what": "Sung-hwa Middle School"
-      },
-      {
-        "when": "Jul 2023",
-        "what": "Il-shin Girls' High School"
-      },
-      {
-        "when": "Nov 2022",
-        "what": "Ju-sung Middle School"
-      }
-    ]
-  },
-  {
-    "section": "Licenses",
-    "items": [
-      {
-        "when": "Apr 2019",
-        "what": "Pilot of an Ultra Light Vehicle",
-        "detail": "Korea Transportation Safety Authority"
-      },
-      {
-        "when": "May 2014",
-        "what": "Steel House Framer",
-        "detail": "Korea Iron & Steel Association"
-      },
-      {
-        "when": "Aug 2013",
-        "what": "Engineer Architecture",
-        "detail": "Ministry of Land, Infrastructure and Transport"
-      }
+      { "when": "2019.04", "ko": "초경량비행장치 조종자", "en": "Pilot of an Ultra Light Vehicle", "detailKo": "한국교통안전공단", "detail": "Korea Transportation Safety Authority" },
+      { "when": "2014.05", "ko": "Steel House Framer", "en": "Steel House Framer", "detailKo": "한국철강협회", "detail": "Korea Iron & Steel Association" },
+      { "when": "2013.08", "ko": "건축기사", "en": "Engineer Architecture", "detailKo": "국토교통부", "detail": "Ministry of Land, Infrastructure and Transport" }
     ]
   }
 ]

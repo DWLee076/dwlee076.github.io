@@ -2,12 +2,15 @@
 // One publication entry. Fields: see src/data/publications.json
 const { p } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+import T from "./T.astro";
+import names from "../data/names.json";
 const TYPES = {
   ij: ["International Journal", ""], dj: ["Domestic Journal", "c-dom"],
   ic: ["International Conference", "c-conf"], dc: ["Domestic Conference", "c-conf"],
   tech: ["Technical Article", "c-tech"], pat: ["Patent", "c-pat"],
 };
-const [label, cls] = TYPES[p.type];
+const [, cls] = TYPES[p.type];
+const label = names.types[p.type];
 const authors = (p.authors || "").replace(/&/g, "&amp;").replace(/Lee, D\./g, "<b>Lee, D.</b>");
 const link = p.doi ? `https://doi.org/${p.doi}` : p.url;
 const pdf = p.pdf ? (p.pdf.startsWith("http") ? p.pdf : `${base}/files/papers/${p.pdf}`) : "";
@@ -22,21 +25,21 @@ const bib = `@${kind}{${key},
 const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
 ---
 <div class="pub" data-type={p.type} data-search={search}>
-  <div class="abbr"><span class={cls}>{p.abbr || label}</span></div>
+  <div class="abbr"><span class={cls}>{p.abbr || <T ko={label.ko} en={label.en} />}</span></div>
   <div style="flex:1;min-width:0">
     <div class="pt">
       {p.title}
-      {p.status === "submit" && <span class="badge wip">Under Review</span>}
-      {p.status === "ing" && <span class="badge wip">In Preparation</span>}
+      {p.status === "submit" && <span class="badge wip"><T ko="심사 중" en="Under Review" /></span>}
+      {p.status === "ing" && <span class="badge wip"><T ko="준비 중" en="In Preparation" /></span>}
       {p.index && <span class="badge">{p.index}</span>}
-      {p.award && <span class="badge">🏆 {p.award}</span>}
+      {p.award && <span class="badge">🏆 <T ko={Object.values(names.awards).find((a) => a.en === p.award)?.ko || p.award} en={p.award} /></span>}
     </div>
     {p.authors && <div class="pa" set:html={authors} />}
     {p.venue && <div class="pv">{p.venue}{p.year ? `, ${p.year}` : ""}</div>}
     {(link || pdf || p.year) && (
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
-        {link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : "HTML"}</a>}
+        {link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="HTML" />}</a>}
         {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">PDF</a>}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}
       </div>

@@ -1,18 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
+import T from "../components/T.astro";
 import profile from "../data/profile.json";
 import projects from "../data/projects.json";
+const en = (s) => s.replace("현재", "Current");
 ---
 <Base title="research" active="research">
-  <h1 class="title">research</h1>
-  <p class="desc">Fields of interest and funded research projects.</p>
-  <h2>fields of interest</h2>
+  <h1 class="title"><T ko="연구" en="research" /></h1>
+  <p class="desc"><T ko="관심 연구 분야와 수행 연구과제입니다." en="Fields of interest and funded research projects." /></p>
+  <h2><T ko="관심 분야" en="fields of interest" /></h2>
   <div class="kw">{profile.keywords.map((k) => <span class="tag">{k}</span>)}</div>
-  <h2>research projects</h2>
+  <h2><T ko="연구과제" en="research projects" /></h2>
   <div class="cv"><ul>
     {projects.map((p) => (
-      <li><div class="when">{p.period}</div>
-        <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}>{p.role}</span>{p.title}<div class="sub">{p.funding}</div></div></li>
+      <li><div class="when"><T ko={p.period} en={en(p.period)} /></div>
+        <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}><T ko={p.role === "PI" ? "연구책임자" : "참여연구원"} en={p.role} /></span>{p.title}
+          <div class="sub"><T ko={p.fundingKo} en={p.funding} /></div></div></li>
     ))}
   </ul></div>
 </Base>

@@ -1,0 +1,15 @@
+[
+  { "date": "2025-11", "org": "KASS", "award": "best", "paper": "Derivation of Pareto Optimal Front for Reinforced Concrete Frame Structure Using NSGA-Ⅱ" },
+  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Maximum Inter-story Drift Prediction of RC Structure Using Graph Neural Networks" },
+  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Study on the Exploration-exploitation Balance in Truss Optimization Based on the PS-QDE Algorithm" },
+  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Development of an Optimization Framework for Embodied Carbon Reduction of Multi-material Truss Structures" },
+  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Nonlinear Structural Response Prediction Using Physics-informed Deep Learning with Dynamic Weights" },
+  { "date": "2025-04", "org": "AIK", "award": "encouragement", "paper": "Study on the Necessity of a Safety Review in Steps Through the Demolition Simulation of Buildings" },
+  { "date": "2025-03", "org": "KASS", "award": "excellent", "paper": "A Study on the Hyper-parameter Optimization Using Meta-heuristics Algorithm" },
+  { "date": "2023-02", "org": "KOREATECH", "award": "president", "paper": "Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures" },
+  { "date": "2022-03", "org": "KASS", "award": "excellent", "paper": "Verification of Convergence Performance of Q-HS Algorithm Using Benchmark Function" },
+  { "date": "2022-03", "org": "KASS", "award": "excellent", "paper": "Design and Structural Analysis of Drone Protective Cage Using Carbon Materials" },
+  { "date": "2018-11", "org": "KAIS", "award": "excellent", "paper": "Development of Performance Evaluation Robot for Large Space Membrane Structures with ICT Drones" },
+  { "date": "2017-03", "org": "KASS", "award": "excellent", "paper": "A Study on Horizontal Displacement Following Ability of Welded and Non-welded Building Hardware" },
+  { "date": "2016-03", "org": "KSMI", "award": "excellent", "paper": "Dynamical Instability and Critical Load of SDOF Space-Structures under the Beating Load" }
+]

@@ -1,18 +1,29 @@
 ---
 import Base from "../layouts/Base.astro";
+import T from "../components/T.astro";
 import site from "../data/site.json";
 import cv from "../data/cv.json";
+import awards from "../data/awards.json";
+import names from "../data/names.json";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const en = (s) => s.replace("현재", "Current");
+const awardItems = awards.map((a) => {
+  const o = names.orgs[a.org] || { ko: a.org, en: a.org };
+  const t = names.awards[a.award];
+  return { when: a.date.replace("-", "."), ko: `${t.ko}, ${o.ko}`, en: `${t.en}, ${o.en}`, detail: a.paper };
+});
 ---
 <Base title="cv" active="cv">
-  <h1 class="title">cv</h1>
-  <p class="desc">Curriculum vitae
+  <h1 class="title"><T ko="이력" en="cv" /></h1>
+  <p class="desc"><T ko="이력서" en="Curriculum vitae" />
     {site.cvPdf && <>&nbsp;<a class="btn" href={`${base}/files/${site.cvPdf}`} target="_blank" rel="noopener">⬇ PDF</a></>}
   </p>
   {cv.map((s) => (
-    <div class="cv"><h3>{s.section}</h3><ul>
-      {s.items.map((i) => (
-        <li><div class="when">{i.when}</div><div class="what"><span set:html={i.what} />{i.detail && <div class="sub">{i.detail}</div>}</div></li>
+    <div class="cv"><h3><T ko={s.section.ko} en={s.section.en} /></h3><ul>
+      {(s.awards ? awardItems : s.items).map((i) => (
+        <li><div class="when"><T ko={i.when} en={en(i.when)} /></div>
+          <div class="what"><T ko={i.ko} en={i.en} html />
+            {(i.detail || i.detailKo) && <div class="sub"><T ko={i.detailKo || i.detail} en={i.detail || i.detailKo} /></div>}</div></li>
       ))}
     </ul></div>
   ))}

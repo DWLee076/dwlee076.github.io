@@ -1,56 +1,65 @@
 [
   {
-    "period": "Jun 2023 – Current",
+    "period": "2023.06 – 현재",
     "role": "PI",
     "title": "Development of Quantum-Based Optimization Algorithm for Optimal Design of Truss and Dome Structures and Prediction of Topology Using Neural Network",
-    "funding": "National Research Foundation of Korea (NRF), Ministry of Education"
+    "funding": "National Research Foundation of Korea (NRF), Ministry of Education",
+    "fundingKo": "한국연구재단 (교육부)"
   },
   {
-    "period": "May 2024 – Current",
+    "period": "2024.05 – 현재",
     "role": "RA",
     "title": "Optimal Form-finding and Stress Control of Deployable Type Variable-geometry Structures with Timber and Steel Hybrid",
-    "funding": "NRF, Ministry of Science and ICT"
+    "funding": "NRF, Ministry of Science and ICT",
+    "fundingKo": "한국연구재단 (과학기술정보통신부)"
   },
   {
-    "period": "Sep 2023 – Aug 2024",
+    "period": "2023.09 – 2024.08",
     "role": "RA",
     "title": "Development Planning of 200m-scale Wooden Large space Structure Building Technology",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport"
+    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
+    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
   },
   {
-    "period": "May 2019 – Feb 2024",
+    "period": "2019.05 – 2024.02",
     "role": "RA",
     "title": "Optimal Driving System and Displacement Control Techniques for Open/Deploy Hybrid Space Structures",
-    "funding": "NRF, Ministry of Science and ICT"
+    "funding": "NRF, Ministry of Science and ICT",
+    "fundingKo": "한국연구재단 (과학기술정보통신부)"
   },
   {
-    "period": "Jul 2015 – Dec 2022",
+    "period": "2015.07 – 2022.12",
     "role": "RA",
     "title": "Development of Drive System and Construction Technology",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport"
+    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
+    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
   },
   {
-    "period": "May 2014 – Apr 2017",
+    "period": "2014.05 – 2017.04",
     "role": "RA",
     "title": "Development of Structural System Based on Innovative and Material Saving Steel Panel",
-    "funding": "NRF, Ministry of Science and ICT"
+    "funding": "NRF, Ministry of Science and ICT",
+    "fundingKo": "한국연구재단 (과학기술정보통신부)"
   },
   {
-    "period": "Jun 2015 – May 2016",
+    "period": "2015.06 – 2016.05",
     "role": "RA",
     "title": "Development of Earthquake Resistant Performance Guaranteed Non-welded Building Hardware Using Earthquake Energy Absorption Bracket",
-    "funding": "Korea Technology and Information Promotion Agency for SMEs"
+    "funding": "Korea Technology and Information Promotion Agency for SMEs",
+    "fundingKo": "중소기업기술정보진흥원"
   },
   {
-    "period": "Apr 2012 – Feb 2015",
+    "period": "2012.04 – 2015.02",
     "role": "RA",
     "title": "Development of Solar Panel Optimal Arrangement Program for Maximizing Solar Power Efficiency of Freeform Structures",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport"
+    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
+    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
   },
   {
-    "period": "Apr 2012 – Feb 2015",
+    "period": "2012.04 – 2015.02",
     "role": "RA",
     "title": "Development of Damper System for Construction Using Curved Corrugated Steel Plate",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport"
+    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
+    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
   }
 ]

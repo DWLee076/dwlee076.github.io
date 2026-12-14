@@ -1,39 +1,40 @@
 ---
 import Base from "../layouts/Base.astro";
 import Pub from "../components/Pub.astro";
+import T from "../components/T.astro";
 import pubs from "../data/publications.json";
 
 const count = (types) => pubs.filter((p) => p.year && types.includes(p.type)).length;
 const stats = [
-  ["Int'l Journals", count(["ij"])],
-  ["Domestic Journals", count(["dj"])],
-  ["Conference Papers", count(["ic", "dc"])],
-  ["Technical Articles", count(["tech"])],
-  ["Patents", count(["pat"])],
+  ["국제 학술지", "Int'l Journals", count(["ij"])],
+  ["국내 학술지", "Domestic Journals", count(["dj"])],
+  ["학술대회 발표", "Conference Papers", count(["ic", "dc"])],
+  ["기술기사", "Technical Articles", count(["tech"])],
+  ["특허", "Patents", count(["pat"])],
 ];
 const PENDING = "Under Review / In Preparation";
 const groups = {};
 for (const p of pubs) (groups[p.year || PENDING] ||= []).push(p);
 const keys = Object.keys(groups).sort((a, b) => (a === PENDING ? -1 : b === PENDING ? 1 : +b - +a));
-const filters = [["all", "All"], ["ij", "International Journal"], ["dj", "Domestic Journal"], ["conf", "Conference"], ["tech", "Technical Article"], ["pat", "Patent"]];
+const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "International Journal"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]];
 ---
 <Base title="publications" active="publications">
-  <h1 class="title">publications</h1>
-  <p class="desc">Journal articles, conference presentations, technical articles and patents. <b>D. Lee</b> is underlined.</p>
-  <div class="stats">{stats.map(([l, n]) => <div class="stat"><b>{n}</b><span>{l}</span></div>)}</div>
-  <input class="search" id="q" placeholder="Search title, author, journal…  (e.g. truss, LSTM, Buildings)" />
+  <h1 class="title"><T ko="연구실적" en="publications" /></h1>
+  <p class="desc"><T ko="학술지 논문, 학술대회 발표, 기술기사, 특허 목록입니다. 본인 이름은 <b>굵은 밑줄</b>로 표시됩니다." en="Journal articles, conference presentations, technical articles and patents. <b>D. Lee</b> is underlined." html /></p>
+  <div class="stats">{stats.map(([ko, en, n]) => <div class="stat"><b>{n}</b><span><T ko={ko} en={en} /></span></div>)}</div>
+  <input class="search" id="q" placeholder="제목, 저자, 학술지로 검색 (예: truss, LSTM, Buildings)" data-ph-ko="제목, 저자, 학술지로 검색 (예: truss, LSTM, Buildings)" data-ph-en="Search title, author, journal…  (e.g. truss, LSTM, Buildings)" />
   <div class="filters" id="filters">
-    {filters.map(([k, l]) => <button class={`chip${k === "all" ? " on" : ""}`} data-k={k} type="button">{l}</button>)}
+    {filters.map(([k, ko, en]) => <button class={`chip${k === "all" ? " on" : ""}`} data-k={k} type="button"><T ko={ko} en={en} /></button>)}
   </div>
   <div id="publist">
     {keys.map((k) => (
       <div class="yeargroup">
-        <div class="pubyear">{k}</div>
+        <div class="pubyear">{k === PENDING ? <T ko="심사 중 · 준비 중" en={PENDING} /> : k}</div>
         {groups[k].map((p) => <Pub p={p} />)}
       </div>
     ))}
   </div>
-  <p class="desc" id="empty" hidden>No results.</p>
+  <p class="desc" id="empty" hidden><T ko="검색 결과가 없습니다." en="No results." /></p>
 
   <script>
     const q = document.getElementById("q") as HTMLInputElement;

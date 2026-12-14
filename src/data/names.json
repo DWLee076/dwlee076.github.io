@@ -1,0 +1,25 @@
+{
+  "_comment": "Korean/English names used across the site (organizations, award types, publication types).",
+  "orgs": {
+    "KASS": { "ko": "한국공간구조학회", "en": "Korean Association for Spatial Structures (KASS)" },
+    "AIK": { "ko": "대한건축학회", "en": "Architectural Institute of Korea (AIK)" },
+    "KAIS": { "ko": "한국산학기술학회", "en": "Korea Academia-Industrial Cooperation Society (KAIS)" },
+    "KSMI": { "ko": "한국구조물진단유지관리공학회", "en": "Korea Institute for Structural Maintenance and Inspection (KSMI)" },
+    "KSNVE": { "ko": "한국소음진동공학회", "en": "Korean Society for Noise and Vibration Engineering (KSNVE)" },
+    "KOREATECH": { "ko": "한국기술교육대학교", "en": "KOREATECH" }
+  },
+  "awards": {
+    "best": { "ko": "최우수논문상", "en": "Best Paper Award" },
+    "excellent": { "ko": "우수논문상", "en": "Excellent Paper Award" },
+    "encouragement": { "ko": "장려상", "en": "Encouragement Award" },
+    "president": { "ko": "총장상", "en": "President's Award" }
+  },
+  "types": {
+    "ij": { "ko": "국제 학술지", "en": "International Journal" },
+    "dj": { "ko": "국내 학술지", "en": "Domestic Journal" },
+    "ic": { "ko": "국제 학술대회", "en": "International Conference" },
+    "dc": { "ko": "국내 학술대회", "en": "Domestic Conference" },
+    "tech": { "ko": "기술기사", "en": "Technical Article" },
+    "pat": { "ko": "특허", "en": "Patent" }
+  }
+}

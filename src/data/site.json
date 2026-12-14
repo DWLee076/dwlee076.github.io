@@ -1,16 +1,30 @@
 {
+  "nameKo": "",
   "firstName": "Donwoo",
   "lastName": "Lee",
+  "taglineKo": "박사후연구원 · 건축구조공학 · 한국기술교육대학교",
   "tagline": "Postdoctoral Researcher · Structural Engineering · KOREATECH",
+  "bioKo": [
+    "구조공학에 다양한 기술을 융합하는 연구자입니다. 현재 한국기술교육대학교 디자인·건축공학부 박사후연구원으로 재직 중이며, 한국공간구조학회 기술이사로 활동하고 있습니다.",
+    "양자 기반 및 메타휴리스틱 알고리즘을 이용한 구조 최적화, 머신러닝과 물리정보 기반 딥러닝(PINN)을 활용한 지진 응답 예측, 그리고 목재·강재 하이브리드 및 대공간 구조물의 설계를 연구하고 있습니다."
+  ],
+  "bio": [
+    "Donwoo Lee is a future fusion researcher incorporating various technologies with structural engineering. He is a Postdoctoral Researcher at the School of Industrial Design & Architectural Engineering, Korea University of Technology & Education (KOREATECH), and serves as Technical Director of the Korean Association for Spatial Structures (KASS).",
+    "His research focuses on structural optimization using quantum-based and meta-heuristic algorithms, machine-learning and physics-informed prediction of seismic responses, and the design of timber, steel and large-span spatial structures."
+  ],
   "email": "lov1004ely@koreatech.ac.kr",
   "scholar": "https://scholar.google.co.kr/citations?user=jzcJgFcAAAAJ&hl=en",
   "orcid": "https://orcid.org/0000-0002-9962-4539",
   "orcidId": "0000-0002-9962-4539",
   "photo": "",
   "cvPdf": "",
+  "institutionKo": "한국기술교육대학교 디자인·건축공학부",
   "institution": "Design & Architecture Engineering, Korea University of Technology & Education (KOREATECH), South Korea",
+  "addressShortKo": ["한국기술교육대학교 2공학관 111호", "충남 천안시 동남구 병천면", "충절로 1600"],
   "addressShort": ["Room 111, 2nd Engineering Bldg.", "KOREATECH, 1600 Chungjeol-ro,", "Cheonan-si, Chungcheongnam-do, Korea"],
   "address": "111, 2-Engineering building, 1600, Chungjeol-ro, Byeongcheon-myeon, Dongnam-gu, Cheonan-si, Chungcheongnam-do, South Korea",
   "addressKo": "충청남도 천안시 동남구 병천면 충절로 1600 (한국기술교육대학교) 2공학관 111호 (우: 31253)",
+  "newsSince": 2022,
+  "newsOnHome": 6,
   "noindex": true
 }

@@ -103,3 +103,10 @@ footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color
 .social{display:flex;gap:1rem;justify-content:center;margin:2rem 0 .4rem;font-size:.95rem}
 [hidden]{display:none!important}
 img.avatar{display:block}
+/* language: Korean default, English via toggle */
+html:not([data-lang=en]) .en{display:none!important}
+html[data-lang=en] .ko{display:none!important}
+html:not([data-lang=en]) body{word-break:keep-all}
+.lang{background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;color:var(--text);font-size:.78rem;padding:.05rem .45rem;font-family:inherit}
+.lang:hover{border-color:var(--accent);color:var(--accent)}
+.news .kind{font-size:.68rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 .35rem;margin-right:.35rem;white-space:nowrap}

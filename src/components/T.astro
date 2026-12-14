@@ -1,0 +1,8 @@
+---
+// Bilingual text. Korean is the default; English shows when the EN toggle is on.
+// <T ko="소개" en="about" />   — add `html` to render the strings as HTML.
+const { ko, en, html = false, as: Tag = "span" } = Astro.props;
+---
+{html
+  ? <><Tag class="ko" set:html={ko} /><Tag class="en" set:html={en ?? ko} /></>
+  : <><Tag class="ko">{ko}</Tag><Tag class="en">{en ?? ko}</Tag></>}
