@@ -15,6 +15,7 @@ const stats = [
 const PENDING = "Under Review / In Preparation";
 const groups = {};
 for (const p of pubs) (groups[p.year || PENDING] ||= []).push(p);
+for (const g of Object.values(groups)) g.sort((a, b) => (a.type === b.type ? (b.date || "").localeCompare(a.date || "") : 0));
 const keys = Object.keys(groups).sort((a, b) => (a === PENDING ? -1 : b === PENDING ? 1 : +b - +a));
 const filters = [["all", "전체", "All"], ["ij", "국제 학술지", "International Journal"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]];
 ---

@@ -1,13 +1,62 @@
 [
   {
     "type": "ij",
-    "status": "submit",
-    "title": "Seismic Response Prediction of Reinforced Concrete Frames Using Graph Neural Networks with Physical Interpretability"
+    "year": 2026,
+    "date": "2026-09-21",
+    "abbr": "IJCSM",
+    "index": "SCIE",
+    "authors": "Kim, J., Lee, D., & Bajare, D.",
+    "title": "Discrepancies Between Reported and Actual Predictive Performance of Machine-Learning Models for Concrete Compressive Strength: A Validation Study Using Experimental Data",
+    "venue": "International Journal of Concrete Structures and Materials, 20(1), 88",
+    "doi": "10.1186/s40069-026-00965-7",
+    "pdf": "2026-09_IJCSM_Kim.pdf"
   },
   {
     "type": "ij",
-    "status": "submit",
-    "title": "Practical Multi-Objective Optimal Design of 3D Reinforced Concrete Moment Frames Using NSGA-II"
+    "year": 2026,
+    "date": "2026-06-11",
+    "abbr": "Sci. Rep.",
+    "index": "SCIE",
+    "authors": "Kim, J., Bajare, D., & Lee, D.",
+    "title": "Featurization strategies of supplementary cementitious materials for enhancing interpretability and precision in machine learning based concrete strength prediction",
+    "venue": "Scientific Reports, 16, 26757",
+    "doi": "10.1038/s41598-026-57522-1",
+    "pdf": "2026-06_SciRep_Kim.pdf"
+  },
+  {
+    "type": "ij",
+    "year": 2026,
+    "date": "2026-05-22",
+    "abbr": "CACAIE",
+    "index": "SCIE",
+    "authors": "Lee, D., & Lee, S.",
+    "title": "Parameterized quantum circuit-enhanced graph neural networks for seismic damage prediction: Advantages under data-scarce and noisy conditions",
+    "venue": "Computer-Aided Civil and Infrastructure Engineering, 49, 100101",
+    "doi": "10.1016/j.cacaie.2026.100101",
+    "pdf": "2026-05_CACAIE_Lee.pdf"
+  },
+  {
+    "type": "ij",
+    "title": "Seismic response prediction of reinforced concrete frames using graph neural networks with physical interpretability",
+    "year": 2026,
+    "date": "2026-06-27",
+    "abbr": "Structures",
+    "index": "SCIE",
+    "authors": "Lee, D., Lee, S., & Kusunoki, K.",
+    "venue": "Structures, 90, 112487",
+    "doi": "10.1016/j.istruc.2026.112487",
+    "pdf": "2026-06_Structures_Lee.pdf"
+  },
+  {
+    "type": "ij",
+    "title": "Practical multi-objective optimal design of 3D reinforced concrete moment frames using NSGA-II",
+    "year": 2026,
+    "date": "2026-07",
+    "abbr": "SEM",
+    "index": "SCIE",
+    "authors": "So, J., Lee, S., Kusunoki, K., & Lee, D.",
+    "venue": "Structural Engineering and Mechanics, 99(2), pp.287-311",
+    "doi": "10.12989/sem.2026.99.2.287"
   },
   {
     "type": "ij",
@@ -21,9 +70,11 @@
     "index": "SCOPUS",
     "authors": "Lee, D., & Lee, S.",
     "title": "Spatially-Adaptive Calibration for Reliable Uncertainty Quantification in Seismic Response Prediction of RC Frames",
-    "venue": "Civil Engineering Journal",
-    "url": "https://www.civilejournal.org/index.php/cej/article/view/6822",
-    "selected": true
+    "venue": "Civil Engineering Journal, 12(4), pp.1281-1295",
+    "selected": true,
+    "date": "2026-04-01",
+    "doi": "10.28991/CEJ-2026-012-04-02",
+    "pdf": "2026-04_CivEngJ_Lee.pdf"
   },
   {
     "type": "ij",
@@ -34,7 +85,8 @@
     "venue": "International Journal of Concrete Structures and Materials, 20(1), 29",
     "doi": "10.1186/s40069-025-00871-4",
     "date": "2026-03-13",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2026-03_IJCSM_Kim.pdf"
   },
   {
     "type": "ij",
@@ -46,7 +98,8 @@
     "doi": "10.1038/s41598-025-30625-x",
     "selected": true,
     "date": "2026-01-03",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2026-01_SciRep_Lee.pdf"
   },
   {
     "type": "ij",
@@ -57,7 +110,8 @@
     "venue": "Buildings, 15(15), 2791",
     "doi": "10.3390/buildings15152791",
     "date": "2025-08-07",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2025-08_Buildings_Lee.pdf"
   },
   {
     "type": "ij",
@@ -68,7 +122,8 @@
     "venue": "Biomimetics, 10(8), 490",
     "doi": "10.3390/biomimetics10080490",
     "date": "2025-07-24",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2025-07_Biomimetics_Kim.pdf"
   },
   {
     "type": "ij",
@@ -79,7 +134,8 @@
     "venue": "Buildings, 15(13), 2173",
     "doi": "10.3390/buildings15132173",
     "date": "2025-06-22",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2025-06_Buildings_Kim.pdf"
   },
   {
     "type": "ij",
@@ -90,7 +146,8 @@
     "venue": "Buildings, 15(9), 1577",
     "doi": "10.3390/buildings15091577",
     "date": "2025-05-07",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2025-05_Buildings_So.pdf"
   },
   {
     "type": "ij",
@@ -102,7 +159,8 @@
     "doi": "10.1080/13467581.2024.2445595",
     "selected": true,
     "date": "2024-12-23",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2024-12_JAABE_Lee.pdf"
   },
   {
     "type": "ij",
@@ -113,7 +171,8 @@
     "venue": "Biomimetics, 9(8), 450",
     "doi": "10.3390/biomimetics9080450",
     "date": "2024-07-24",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2024-07_Biomimetics_Kim.pdf"
   },
   {
     "type": "ij",
@@ -123,8 +182,9 @@
     "title": "Comparative analysis of cement grade and cement strength as input features for machine learning-based concrete strength prediction",
     "venue": "Case Studies in Construction Materials, 21, e03557",
     "doi": "10.1016/j.cscm.2024.e03557",
-    "date": "2024-12",
-    "index": "SCIE"
+    "date": "2024-07-21",
+    "index": "SCIE",
+    "pdf": "2024-07_CSCM_Kim.pdf"
   },
   {
     "type": "ij",
@@ -135,7 +195,8 @@
     "venue": "Sustainability, 16(14), 5830",
     "doi": "10.3390/su16145830",
     "date": "2024-07-09",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2024-07_Sustainability_Lee.pdf"
   },
   {
     "type": "ij",
@@ -145,7 +206,7 @@
     "title": "Investigating the Effect of Elevated Temperatures on the Utilization of Demolished Paving Block Powder as Supplementary Cementitious Materials",
     "venue": "Revista de la Construccion, 23(1), pp.151-163",
     "doi": "10.7764/RDLC.23.1.151",
-    "date": "2024",
+    "date": "2024-04-24",
     "index": "SCIE"
   },
   {
@@ -158,7 +219,8 @@
     "doi": "10.3390/biomimetics9010011",
     "selected": true,
     "date": "2023-12-27",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2023-12_Biomimetics_Lee.pdf"
   },
   {
     "type": "ij",
@@ -169,7 +231,8 @@
     "venue": "Buildings, 13(9), 2132",
     "doi": "10.3390/buildings13092132",
     "date": "2023-08-22",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2023-08_Buildings_Lee.pdf"
   },
   {
     "type": "ij",
@@ -180,7 +243,8 @@
     "venue": "Buildings, 13(6), 1436",
     "doi": "10.3390/buildings13061436",
     "date": "2023-05-31",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2023-05_Buildings_Lee.pdf"
   },
   {
     "type": "ij",
@@ -191,7 +255,8 @@
     "venue": "Applied Sciences, 13(11), 6628",
     "doi": "10.3390/app13116628",
     "date": "2023-05-30",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2023-05_ApplSci_Lee.pdf"
   },
   {
     "type": "ij",
@@ -202,7 +267,8 @@
     "venue": "Buildings, 13(1), 165",
     "doi": "10.3390/buildings13010165",
     "date": "2023-01-09",
-    "index": "SCIE"
+    "index": "SCIE",
+    "pdf": "2023-01_Buildings_Kim.pdf"
   },
   {
     "type": "dj",
