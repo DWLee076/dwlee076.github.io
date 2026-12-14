@@ -4,7 +4,7 @@ import { allNews, fmtKo, fmtEn } from "../lib/news";
 const { limit } = Astro.props;
 const KIND = {
   paper: ["논문", "paper"], conference: ["학회", "talk"], patent: ["특허", "patent"],
-  award: ["수상", "award"], manual: ["소식", "news"],
+  award: ["수상", "award"], manual: ["소식", "news"], data: ["데이터", "data"],
 };
 const items = limit ? allNews().slice(0, limit) : allNews();
 ---

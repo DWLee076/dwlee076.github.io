@@ -110,3 +110,4 @@ html:not([data-lang=en]) body{word-break:keep-all}
 .lang{background:none;border:1px solid var(--line);border-radius:4px;cursor:pointer;color:var(--text);font-size:.78rem;padding:.05rem .45rem;font-family:inherit}
 .lang:hover{border-color:var(--accent);color:var(--accent)}
 .news .kind{font-size:.68rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 .35rem;margin-right:.35rem;white-space:nowrap}
+.abbr span span{background:none!important;padding:0;display:inline;border-radius:0}

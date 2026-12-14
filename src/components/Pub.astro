@@ -4,6 +4,8 @@ const { p } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 import T from "./T.astro";
 import names from "../data/names.json";
+import datasets from "../data/datasets.json";
+const data = datasets.filter((d) => d.paper && (d.paper === p.doi || d.paper === p.title));
 const TYPES = {
   ij: ["International Journal", ""], dj: ["Domestic Journal", "c-dom"],
   ic: ["International Conference", "c-conf"], dc: ["Domestic Conference", "c-conf"],
@@ -41,6 +43,7 @@ const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
         {link && <a class="btn" href={link} target="_blank" rel="noopener">{p.type === "pat" ? "Google Patents" : <T ko="원문" en="HTML" />}</a>}
         {pdf && <a class="btn" href={pdf} target="_blank" rel="noopener">PDF</a>}
+        {data.map((d) => <a class="btn" href={d.doi ? `https://doi.org/${d.doi}` : d.url} target="_blank" rel="noopener">{d.kind === "code" ? "Code" : "Data"}</a>)}
         {p.year && p.type !== "pat" && <button class="btn" type="button" onclick="this.closest('.pub').querySelector('pre').classList.toggle('open')">Bib</button>}
       </div>
     )}

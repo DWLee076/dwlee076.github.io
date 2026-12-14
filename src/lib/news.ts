@@ -4,6 +4,7 @@
 import manual from "../data/news.json";
 import pubs from "../data/publications.json";
 import awards from "../data/awards.json";
+import datasets from "../data/datasets.json";
 import names from "../data/names.json";
 import site from "../data/site.json";
 
@@ -70,9 +71,17 @@ function fromAwards(): NewsItem[] {
   return out;
 }
 
+function fromDatasets(): NewsItem[] {
+  return datasets.filter((d: any) => d.date && d.date >= since && d.access !== "embargoed").map((d: any) => ({
+    date: d.date, kind: "data",
+    ko: `${d.kind === "code" ? "코드" : "연구 데이터"} 공개 — <i>${esc(d.title)}</i>${d.doi ? ` (DOI: ${esc(d.doi)})` : ""}`,
+    en: `${d.kind === "code" ? "Code" : "Dataset"} released — <i>${esc(d.title)}</i>${d.doi ? ` (DOI: ${esc(d.doi)})` : ""}`,
+  }));
+}
+
 export function allNews(): NewsItem[] {
   const m = manual.map((n: any) => ({ date: n.date, ko: n.ko, en: n.en, kind: "manual" }));
-  return [...m, ...fromPublications(), ...fromAwards()].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return [...m, ...fromPublications(), ...fromAwards(), ...fromDatasets()].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

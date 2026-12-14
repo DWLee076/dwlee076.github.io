@@ -1,0 +1,62 @@
+---
+// Data & code page. Entries live in src/data/datasets.json, newest first. Fields:
+//   kind      "dataset" | "code"
+//   title     original title (usually English)
+//   ko, en    one-line description in Korean / English
+//   date      "YYYY-MM"  (publication date on Zenodo etc.)
+//   doi       e.g. "10.5281/zenodo.1234567"          (preferred)
+//   url       any other link (GitHub repo, DataON…)  (optional)
+//   license   e.g. "CC BY 4.0", "MIT"                 (optional)
+//   size      e.g. "1.2 GB"                           (optional)
+//   paper     DOI or exact title of the related publication (optional) — adds a "Data" button to that paper
+//   access    "open" | "restricted" | "embargoed"     (optional, default open)
+import Base from "../layouts/Base.astro";
+import T from "../components/T.astro";
+import datasets from "../data/datasets.json";
+import pubs from "../data/publications.json";
+import { fmtKo, fmtEn } from "../lib/news";
+
+const KIND = { dataset: ["데이터", "Dataset"], code: ["코드", "Code"] };
+const ACCESS = { restricted: ["요청 시 제공", "On request"], embargoed: ["공개 예정", "Embargoed"] };
+const paperOf = (d) => d.paper && pubs.find((p) => p.doi === d.paper || p.title === d.paper);
+const sorted = [...datasets].sort((a, b) => (a.date < b.date ? 1 : -1));
+---
+<Base title="data" active="data">
+  <h1 class="title"><T ko="데이터·코드" en="data & code" /></h1>
+  <p class="desc"><T
+    ko="논문에 사용한 연구 데이터와 코드입니다. 원본은 DOI가 부여된 공개 저장소(Zenodo 등)에 보관되어 있으며, 인용 시 DOI를 사용해 주세요."
+    en="Research data and code accompanying the publications. Originals are archived in public repositories with DOIs (e.g. Zenodo); please cite them by DOI." /></p>
+
+  {sorted.length === 0 ? (
+    <div class="cv"><ul><li><div class="what" style="color:var(--muted)">
+      <T ko="공개된 데이터·코드를 준비하고 있습니다." en="Datasets and code will be listed here soon." />
+    </div></li></ul></div>
+  ) : sorted.map((d) => {
+    const p = paperOf(d);
+    const link = d.doi ? `https://doi.org/${d.doi}` : d.url;
+    return (
+      <div class="pub">
+        <div class="abbr"><span class={d.kind === "code" ? "c-tech" : "c-conf"}><T ko={KIND[d.kind]?.[0] ?? d.kind} en={KIND[d.kind]?.[1] ?? d.kind} /></span></div>
+        <div style="flex:1;min-width:0">
+          <div class="pt">{d.title}
+            {ACCESS[d.access] && <span class="badge wip"><T ko={ACCESS[d.access][0]} en={ACCESS[d.access][1]} /></span>}
+          </div>
+          {(d.ko || d.en) && <div class="pa"><T ko={d.ko || d.en} en={d.en || d.ko} /></div>}
+          <div class="pv">
+            {d.date && <T ko={fmtKo(d.date)} en={fmtEn(d.date)} />}
+            {d.license && <> · {d.license}</>}
+            {d.size && <> · {d.size}</>}
+            {d.doi && <> · DOI: {d.doi}</>}
+          </div>
+          {p && <div class="pv"><T ko="관련 논문: " en="Related paper: " />{p.title}{p.venue ? ` — ${p.venue.split(",")[0]}` : ""}</div>}
+          <div class="btns">
+            {d.doi && <a class="btn" href={`https://doi.org/${d.doi}`} target="_blank" rel="noopener">DOI</a>}
+            {d.url && <a class="btn" href={d.url} target="_blank" rel="noopener">{d.kind === "code" ? "GitHub" : <T ko="저장소" en="Repository" />}</a>}
+            {!d.doi && !d.url && link && <a class="btn" href={link} target="_blank" rel="noopener">Link</a>}
+            {p?.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener"><T ko="논문" en="Paper" /></a>}
+          </div>
+        </div>
+      </div>
+    );
+  })}
+</Base>
