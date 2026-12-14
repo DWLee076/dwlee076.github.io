@@ -19,12 +19,12 @@ const pdf = p.pdf ? (p.pdf.startsWith("http") ? p.pdf : `${base}/files/papers/${
 const kind = p.type === "pat" ? "patent" : p.type === "ic" || p.type === "dc" ? "inproceedings" : "article";
 const key = ((p.authors || "Lee").split(",")[0] + (p.year || "") + p.title.split(" ")[0]).replace(/[^A-Za-z0-9]/g, "");
 const bib = `@${kind}{${key},
-  title  = {${p.title}},
+  title  = {${p.titleEn || p.title}},
   author = {${(p.authors || "").replace(/,? &/g, " and")}},
-  ${kind === "inproceedings" ? "booktitle" : "journal"} = {${p.venue || ""}},
+  ${kind === "inproceedings" ? "booktitle" : "journal"} = {${p.venueEn || p.venue || ""}},
   year   = {${p.year || ""}}${p.doi ? `,\n  doi    = {${p.doi}}` : ""}
 }`;
-const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
+const search = [p.title, p.titleEn, p.authors, p.venue, p.venueEn, p.abbr].join(" ").toLowerCase();
 ---
 <div class="pub" data-type={p.type} data-search={search}>
   <div class="abbr">
@@ -34,11 +34,12 @@ const search = [p.title, p.authors, p.venue, p.abbr].join(" ").toLowerCase();
   </div>
   <div style="flex:1;min-width:0">
     <div class="pt">
-      {p.title}
+      {p.titleEn ? <T ko={p.title} en={p.titleEn} /> : p.title}
       {p.award && <span class="badge">🏆 <T ko={Object.values(names.awards).find((a) => a.en === p.award)?.ko || p.award} en={p.award} /></span>}
     </div>
     {p.authors && <div class="pa" set:html={authors} />}
-    {p.venue && <div class="pv">{p.venue}{p.year ? `, ${p.year}` : ""}</div>}
+    {p.venue && <div class="pv">{p.venueEn ? <T ko={p.venue} en={p.venueEn} /> : p.venue}{p.year ? `, ${p.year}` : ""}</div>}
+    {p.titleEn && <div class="pv ko" style="font-style:normal">{p.titleEn}</div>}
     {(link || pdf || p.year) && (
       <div class="btns">
         {p.doi && <a class="btn" href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">DOI</a>}
