@@ -1,19 +1,21 @@
 ---
 import "../styles/global.css";
 import T from "../components/T.astro";
+import Dome from "../components/Dome.astro";
 import site from "../data/site.json";
-const { title, active } = Astro.props;
+const { title, active, home } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const nav = [
-  ["about", "소개", "about"],
-  ["news", "소식", "news"],
-  ["publications", "연구실적", "publications"],
-  ["research", "연구", "research"],
-  ["data", "데이터", "data"],
-  ["cv", "이력", "cv"],
-  ["contact", "연락처", "contact"],
+  ["about", "소개", "About"],
+  ["news", "소식", "News"],
+  ["publications", "연구실적", "Publications"],
+  ["research", "연구", "Research"],
+  ["data", "데이터", "Data"],
+  ["cv", "이력", "CV"],
+  ["contact", "연락처", "Contact"],
 ];
 const href = (n) => (n === "about" ? `${base}/` : `${base}/${n}/`);
+const cur = nav.find(([n]) => n === active);
 const updated = new Date();
 const updKo = `${updated.getFullYear()}.${String(updated.getMonth() + 1).padStart(2, "0")}.${String(updated.getDate()).padStart(2, "0")}`;
 const updEn = updated.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -28,6 +30,7 @@ const nameKo = site.nameKo || nameEn;
   <title>{title ? `${title} | ${nameKo}` : `${nameKo} | Structural Engineering`}</title>
   <meta name="description" content="Donwoo Lee — structural engineering researcher at KOREATECH." />
   {site.noindex && <meta name="robots" content="noindex, nofollow" />}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <script is:inline>
     try {
       var d = document.documentElement;
@@ -44,20 +47,44 @@ const nameKo = site.nameKo || nameEn;
     document.addEventListener("DOMContentLoaded", function () { setLang(document.documentElement.dataset.lang === "en" ? "en" : "ko"); });
   </script>
 </head>
-<body>
-  <nav><div class="nav-in">
-    <a class="brand" href={href("about")}>
-      {site.nameKo ? <><span class="ko"><b>{site.nameKo}</b></span><span class="en"><b>{site.firstName}</b> {site.lastName}</span></>
-                   : <><b>{site.firstName}</b> {site.lastName}</>}
+<body class={home ? "home" : "sub"}>
+  <header class="hd"><div class="hd-in">
+    <a class="logo" href={href("about")}>
+      <span class="logo-name"><span class="ko">{nameKo}</span><span class="en">{nameEn}</span></span>
+      <span class="logo-sub">
+        <span class="ko">한국기술교육대학교 건축공학과<br />건축구조 · 최적화 · 인공지능</span>
+        <span class="en">Dept. of Architectural Engineering<br />KOREATECH</span>
+      </span>
     </a>
-    <button class="burger" aria-label="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
-    <div class="links">
+    <button class="burger" aria-label="menu" onclick="document.querySelector('.gnb').classList.toggle('open')">☰</button>
+    <nav class="gnb">
       {nav.map(([n, ko, en]) => <a href={href(n)} class={active === n ? "on" : ""}><T ko={ko} en={en} /></a>)}
-      <button class="lang" title="한국어 / English" onclick="setLang(document.documentElement.dataset.lang==='en'?'ko':'en')"><T ko="EN" en="한국어" /></button>
-      <button class="theme" title="dark / light" onclick="const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">◐</button>
-    </div>
-  </div></nav>
+      <span class="tools">
+        <button class="lang" title="한국어 / English" onclick="setLang(document.documentElement.dataset.lang==='en'?'ko':'en')"><T ko="EN" en="KO" /></button>
+        <button class="theme" title="dark / light" onclick="const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">◐</button>
+      </span>
+    </nav>
+  </div></header>
+  {!home && cur && (
+    <section class="subvis">
+      <Dome class="subvis-art" />
+      <div class="subvis-in">
+        <p class="subvis-en">{cur[2]}</p>
+        <h1 class="subvis-t"><T ko={cur[1]} en={cur[2]} /></h1>
+        <p class="crumb"><a href={href("about")}>Home</a> <span>›</span> <T ko={cur[1]} en={cur[2]} /></p>
+      </div>
+    </section>
+  )}
+  <slot name="hero" />
   <main><slot /></main>
-  <footer>© {updated.getFullYear()} {nameKo} · <T ko={`최종 업데이트 ${updKo}`} en={`Last updated ${updEn}`} /></footer>
+  <footer class="ft"><div class="ft-in">
+    <div>
+      <p class="ft-name"><span class="ko">{nameKo} · 한국기술교육대학교 건축공학과</span><span class="en">{nameEn} · Dept. of Architectural Engineering, KOREATECH</span></p>
+      <p><span class="ko">{site.addressKo}</span><span class="en">{site.address}</span></p>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a> · <a href={site.scholar} target="_blank" rel="noopener">Google Scholar</a> · <a href={site.orcid} target="_blank" rel="noopener">ORCID</a></p>
+    </div>
+    <p class="ft-copy">© {updated.getFullYear()} {nameEn}. <T ko={`최종 업데이트 ${updKo}`} en={`Last updated ${updEn}`} /></p>
+  </div></footer>
+  <a class="totop" href="#" aria-label="top">↑</a>
 </body>
 </html>

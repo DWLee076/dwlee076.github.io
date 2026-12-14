@@ -1,39 +1,74 @@
 ---
 import Base from "../layouts/Base.astro";
 import T from "../components/T.astro";
+import Dome from "../components/Dome.astro";
 import NewsTable from "../components/NewsTable.astro";
 import site from "../data/site.json";
 import profile from "../data/profile.json";
+import pubs from "../data/publications.json";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const nameEn = `${site.firstName} ${site.lastName}`;
+const recent = pubs.filter((p) => p.type === "ij" && p.year && !p.status).sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 3);
+const who = (a = "") => { const l = a.replace(/,?\s*&\s*/g, ", ").split(/(?<=\.),\s+/); return (l.length > 4 ? l.slice(0, 4).join(", ") + " et al." : l.join(", ")).replace(/Lee, D\./, "<b>Lee, D.</b>"); };
+const shortVenue = (v) => (v || "").split(",")[0];
+const n = (f) => pubs.filter((p) => p.year && !p.status && f(p)).length;
+const stats = [
+  ["SCIE", "SCIE", n((p) => /SCIE/.test(p.index || ""))],
+  ["국내 학술지", "Domestic J.", n((p) => p.type === "dj")],
+  ["학술대회", "Conferences", n((p) => p.type === "ic" || p.type === "dc")],
+  ["특허", "Patents", n((p) => p.type === "pat")],
+];
 ---
-<Base active="about">
-  <h1 class="title">
-    {site.nameKo ? <><span class="ko"><b>{site.nameKo}</b> <span style="font-size:.5em;color:var(--muted)">{site.firstName} {site.lastName}</span></span><span class="en"><b>{site.firstName}</b> {site.lastName}</span></>
-                 : <><b>{site.firstName}</b> {site.lastName}</>}
-  </h1>
-  <p class="desc"><T ko={site.taglineKo} en={site.tagline} /></p>
-  <div class="profile">
-    {site.photo
-      ? <img class="avatar" src={`${base}/images/${site.photo}`} alt={nameEn} style="object-fit:cover" />
-      : <div class="avatar">DL</div>}
-    <div class="addr">
-      <span class="ko">{site.addressShortKo.map((l) => <>{l}<br /></>)}</span>
-      <span class="en">{site.addressShort.map((l) => <>{l}<br /></>)}</span>
+<Base active="about" home>
+  <section class="hero" slot="hero">
+    <Dome class="hero-art" />
+    <div class="hero-in">
+      <p class="hero-kicker">KOREATECH · ARCHITECTURAL ENGINEERING</p>
+      <h1 class="hero-t"><b>S</b>tructural <b>O</b>ptimization<br />with <b>Q</b>uantum &amp; <b>AI</b></h1>
+      <p class="hero-d"><T ko="양자컴퓨팅과 인공지능으로 더 가볍고, 더 안전한 건축구조를 설계합니다." en="Designing lighter and safer building structures with quantum computing and AI." /></p>
+      <div class="hero-btns">
+        <a class="bigbtn" href="#about"><T ko="소개 보기" en="About me" /> <span>⟶</span></a>
+        <a class="bigbtn ghost" href={`${base}/publications/`}><T ko="연구실적" en="Publications" /> <span>⟶</span></a>
+      </div>
     </div>
-  </div>
-  <div class="ko">{site.bioKo.map((p) => <p>{p}</p>)}</div>
-  <div class="en">{site.bio.map((p) => <p>{p}</p>)}</div>
-  <div class="kw">{profile.coreKeywords.map((k) => <span class="tag"><T ko={k.ko} en={k.en} /></span>)}</div>
-  <div class="clear"></div>
+  </section>
 
-  <h2><a href={`${base}/news/`}><T ko="최근 소식" en="news" /></a></h2>
-  <NewsTable limit={site.newsOnHome} />
-  <p style="text-align:right;font-size:.85rem"><a href={`${base}/news/`}><T ko="전체 소식 보기 →" en="All news →" /></a></p>
+  <section class="sec" id="about">
+    <div class="sec-h"><h2><T ko="소개" en="About" /></h2><p>{nameEn}, Ph.D.</p></div>
+    <div class="about">
+      <div class="about-photo">
+        {site.photo ? <img src={`${base}/images/${site.photo}`} alt={nameEn} /> : <div class="avatar">DL</div>}
+      </div>
+      <div class="about-txt">
+        <p class="about-name"><span class="ko"><b>{site.nameKo}</b> <small>{nameEn}</small></span><span class="en"><b>{nameEn}</b></span></p>
+        <p class="about-role"><T ko={site.taglineKo} en={site.tagline} /></p>
+        <div class="ko">{site.bioKo.map((p) => <p>{p}</p>)}</div>
+        <div class="en">{site.bio.map((p) => <p>{p}</p>)}</div>
+        <div class="kw">{profile.coreKeywords.map((k) => <span class="tag"><T ko={k.ko} en={k.en} /></span>)}</div>
+        <div class="stats home-stats">{stats.map(([ko, en, c]) => <a class="stat" href={`${base}/publications/`}><b>{c}</b><span><T ko={ko} en={en} /></span></a>)}</div>
+      </div>
+    </div>
+  </section>
 
-  <div class="social">
-    <a href={`mailto:${site.email}`}>✉ <T ko="이메일" en="Email" /></a>
-    <a href={site.scholar} target="_blank" rel="noopener">Google Scholar</a>
-    <a href={site.orcid} target="_blank" rel="noopener">ORCID</a>
-  </div>
+  <section class="sec gray">
+    <div class="sec-h"><h2><T ko="최근 논문" en="Publication" /></h2><p><T ko="최근 게재된 국제 학술지 논문" en="Recent journal papers" /></p></div>
+    <div class="board">
+      {recent.map((p) => (
+        <a class="board-row" href={p.doi ? `https://doi.org/${p.doi}` : `${base}/publications/`} target="_blank" rel="noopener">
+          <span class="board-tag"><b>{p.index || "SCIE"}</b>{(p.date || String(p.year)).slice(0, 7).replace("-", ".")}</span>
+          <span class="board-body">
+            <span class="board-t">{p.title}</span>
+            <span class="board-m"><span set:html={who(p.authors)} /> · <i>{shortVenue(p.venue)}</i></span>
+          </span>
+        </a>
+      ))}
+    </div>
+    <p class="more"><a class="bigbtn small" href={`${base}/publications/`}><T ko="전체 연구실적" en="All publications" /> <span>⟶</span></a></p>
+  </section>
+
+  <section class="sec">
+    <div class="sec-h"><h2><T ko="소식" en="News" /></h2><p><T ko="논문 게재 · 수상 · 학회 발표" en="Papers, awards and talks" /></p></div>
+    <NewsTable limit={site.newsOnHome} />
+    <p class="more"><a class="bigbtn small" href={`${base}/news/`}><T ko="전체 소식" en="All news" /> <span>⟶</span></a></p>
+  </section>
 </Base>
