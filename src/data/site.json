@@ -39,6 +39,8 @@
   "publicationTypes": [
     "ij",
     "dj",
+    "ic",
+    "dc",
     "tech"
   ]
 }

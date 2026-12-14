@@ -15,7 +15,8 @@ const stats = [
   ["SCIE", "SCIE", countIdx(/SCIE/)],
   ["SCOPUS", "SCOPUS", countIdx(/^(?!.*SCIE).*SCOPUS/)],
   ["국내 학술지", "Domestic Journals", count(["dj"])],
-  ["학술대회 발표", "Conference Papers", count(["ic", "dc"])],
+  ["국제 학술대회", "Int'l Conferences", count(["ic"])],
+  ["국내 학술대회", "Domestic Conferences", count(["dc"])],
   ["기술기사", "Technical Articles", count(["tech"])],
   ["특허", "Patents", count(["pat"])],
 ].filter(([, , n]) => n > 0);
@@ -23,7 +24,7 @@ const groups = {};
 for (const p of pubs) (groups[p.year] ||= []).push(p);
 for (const g of Object.values(groups)) g.sort((a, b) => (a.type === b.type ? (b.date || "").localeCompare(a.date || "") : 0));
 const keys = Object.keys(groups).sort((a, b) => +b - +a);
-const filters = [["all", "전체", "All"], ["scie", "SCIE", "SCIE"], ["scopus", "SCOPUS", "SCOPUS"], ["dj", "국내 학술지", "Domestic Journal"], ["conf", "학술대회", "Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]]
+const filters = [["all", "전체", "All"], ["scie", "SCIE", "SCIE"], ["scopus", "SCOPUS", "SCOPUS"], ["dj", "국내 학술지", "Domestic Journal"], ["ic", "국제 학술대회", "Int'l Conference"], ["dc", "국내 학술대회", "Domestic Conference"], ["tech", "기술기사", "Technical Article"], ["pat", "특허", "Patent"]]
   .filter(([k]) => k === "all" || (k === "conf" ? count(["ic", "dc"]) : k === "scie" ? countIdx(/SCIE/) : k === "scopus" ? countIdx(/^(?!.*SCIE).*SCOPUS/) : count([k])) > 0);
 ---
 <Base title="publications" active="publications">
