@@ -1,0 +1,11 @@
+---
+import Base from "../layouts/Base.astro";
+import news from "../data/news.json";
+---
+<Base title="news" active="news">
+  <h1 class="title">news</h1>
+  <p class="desc">Updates on papers, awards, talks and activities.</p>
+  <table class="news">
+    {news.map((n) => <tr><td class="d">{n.date}</td><td set:html={n.text} /></tr>)}
+  </table>
+</Base>

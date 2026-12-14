@@ -1,0 +1,1062 @@
+[
+  {
+    "type": "ij",
+    "status": "submit",
+    "title": "Seismic Response Prediction of Reinforced Concrete Frames Using Graph Neural Networks with Physical Interpretability"
+  },
+  {
+    "type": "ij",
+    "status": "submit",
+    "title": "Practical Multi-Objective Optimal Design of 3D Reinforced Concrete Moment Frames Using NSGA-II"
+  },
+  {
+    "type": "ij",
+    "status": "submit",
+    "title": "Nonlinear Response Prediction and Physical Parameter Identification of Structures Using Exponential Moving Average-Based Dynamic Weight PI-LSTM"
+  },
+  {
+    "type": "ij",
+    "year": 2026,
+    "abbr": "Civ. Eng. J.",
+    "index": "SCOPUS",
+    "authors": "Lee, D., & Lee, S.",
+    "title": "Spatially-Adaptive Calibration for Reliable Uncertainty Quantification in Seismic Response Prediction of RC Frames",
+    "venue": "Civil Engineering Journal",
+    "url": "https://www.civilejournal.org/index.php/cej/article/view/6822",
+    "selected": true
+  },
+  {
+    "type": "ij",
+    "year": 2026,
+    "abbr": "IJCSM",
+    "authors": "Kim, J., Ji, H., Lee, D., & Kim, N.",
+    "title": "Integrated Experimental and Data-Driven Approach to Strength Prediction of Mortars Incorporating Thermally Activated Construction Waste Powder",
+    "venue": "International Journal of Concrete Structures and Materials, 20(1), 29",
+    "doi": "10.1186/s40069-025-00871-4"
+  },
+  {
+    "type": "ij",
+    "year": 2026,
+    "abbr": "Sci. Rep.",
+    "authors": "Lee, D., & Lee, S.",
+    "title": "Development of Crow Search Algorithm Using the Characteristics of Qubits and Application of Engineering Problems",
+    "venue": "Scientific Reports, 16, 1055",
+    "doi": "10.1038/s41598-025-30625-x",
+    "selected": true
+  },
+  {
+    "type": "ij",
+    "year": 2025,
+    "abbr": "Buildings",
+    "authors": "Lee, D., Noh, S., Kim, J., & Lee, S.",
+    "title": "Efficient Hyperparameter Optimization Using Metaheuristics for Machine Learning in Truss Steel Structure Cross-Section Prediction",
+    "venue": "Buildings, 15(15), 2791",
+    "doi": "10.3390/buildings15152791"
+  },
+  {
+    "type": "ij",
+    "year": 2025,
+    "abbr": "Biomimetics",
+    "authors": "Kim, S., Lee, D., & Lee, S.",
+    "title": "Performance Improvement of Seismic Response Prediction Using the LSTM-PINN Hybrid Method",
+    "venue": "Biomimetics, 10(8), 490",
+    "doi": "10.3390/biomimetics10080490"
+  },
+  {
+    "type": "ij",
+    "year": 2025,
+    "abbr": "Buildings",
+    "authors": "Kim, J., & Lee, D.",
+    "title": "Comparative Study on Hyperparameter Tuning for Predicting Concrete Compressive Strength",
+    "venue": "Buildings, 15(13), 2173",
+    "doi": "10.3390/buildings15132173"
+  },
+  {
+    "type": "ij",
+    "year": 2025,
+    "abbr": "Buildings",
+    "authors": "So, J., Lee, S., Seong, J., & Lee, D.",
+    "title": "The Optimal Cost Design of Reinforced Concrete Beams Using an Artificial Neural Network - The Effectiveness of Cost-Optimized Training Data",
+    "venue": "Buildings, 15(9), 1577",
+    "doi": "10.3390/buildings15091577"
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "JAABE",
+    "authors": "Lee, D., Kim, H., Kim, J., & Lee, S.",
+    "title": "Improved Convergence Performance of Advanced Crow Search Algorithm and Application to Optimal Design of Large-scale Truss Dome Structure",
+    "venue": "Journal of Asian Architecture and Building Engineering, 24(6), pp.5435-5450",
+    "doi": "10.1080/13467581.2024.2445595",
+    "selected": true
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "Biomimetics",
+    "authors": "Kim, S., Lee, D., & Lee, S.",
+    "title": "Optimal Design of Formulas for a Single Degree of Freedom Tuned Mass Damper Parameter Using a Genetic Algorithm and H2 Norm",
+    "venue": "Biomimetics, 9(8), 450",
+    "doi": "10.3390/biomimetics9080450"
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "CSCM",
+    "authors": "Kim, J., Lee, D., & Ubysz, A.",
+    "title": "Comparative analysis of cement grade and cement strength as input features for machine learning-based concrete strength prediction",
+    "venue": "Case Studies in Construction Materials, 21, e03557",
+    "doi": "10.1016/j.cscm.2024.e03557"
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "Sustainability",
+    "authors": "Lee, D., Kim, J., & Lee, S.",
+    "title": "Optimal Design of Truss Structures for Sustainable Carbon Emission Reduction in Korean Construction",
+    "venue": "Sustainability, 16(14), 5830",
+    "doi": "10.3390/su16145830"
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "RDLC",
+    "authors": "Kim, J., Lee, D., & Ubysz, A.",
+    "title": "Investigating the Effect of Elevated Temperatures on the Utilization of Demolished Paving Block Powder as Supplementary Cementitious Materials",
+    "venue": "Revista de la Construccion, 23(1), pp.151-163",
+    "doi": "10.7764/RDLC.23.1.151"
+  },
+  {
+    "type": "ij",
+    "year": 2024,
+    "abbr": "Biomimetics",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Qubit Adoption Method of a Quantum Computing-Based Metaheuristics Algorithm for Truss Structures Analysis",
+    "venue": "Biomimetics, 9(1), 11",
+    "doi": "10.3390/biomimetics9010011",
+    "selected": true
+  },
+  {
+    "type": "ij",
+    "year": 2023,
+    "abbr": "Buildings",
+    "authors": "Lee, S., Ha, J., Shon, S., & Lee, D.",
+    "title": "Weight Optimization of Discrete Truss Structures Using Quantum-Based HS Algorithm",
+    "venue": "Buildings, 13(9), 2132",
+    "doi": "10.3390/buildings13092132"
+  },
+  {
+    "type": "ij",
+    "year": 2023,
+    "abbr": "Buildings",
+    "authors": "Lee, D., Shon, S., Lee, S., & Ha, J.",
+    "title": "Size and Topology Optimization of Truss Structures Using Quantum-Based HS Algorithm",
+    "venue": "Buildings, 13(6), 1436",
+    "doi": "10.3390/buildings13061436"
+  },
+  {
+    "type": "ij",
+    "year": 2023,
+    "abbr": "Appl. Sci.",
+    "authors": "Lee, D., Kim, J., Shon, S., & Lee, S.",
+    "title": "An Advanced Crow Search Algorithm for Solving Global Optimization Problem",
+    "venue": "Applied Sciences, 13(11), 6628",
+    "doi": "10.3390/app13116628"
+  },
+  {
+    "type": "ij",
+    "year": 2023,
+    "abbr": "Buildings",
+    "authors": "Kim, J., Lee, D., Sičáková, A., & Kim, N.",
+    "title": "Utilization of Different Forms of Demolished Clay Brick and Granite Wastes for Better Performance in Cement Composites",
+    "venue": "Buildings, 13(1), 165",
+    "doi": "10.3390/buildings13010165"
+  },
+  {
+    "type": "dj",
+    "status": "ing",
+    "title": "재료 불확실성을 고려한 목재-강재 하이브리드 지붕 트러스의 신뢰성 기반 형상 최적화"
+  },
+  {
+    "type": "dj",
+    "year": 2026,
+    "abbr": "J. KASS",
+    "authors": "Noh, S., Lee, D., & Lee, S.",
+    "title": "Based on Q-Learning with Strategy Switching Factor PS-QDE Algorithm Truss Weight Optimization Study",
+    "venue": "Journal of Korean Association for Spatial Structures"
+  },
+  {
+    "type": "dj",
+    "year": 2025,
+    "abbr": "J. KASS",
+    "authors": "Lee, S., Kim, S., & Lee, D.",
+    "title": "Development of NN-L-BFGS-B Algorithm And Application of TMD Optimal Design",
+    "venue": "Journal of Korean Association for Spatial Structures, 25(2), pp.35-43",
+    "doi": "10.9712/KASS.2025.25.2.35"
+  },
+  {
+    "type": "dj",
+    "year": 2025,
+    "abbr": "J. KAIS",
+    "authors": "Lee, K., Noh, S., Lee, D., & Lee, S.",
+    "title": "Study on the Necessity of a Safety Review in Steps Through the Demolition Simulation of Buildings",
+    "venue": "Journal of Korea Academia-Industrial Cooperation Society, 26(1), pp.633-640",
+    "doi": "10.5762/KAIS.2025.26.1.633"
+  },
+  {
+    "type": "dj",
+    "year": 2024,
+    "abbr": "J. KASS",
+    "authors": "Lee, S., Lee, D., & Shon, S.",
+    "title": "Convergence Performance and Optimal Design Using Crow Search Algorithm Considering the Qubits",
+    "venue": "Journal of Korean Association for Spatial Structures, 24(3), pp.35-42",
+    "doi": "10.9712/KASS.2024.24.3.35"
+  },
+  {
+    "type": "dj",
+    "year": 2021,
+    "abbr": "J. KAIS",
+    "authors": "Lee, D., Shon, S., Lee, S., & Lee, S.",
+    "title": "Development of an Open-Typed Optimal Trolley Model for Cable-Based Retractable Membrane Roof",
+    "venue": "Journal of Korea Academia-Industrial Cooperation Society, 22(1), pp.719-727",
+    "doi": "10.5762/KAIS.2021.22.1.719"
+  },
+  {
+    "type": "dj",
+    "year": 2021,
+    "abbr": "J. KASS",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Development of a Cylindrical-Shaped Optimal Trolley Model for Cable-Based Retractable Membrane Roof",
+    "venue": "Journal of Korean Association for Spatial Structures, 20(4), pp.53-62",
+    "doi": "10.9712/KASS.2020.20.4.53"
+  },
+  {
+    "type": "dj",
+    "year": 2017,
+    "abbr": "J. AIK",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Evaluation of the Seismic Behavior of Non-welded Building Hardware Following the Structure's Horizontal Displacement",
+    "venue": "Journal of the Architectural Institute of Korea Structure & Construction, 33(9), pp.3-10",
+    "doi": "10.5659/JAIK_SC.2017.33.9.3"
+  },
+  {
+    "type": "dj",
+    "year": 2016,
+    "abbr": "J. KASS",
+    "authors": "Lee, D., Kwak, E., Shon, S., & Lee, S.",
+    "title": "A Study on Horizontal Displacement Following Ability of Welded and Non-welded Building Hardware",
+    "venue": "Journal of Korean Association for Spatial Structures, 16(4), pp.75-82",
+    "doi": "10.9712/KASS.2016.16.4.075"
+  },
+  {
+    "type": "dj",
+    "year": 2016,
+    "abbr": "J. KASS",
+    "authors": "Shon, S., Lee, D., & Lee, S.",
+    "title": "A Study on Solar Radiation and Efficient Solar Panel of Icosahedron-based Hemispherical Dome",
+    "venue": "Journal of Korean Association for Spatial Structures, 16(1), pp.53-64",
+    "doi": "10.9712/KASS.2016.16.1.053"
+  },
+  {
+    "type": "tech",
+    "year": 2025,
+    "abbr": "KSSC",
+    "authors": "Seong, J., & Lee, D.",
+    "title": "An Introduction to a Design Methodology for Timber-Steel Hybrid Truss Structures Based on the Mechanical Characteristics of the Materials",
+    "venue": "Journal of the Korean Society of Steel Construction, 37(5), pp.18-23"
+  },
+  {
+    "type": "tech",
+    "year": 2021,
+    "abbr": "KAIS",
+    "authors": "Shon, S., Lee, D., Ha, J. & Lee, S.",
+    "title": "Quantum-bit and Operators of Quantum-inspired Search Algorithm",
+    "venue": "Journal of Korea Academia-Industrial Cooperation Society, 21(4), pp.10-15"
+  },
+  {
+    "type": "tech",
+    "year": 2016,
+    "abbr": "KASS",
+    "authors": "Shon, S., Choi, S., Ha, H., Lee, D., & Kwak, E.",
+    "title": "Structural Stability and Design of Shallow Spatial Truss Dome",
+    "venue": "Journal of Korean Association for Spatial Structures, 16(2), pp.4-11"
+  },
+  {
+    "type": "tech",
+    "year": 2015,
+    "abbr": "KASS",
+    "authors": "Hwang, K., Shon, S., Lee, D., & Lee, S.",
+    "title": "Technical Status and Driving Mechanism of Retractable Membrane Roof",
+    "venue": "Journal of Korean Association for Spatial Structures, 15(4), pp.18-23"
+  },
+  {
+    "type": "tech",
+    "year": 2015,
+    "abbr": "KASS",
+    "authors": "Shon, S., Hwang, K., Lee, D., & Lee, S.",
+    "title": "Technical Status and Classification of Steel Retractable Roof",
+    "venue": "Journal of Korean Association for Spatial Structures, 15(4), pp.12-17"
+  },
+  {
+    "type": "ic",
+    "year": 2025,
+    "abbr": "APCS 2025",
+    "authors": "Lee, D., Noh, S., Seong, J., & Lee, S.",
+    "title": "Minimizing Carbon Emissions in Truss Structure Design with Metaheuristic Algorithm",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2025"
+  },
+  {
+    "type": "ic",
+    "year": 2025,
+    "abbr": "APCS 2025",
+    "authors": "Lee, D., So, J., Lee, G., & Lee, S.",
+    "title": "Metaheuristic Algorithms for Hyperparameter Optimization in Machine Learning-Based Truss Design",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2025"
+  },
+  {
+    "type": "ic",
+    "year": 2025,
+    "abbr": "APCS 2025",
+    "authors": "Lee, D., Lee, G., So, J., & Lee, S.",
+    "title": "Utilizing Quantum Computing and Metaheuristic Algorithms for Truss Structure Optimization",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2025"
+  },
+  {
+    "type": "ic",
+    "year": 2025,
+    "abbr": "APCS 2025",
+    "authors": "Lee, S., Lee, K., Noh, S., Kim, S., & Lee, D.",
+    "title": "LSTM-PINN for Accurate Prediction of Structural Seismic Responses",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2025"
+  },
+  {
+    "type": "ic",
+    "year": 2025,
+    "abbr": "APCS 2025",
+    "authors": "Lee, S., Seong, J., Lee, K., Kim, S., & Lee, D.",
+    "title": "Development of an Explicit Formula for Optimized Tuned Mass Damper Parameters Using Genetic Algorithm",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2025"
+  },
+  {
+    "type": "ic",
+    "year": 2023,
+    "abbr": "IOCBD 2023",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Optimization of Truss Structures Using Quantum-Inspired Metaheuristics Algorithms",
+    "venue": "International Online Conference on Buildings (IOCBD) 2023"
+  },
+  {
+    "type": "ic",
+    "year": 2023,
+    "abbr": "IASS 2023",
+    "authors": "Kim, H., Lee, D., Shon, S., & Lee, S.",
+    "title": "An Advanced Crow Search Algorithm for Truss Optimization",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2023"
+  },
+  {
+    "type": "ic",
+    "year": 2019,
+    "abbr": "IASS 2019",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Evaluation of In-Plane Strain Following Ability of Non-welding Building Hardware",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2019"
+  },
+  {
+    "type": "ic",
+    "year": 2019,
+    "abbr": "IASS 2019",
+    "authors": "Lee, D., Yoo, M., Shon, S., & Lee, S.",
+    "title": "An Experimental Study on the Hysteresis Behavior and Energy Dissipation according to Trapezoidal Corrugated Steel Plate",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2019"
+  },
+  {
+    "type": "ic",
+    "year": 2019,
+    "abbr": "IASS 2019",
+    "authors": "Lee, D., Kwak, E., Shon, S., Lee, S., & Kang, C.",
+    "title": "A Study on the Structural Performance according to Ceiling Bracket of the Restrained Moment Connection Modular System",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2019"
+  },
+  {
+    "type": "ic",
+    "year": 2019,
+    "abbr": "ICIAM 2019",
+    "authors": "Shon, S., Lee, S., Lee, D., & Ha, H.",
+    "title": "A collision and avoidance problem using a navigation function",
+    "venue": "International Congress on Industrial and Applied Mathematics (ICIAM) 2019"
+  },
+  {
+    "type": "ic",
+    "year": 2019,
+    "abbr": "ICCE-27",
+    "authors": "Lee, D., Kim, B., Seo, G., & Lee, S.",
+    "title": "Seismic performance and safety evaluation of the middle-and low-rise reinforced concrete structures",
+    "venue": "27th Annual International Conference on Composites/Nano Engineering (ICCE-27)"
+  },
+  {
+    "type": "ic",
+    "year": 2016,
+    "abbr": "IASS 2016",
+    "authors": "Jin, S., Lee, D., & Lee, S.",
+    "title": "Review of membrane tension maintenance system through membrane tension measurement",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2016"
+  },
+  {
+    "type": "ic",
+    "year": 2016,
+    "abbr": "IASS 2016",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Discrete Optimum Structural Design of Sinusoidal Corrugated Web Beam using DE",
+    "venue": "International Association for Shell and Spatial Structures (IASS) 2016"
+  },
+  {
+    "type": "ic",
+    "year": 2015,
+    "abbr": "APCS 2015",
+    "authors": "Shon, S., Lee, D., Ha, J., & Lee, S.",
+    "title": "Discrete Optimum Design of Sinusoidal Corrugated Web Girder using by Real-code GAs",
+    "venue": "Asian Pacific Conference on Shell and Spatial Structures (APCS) 2015"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Lee, D., Lee, G., Park, M., & Lee, S.",
+    "title": "Maximum Inter-story Drift Prediction of RC Structure Using Graph Neural Networks",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Lee, K., Lee, D., & Lee, S.",
+    "title": "Nonlinear Structural Response Prediction Using Physics-informed Deep Learning with Dynamic Weights",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "So, J., Lee, S., & Lee, D.",
+    "title": "Derivation of Pareto Optimal Front for Reinforced Concrete Frame Structure Using NSGA-Ⅱ",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Best Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Seong, J., Lee, D., & Lee, S.",
+    "title": "Development of an Optimization Framework for Embodied Carbon Reduction of Multi-Material Truss Structures",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Noh, S., Lee, D., & Lee, S.",
+    "title": "Study on the Exploration-exploitation Balance in Truss Optimization Based on the PS-QDE Algorithm",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Noh, S., Lee, K., Lee, S., & Lee, D.",
+    "title": "A Study on the Hyper-parameter Optimization Using Meta-heuristics Algorithm",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2025,
+    "abbr": "KASS 2025",
+    "authors": "Kim, S., Lee, D., Lee, G., So, J., & Lee, S.",
+    "title": "Proposal of a Hybrid LSTM-PINN Model for Seismic Response Prediction",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2025"
+  },
+  {
+    "type": "dc",
+    "year": 2024,
+    "abbr": "KAIS 2024",
+    "authors": "Noh, S., Lee, K., Lee, D., & Lee, S.",
+    "title": "A Study on the Hyper-parameters Optimization for Improving the Prediction Performance of 2D Plane Truss Structures",
+    "venue": "Conference of Korea Academia-Industrial Cooperation Society (KAIS) 2024"
+  },
+  {
+    "type": "dc",
+    "year": 2024,
+    "abbr": "KAIS 2024",
+    "authors": "So, J., Seong, J., Lee, K., Lee, D., & Lee, S.",
+    "title": "Optimal Cost Design of Reinforced Concrete Beams Using ANN",
+    "venue": "Conference of Korea Academia-Industrial Cooperation Society (KAIS) 2024"
+  },
+  {
+    "type": "dc",
+    "year": 2024,
+    "abbr": "KASS 2024",
+    "authors": "Kim, S., Lee, D., & Lee, S.",
+    "title": "Estimating Optimal Parameters for TMD Using Meta-heuristics Method",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2024"
+  },
+  {
+    "type": "dc",
+    "year": 2024,
+    "abbr": "KASS 2024",
+    "authors": "Lee, D., Noh, S., Lee, K., & Lee, S.",
+    "title": "A Study on the Optimal Design of Timber Truss Structure Using Embodied Carbon Emissions",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2024"
+  },
+  {
+    "type": "dc",
+    "year": 2024,
+    "abbr": "KASS 2024",
+    "authors": "Lee, D., Seong, J., Lee, G., So, J., Shon, S., & Lee, S.",
+    "title": "Development of Quantum-based Crow Search Algorithm and Application of Truss Structures",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2024"
+  },
+  {
+    "type": "dc",
+    "year": 2023,
+    "abbr": "KSMI 2023",
+    "authors": "Lee, D., Ha, H., Lee, G., Shon, S., & Lee, S.",
+    "title": "Optimal Design of Truss Structures Using Probabilistic Data System of Q-bit",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2023"
+  },
+  {
+    "type": "dc",
+    "year": 2023,
+    "abbr": "KSMI 2023",
+    "authors": "Kim, H., Lee, K., Noh, S., Lee, D., & Lee, S.",
+    "title": "Safety Review Through Simulation of the Collapse of the Hak-san Building in Gwangju",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2023"
+  },
+  {
+    "type": "dc",
+    "year": 2023,
+    "abbr": "KSMI 2023",
+    "authors": "Kim, H., So, J., Seong, J., Lee, S., & Lee, D.",
+    "title": "Weight Optimal Design of Large-scale Dome Truss Constrained by Natural Frequency",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2023"
+  },
+  {
+    "type": "dc",
+    "year": 2023,
+    "abbr": "KASS 2023",
+    "authors": "Lee, D., Kim, H., Shon, S., & Lee, S.",
+    "title": "Weight Optimization of Dome Structure Using CS Algorithm with Advanced Exploitation and Exploration Performance",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2023"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "AIK 2022",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Weight Optimization of Truss Structures Using Quantum Computation Based Meta-heuristics Algorithm",
+    "venue": "Conference of Architectural Institute of Korea (AIK) 2022"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "KASS 2022",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Verification of Convergence Performance of Q-HS Algorithm using Benchmark Function",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2022",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "KASS 2022",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Weight Optimization of Truss with Frequency Constraints",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2022"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "KASS 2022",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Size & Topology Optimization of Truss Structure using Discrete Area",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2022"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "KASS 2022",
+    "authors": "Hong, S., Kim, H., Lee, D., Kwak, E., Lee, S., & Shon, S.",
+    "title": "A Study on the Stability of the Sculpture Considering Wing Loads",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2022"
+  },
+  {
+    "type": "dc",
+    "year": 2022,
+    "abbr": "KASS 2022",
+    "authors": "Kim, H., Lee, D., Shon, S., & Lee, S.",
+    "title": "Design and Structural Analysis of Drone Protective Cage using Carbon Materials",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2022",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2021,
+    "abbr": "KASS 2021",
+    "authors": "Kim, H., Lee, D., & Lee, S.",
+    "title": "Design and Structural Analysis of Drone Safety Cage using Octagonal Structure",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2021"
+  },
+  {
+    "type": "dc",
+    "year": 2021,
+    "abbr": "KASS 2021",
+    "authors": "Choi, B., Lee, D., Shon, S., & Lee, S.",
+    "title": "Development of Trolley Optimal for Flexible Retractable Roof Structure",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2021"
+  },
+  {
+    "type": "dc",
+    "year": 2021,
+    "abbr": "KASS 2021",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Topology and Weight Optimization of Truss System by Using Quantum-inspired HS",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2021"
+  },
+  {
+    "type": "dc",
+    "year": 2021,
+    "abbr": "KSNVE 2021",
+    "authors": "Shon, S., Lee, D., Ha, H., & Lee, S.",
+    "title": "A Study on the Optimization of Plane Truss System by using Harmony Search Algorithm",
+    "venue": "Conference of Korean Society for Noise and Vibration Engineering (KSNVE) 2021"
+  },
+  {
+    "type": "dc",
+    "year": 2021,
+    "abbr": "KSNVE 2021",
+    "authors": "Shon, S., Ha, J., Lee, D., Choi, B., & Seo, G.",
+    "title": "A Study on the Critical Level of Dynamic Buckling of Shallow Arch Structures under the Periodic Load",
+    "venue": "Conference of Korean Society for Noise and Vibration Engineering (KSNVE) 2021"
+  },
+  {
+    "type": "dc",
+    "year": 2020,
+    "abbr": "KASS 2020",
+    "authors": "Lee, D., Ha, H., Shon, S., & Lee, S.",
+    "title": "A Study on the Seismic Performance and System Structural Design of a Ceiling Bracket-typed Modular Connection",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2020"
+  },
+  {
+    "type": "dc",
+    "year": 2019,
+    "abbr": "KAIS 2019",
+    "authors": "Lee, D., Kim, B., Seo, G., Kim, S., & Lee, S.",
+    "title": "Safety review of the Reinforced Concrete Structures through Seismic Performance Evaluation",
+    "venue": "Conference of Korea Academia-Industrial Cooperation Society (KAIS) 2019"
+  },
+  {
+    "type": "dc",
+    "year": 2019,
+    "abbr": "KAIS 2019",
+    "authors": "Choi, B., Kim, D., Lee, D., & Lee, S.",
+    "title": "App. Development for 3-D Visualization of Architectural Drawing using Virtual Reality",
+    "venue": "Conference of Korea Academia-Industrial Cooperation Society (KAIS) 2019"
+  },
+  {
+    "type": "dc",
+    "year": 2019,
+    "abbr": "KASS 2019",
+    "authors": "Lee, D., Kim, B., Seo, G., & Lee, S.",
+    "title": "Safety Review of the Middle-rise RC Structures through Seismic Performance Evaluation",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2019"
+  },
+  {
+    "type": "dc",
+    "year": 2019,
+    "abbr": "KASS 2019",
+    "authors": "Lee, D., Kim, D., Choi, B., & Lee, S.",
+    "title": "3D Simulator App. Development for Architectural Drawing using VR",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2019"
+  },
+  {
+    "type": "dc",
+    "year": 2018,
+    "abbr": "KAIS 2018",
+    "authors": "Jin, S., Lee, D., Shon, S., & Lee, S.",
+    "title": "ICT 드론 접목형 대공간 막구조물의 성능평가 로봇 개발",
+    "venue": "Conference of Korea Academia-Industrial Cooperation Society (KAIS) 2018",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2018,
+    "abbr": "KASS 2018",
+    "authors": "Ha, H., Lee, D., Shon, S., & Lee, S.",
+    "title": "An Experimental Evaluation of the Horizontal Displacement Following Ability of Building Exterior and Building Hardware",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2018"
+  },
+  {
+    "type": "dc",
+    "year": 2018,
+    "abbr": "KASS 2018",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "Optimal Design of Truss Structure Using Quantum-Inspired Evolution algorithm",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2018"
+  },
+  {
+    "type": "dc",
+    "year": 2017,
+    "abbr": "AIK 2017",
+    "authors": "Shon, S., Lee, D., Choi, S., & Lee, S.",
+    "title": "A Dynamic Unstable Behavior of 2-free Nodes Space Structures under the Step Excitation",
+    "venue": "Conference of Architectural Institute of Korea (AIK) 2017"
+  },
+  {
+    "type": "dc",
+    "year": 2017,
+    "abbr": "KASS 2017",
+    "authors": "Choi, S., Lee, D., Shon, S., & Lee, S.",
+    "title": "A Study on Seismic Performance of Displacement Following Ability Improved Cross-Shaped Building Hardware",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2017"
+  },
+  {
+    "type": "dc",
+    "year": 2017,
+    "abbr": "KASS 2017",
+    "authors": "Kwak, E., Lee, D., Lee, S., & Shon, S.",
+    "title": "A Study on Joint Connection Seismic Verification Test of Assembled Lightweight Steel Frame",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2017"
+  },
+  {
+    "type": "dc",
+    "year": 2017,
+    "abbr": "KASS 2017",
+    "authors": "Lee, D., Lee, S., & Shon, S.",
+    "title": "A Study on Shear Buckling Characteristics of Trapezoidal Corrugated Steel Plate",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2017"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "KSMI 2016",
+    "authors": "Lee, D., Kim, K., & Lee, S.",
+    "title": "The Behavior of Building Hardware Following the Structure's Horizontal Displacement",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "KSMI 2016",
+    "authors": "Lee, D., Shon, S., Ha, H., & Lee, S.",
+    "title": "Instability of DDOF Space Truss under the Beating Load",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "AIK 2016",
+    "authors": "Lee, D., Kim, K., Kwak, E., Lee, S., & Shon, S.",
+    "title": "The Behavior of Cruciform Bracket Building Hardware Improved Seismic Resistance",
+    "venue": "Conference of Architectural Institute of Korea (AIK) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "AIK 2016",
+    "authors": "Lee, D., Kim, K., Kwak, E., Lee, S., & Shon, S.",
+    "title": "The Evaluation of Building Hardware Following the Structure's Horizontal Displacement",
+    "venue": "Conference of Architectural Institute of Korea (AIK) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "KASS 2016",
+    "authors": "Shon, S., Lee, D., & Lee, S.",
+    "title": "A Study on Efficient Solar Panel Arrangement of the Hemispherical Geodesic Dome",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "AIK 2016",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Dynamic Instability and Critical Load of 2-degree of Freedom Space Structure under the Beating Load",
+    "venue": "Conference of Architectural Institute of Korea (AIK) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "KSMI 2016",
+    "authors": "Shon, S., Lee, D., & Lee, S.",
+    "title": "A Study on the Classification and Status According to the Retractable-Mechanism of Retractable Roof Structures",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2016"
+  },
+  {
+    "type": "dc",
+    "year": 2016,
+    "abbr": "KSMI 2016",
+    "authors": "Lee, D., Shon, S., & Lee, S.",
+    "title": "Dynamical Instability and Critical Load of SDOF Space-Structures under the Beating Load",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2016",
+    "award": "Excellent Paper Award"
+  },
+  {
+    "type": "dc",
+    "year": 2015,
+    "abbr": "KSMI 2015",
+    "authors": "Shon, S., Lee, D., & Lee, S.",
+    "title": "A Study on the Each Section about Semi-analytic Solution of Space Truss using Homotopy Perturbation",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2015"
+  },
+  {
+    "type": "dc",
+    "year": 2015,
+    "abbr": "KASS 2015",
+    "authors": "Lee, D., Lee, S., Shon, S., & Kwan, B.",
+    "title": "Design Program for the Triangular Grid Structures by Using 3D Mesh Smoothing Algorithm",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2015"
+  },
+  {
+    "type": "dc",
+    "year": 2015,
+    "abbr": "KSMI 2015",
+    "authors": "Lee, D., Lee, S., Hong, J., & Shon, S.",
+    "title": "A Study on a Dynamic Instability of Space Truss Using Homotopy Method",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2015"
+  },
+  {
+    "type": "dc",
+    "year": 2015,
+    "abbr": "KSMI 2015",
+    "authors": "Lee, D., Lee, S., Choi, S., & Shon, S.",
+    "title": "Nonlinear Dynamic Analysis of an Arch Using Multi-stage Homotopy Perturbation Method",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2015"
+  },
+  {
+    "type": "dc",
+    "year": 2014,
+    "abbr": "KSMI 2014",
+    "authors": "Lee, D., Shon, S., Yun, J., & Lee, S.",
+    "title": "An Analytical Solution of SDOF Space Truss by Using Multistage Homotopy Perturbation Method",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2014"
+  },
+  {
+    "type": "dc",
+    "year": 2014,
+    "abbr": "KSMI 2014",
+    "authors": "Yoo, M., Shon, S., Lee, D., Lee, S., & Yu, Y.",
+    "title": "Analysis on the Elastic Shear Buckling Characteristics in accordance with Corrugation Shape of Corrugated Steel Plate",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2014"
+  },
+  {
+    "type": "dc",
+    "year": 2014,
+    "abbr": "KASS 2014",
+    "authors": "Shon, S., Lee, D., Lee, S., Seok, K., Park, S., & Yu, Y.",
+    "title": "A Comparative Study on Genetic Algorithms and differential Evolution Method for Minimum Weight Design of Corrugated Web Beam",
+    "venue": "Conference of Korea Association for Spatial Structures (KASS) 2014"
+  },
+  {
+    "type": "dc",
+    "year": 2014,
+    "abbr": "KSMI 2014",
+    "authors": "Shon, S., Lee, D., Hong, J., Ha, J., & Lee, S.",
+    "title": "Optimal Weight Design of 17-bar Plane Truss using QEA",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2014"
+  },
+  {
+    "type": "dc",
+    "year": 2013,
+    "abbr": "KSMI 2013",
+    "authors": "Shon, S., Ha, J., Lee, D., & Lee, S.",
+    "title": "Optimization Program of Plane Truss using Quantum-inspired Evolution Algorithm",
+    "venue": "Conference of Korea Institute for Structural Maintenance and Inspection (KSMI) 2013"
+  },
+  {
+    "type": "pat",
+    "year": 2022,
+    "abbr": "KR Patent",
+    "title": "Safety Measurement System of Structure Using Drone and Smart Sensor",
+    "venue": "KR 10-2495497 B1",
+    "url": "https://patents.google.com/patent/KR102495497B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "abbr": "KR Patent",
+    "title": "Steel Damper and Frame-type Damping Device Using the Damper and Reinforcing Method Thereof",
+    "venue": "KR 10-2136919 B1",
+    "url": "https://patents.google.com/patent/KR102136919B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "abbr": "KR Patent",
+    "title": "Frame-type Damping Device and Reinforcing Method Using the Same",
+    "venue": "KR 10-2083066 B1",
+    "url": "https://patents.google.com/patent/KR102083066B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "abbr": "KR Patent",
+    "title": "Trolley with Steel Coupling of Channel Type for Membrane Folding Structure",
+    "venue": "KR 10-2083065 B1",
+    "url": "https://patents.google.com/patent/KR102083065B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "abbr": "KR Patent",
+    "title": "Steel Damper and Frame-type Damping Device Using the Damper and Reinforcing Method Thereof",
+    "venue": "KR 10-2074040 B1",
+    "url": "https://patents.google.com/patent/KR102074040B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2020,
+    "abbr": "KR Patent",
+    "title": "Steel Damper and Frame-type Damping Device Using the Damper and Reinforcing Method Thereof",
+    "venue": "KR 10-2074039 B1",
+    "url": "https://patents.google.com/patent/KR102074039B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2019,
+    "abbr": "KR Patent",
+    "title": "Dispersion Load Received Trolley Using for Membrane Folding Structure",
+    "venue": "KR 10-2012094 B1",
+    "url": "https://patents.google.com/patent/KR102012094B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2019,
+    "abbr": "KR Patent",
+    "title": "Solar Panel Module Having Based Steel Frame for Displacement Follow",
+    "venue": "KR 10-1960197 B1",
+    "url": "https://patents.google.com/patent/KR101960197B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2019,
+    "abbr": "KR Patent",
+    "title": "Vibration Isolation Viscoelastic Module for Earthquake Reduction",
+    "venue": "KR 10-1960160 B1",
+    "url": "https://patents.google.com/patent/KR101960160B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2018,
+    "abbr": "KR Patent",
+    "title": "Vibration Isolation Viscoelastic Module for Earthquake Reduction",
+    "venue": "KR 10-1925210 B1",
+    "url": "https://patents.google.com/patent/KR101925210B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2018,
+    "abbr": "KR Patent",
+    "title": "Column Integrated Access Floor",
+    "venue": "KR 10-1857859 B1",
+    "url": "https://patents.google.com/patent/KR101857859B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2018,
+    "abbr": "KR Patent",
+    "title": "Access Floor Having Electrical Wiring Treatment Structure",
+    "venue": "KR 10-1857858 B1",
+    "url": "https://patents.google.com/patent/KR101857858B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2018,
+    "abbr": "KR Patent",
+    "title": "Panel Assembly for Absorption of Lateral Load",
+    "venue": "KR 10-1844645 B1",
+    "url": "https://patents.google.com/patent/KR101844645B1/ko"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Seismic Control Device, Seismic Reinforcing Structure of Opening Building And Reinforcing Method Using Seismic Control Device",
+    "venue": "KR 10-1814904 B1",
+    "url": "https://patents.google.com/patent/KR101814904B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Seismic Reinforcing Structure of Opening of Building And Reinforcing Method Using Segment Type Reinforcing Structure",
+    "venue": "KR 10-1814902 B1",
+    "url": "https://patents.google.com/patent/KR101814902B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Seismic Reinforcing Structure of Opening of Building And Reinforcing Method Using Reinforcing Structure",
+    "venue": "KR 10-1814903 B1",
+    "url": "https://patents.google.com/patent/KR101814903B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Seismic Control Device, Seismic Reinforcing Structure of Opening of Building And Reinforcing Method Using Seismic Control Device",
+    "venue": "KR 10-1803630 B1",
+    "url": "https://patents.google.com/patent/KR101803630B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Solar Panel Mounting Device Having Steel Frame for Displacement Follow",
+    "venue": "KR 10-1803631 B1",
+    "url": "https://patents.google.com/patent/KR101803631B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2017,
+    "abbr": "KR Patent",
+    "title": "Structural Displacement Follow Frame for Building Exterior Materials Installation",
+    "venue": "KR 10-1774942 B1",
+    "url": "https://patents.google.com/patent/KR101774942B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "abbr": "KR Patent",
+    "title": "Seismic Retrofit Method Using Seismic Control Device",
+    "venue": "KR 10-1531786 B1",
+    "url": "https://patents.google.com/patent/KR101531786B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "abbr": "KR Patent",
+    "title": "Seismic Retrofit Method Using Seismic Control Device as Wing Wall",
+    "venue": "KR 10-1531785 B1",
+    "url": "https://patents.google.com/patent/KR101531785B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "abbr": "KR Patent",
+    "title": "Segment Type Reinforcing Structure for Earthquake-proof",
+    "venue": "KR 10-1534431 B1",
+    "url": "https://patents.google.com/patent/KR101534431B1/en"
+  },
+  {
+    "type": "pat",
+    "year": 2015,
+    "abbr": "KR Patent",
+    "title": "Dome Connector for Easy Assembling and Structural Rigidity",
+    "venue": "KR 10-1483902 B1",
+    "url": "https://patents.google.com/patent/KR101483902B1/en"
+  }
+]

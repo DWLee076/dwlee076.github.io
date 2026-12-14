@@ -1,0 +1,34 @@
+---
+import "../styles/global.css";
+import site from "../data/site.json";
+const { title, active } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const nav = ["about", "news", "publications", "research", "cv", "contact"];
+const href = (n) => (n === "about" ? `${base}/` : `${base}/${n}/`);
+const updated = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title ? `${title} | ${site.firstName} ${site.lastName}` : `${site.firstName} ${site.lastName} | Structural Engineering`}</title>
+  <meta name="description" content="Donwoo Lee — structural engineering researcher at KOREATECH." />
+  {site.noindex && <meta name="robots" content="noindex, nofollow" />}
+  <script is:inline>
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+  </script>
+</head>
+<body>
+  <nav><div class="nav-in">
+    <a class="brand" href={href("about")}><b>{site.firstName}</b> {site.lastName}</a>
+    <button class="burger" aria-label="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <div class="links">
+      {nav.map((n) => <a href={href(n)} class={active === n ? "on" : ""}>{n}</a>)}
+      <button class="theme" title="dark / light" onclick="const d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">◐</button>
+    </div>
+  </div></nav>
+  <main><slot /></main>
+  <footer>© {new Date().getFullYear()} {site.firstName} {site.lastName} · Last updated {updated}</footer>
+</body>
+</html>

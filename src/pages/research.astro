@@ -1,0 +1,18 @@
+---
+import Base from "../layouts/Base.astro";
+import profile from "../data/profile.json";
+import projects from "../data/projects.json";
+---
+<Base title="research" active="research">
+  <h1 class="title">research</h1>
+  <p class="desc">Fields of interest and funded research projects.</p>
+  <h2>fields of interest</h2>
+  <div class="kw">{profile.keywords.map((k) => <span class="tag">{k}</span>)}</div>
+  <h2>research projects</h2>
+  <div class="cv"><ul>
+    {projects.map((p) => (
+      <li><div class="when">{p.period}</div>
+        <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}>{p.role}</span>{p.title}<div class="sub">{p.funding}</div></div></li>
+    ))}
+  </ul></div>
+</Base>

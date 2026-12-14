@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import Pub from "../components/Pub.astro";
+import pubs from "../data/publications.json";
+
+const count = (types) => pubs.filter((p) => p.year && types.includes(p.type)).length;
+const stats = [
+  ["Int'l Journals", count(["ij"])],
+  ["Domestic Journals", count(["dj"])],
+  ["Conference Papers", count(["ic", "dc"])],
+  ["Technical Articles", count(["tech"])],
+  ["Patents", count(["pat"])],
+];
+const PENDING = "Under Review / In Preparation";
+const groups = {};
+for (const p of pubs) (groups[p.year || PENDING] ||= []).push(p);
+const keys = Object.keys(groups).sort((a, b) => (a === PENDING ? -1 : b === PENDING ? 1 : +b - +a));
+const filters = [["all", "All"], ["ij", "International Journal"], ["dj", "Domestic Journal"], ["conf", "Conference"], ["tech", "Technical Article"], ["pat", "Patent"]];
+---
+<Base title="publications" active="publications">
+  <h1 class="title">publications</h1>
+  <p class="desc">Journal articles, conference presentations, technical articles and patents. <b>D. Lee</b> is underlined.</p>
+  <div class="stats">{stats.map(([l, n]) => <div class="stat"><b>{n}</b><span>{l}</span></div>)}</div>
+  <input class="search" id="q" placeholder="Search title, author, journal…  (e.g. truss, LSTM, Buildings)" />
+  <div class="filters" id="filters">
+    {filters.map(([k, l]) => <button class={`chip${k === "all" ? " on" : ""}`} data-k={k} type="button">{l}</button>)}
+  </div>
+  <div id="publist">
+    {keys.map((k) => (
+      <div class="yeargroup">
+        <div class="pubyear">{k}</div>
+        {groups[k].map((p) => <Pub p={p} />)}
+      </div>
+    ))}
+  </div>
+  <p class="desc" id="empty" hidden>No results.</p>
+
+  <script>
+    const q = document.getElementById("q") as HTMLInputElement;
+    let filt = "all";
+    const match = (t: string) => filt === "all" || t === filt || (filt === "conf" && (t === "ic" || t === "dc"));
+    function apply() {
+      const s = q.value.trim().toLowerCase();
+      let any = false;
+      document.querySelectorAll<HTMLElement>(".yeargroup").forEach((g) => {
+        let shown = 0;
+        g.querySelectorAll<HTMLElement>(".pub").forEach((el) => {
+          const ok = match(el.dataset.type!) && (!s || el.dataset.search!.includes(s));
+          el.hidden = !ok;
+          if (ok) shown++;
+        });
+        g.hidden = shown === 0;
+        if (shown) any = true;
+      });
+      document.getElementById("empty")!.hidden = any;
+    }
+    document.getElementById("filters")!.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>(".chip");
+      if (!b) return;
+      filt = b.dataset.k!;
+      document.querySelectorAll(".chip").forEach((x) => x.classList.toggle("on", x === b));
+      apply();
+    });
+    q.addEventListener("input", apply);
+  </script>
+</Base>

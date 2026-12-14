@@ -1,0 +1,19 @@
+---
+import Base from "../layouts/Base.astro";
+import site from "../data/site.json";
+import cv from "../data/cv.json";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Base title="cv" active="cv">
+  <h1 class="title">cv</h1>
+  <p class="desc">Curriculum vitae
+    {site.cvPdf && <>&nbsp;<a class="btn" href={`${base}/files/${site.cvPdf}`} target="_blank" rel="noopener">⬇ PDF</a></>}
+  </p>
+  {cv.map((s) => (
+    <div class="cv"><h3>{s.section}</h3><ul>
+      {s.items.map((i) => (
+        <li><div class="when">{i.when}</div><div class="what"><span set:html={i.what} />{i.detail && <div class="sub">{i.detail}</div>}</div></li>
+      ))}
+    </ul></div>
+  ))}
+</Base>

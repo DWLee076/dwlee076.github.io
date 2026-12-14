@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import site from "../data/site.json";
+---
+<Base title="contact" active="contact">
+  <h1 class="title">contact</h1>
+  <p class="desc">If you have any questions, please send me an email.</p>
+  <div class="cv"><ul>
+    <li><div class="when">Email</div><div class="what"><a href={`mailto:${site.email}`}>{site.email}</a></div></li>
+    <li><div class="when">Institution</div><div class="what">{site.institution}</div></li>
+    <li><div class="when">Address</div><div class="what">{site.address}<div class="sub">{site.addressKo}</div></div></li>
+    <li><div class="when">Profiles</div><div class="what">
+      <a href={site.scholar} target="_blank" rel="noopener">Google Scholar</a> ·
+      <a href={site.orcid} target="_blank" rel="noopener">ORCID {site.orcidId}</a></div></li>
+  </ul></div>
+</Base>

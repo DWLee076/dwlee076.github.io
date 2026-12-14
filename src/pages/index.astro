@@ -1,0 +1,43 @@
+---
+import Base from "../layouts/Base.astro";
+import Pub from "../components/Pub.astro";
+import site from "../data/site.json";
+import profile from "../data/profile.json";
+import news from "../data/news.json";
+import pubs from "../data/publications.json";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const selected = pubs.filter((p) => p.selected);
+---
+<Base active="about">
+  <h1 class="title"><b>{site.firstName}</b> {site.lastName}</h1>
+  <p class="desc">{site.tagline}</p>
+  <div class="profile">
+    {site.photo
+      ? <img class="avatar" src={`${base}/images/${site.photo}`} alt={`${site.firstName} ${site.lastName}`} style="object-fit:cover" />
+      : <div class="avatar">DL</div>}
+    <div class="addr">{site.addressShort.map((l) => <>{l}<br /></>)}</div>
+  </div>
+  <p>Donwoo Lee is a future fusion researcher incorporating various technologies with structural engineering.
+  He is a Postdoctoral Researcher at the School of Industrial Design &amp; Architectural Engineering,
+  Korea University of Technology &amp; Education (KOREATECH), and serves as Technical Director of the
+  Korean Association for Spatial Structures (KASS).</p>
+  <p>His research focuses on structural optimization using quantum-based and meta-heuristic algorithms,
+  machine-learning and physics-informed prediction of seismic responses, and the design of timber,
+  steel and large-span spatial structures.</p>
+  <div class="kw">{profile.keywords.map((k) => <span class="tag">{k}</span>)}</div>
+  <div class="clear"></div>
+
+  <h2><a href={`${base}/news/`}>news</a></h2>
+  <table class="news">
+    {news.slice(0, 5).map((n) => <tr><td class="d">{n.date}</td><td set:html={n.text} /></tr>)}
+  </table>
+
+  <h2><a href={`${base}/publications/`}>selected publications</a></h2>
+  {selected.map((p) => <Pub p={p} />)}
+
+  <div class="social">
+    <a href={`mailto:${site.email}`}>✉ Email</a>
+    <a href={site.scholar} target="_blank" rel="noopener">Google Scholar</a>
+    <a href={site.orcid} target="_blank" rel="noopener">ORCID</a>
+  </div>
+</Base>
