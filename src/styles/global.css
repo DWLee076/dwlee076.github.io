@@ -191,3 +191,10 @@ html:not([data-lang=en]) body{word-break:keep-all}
 .abbr span span{background:none!important;padding:0;display:inline;border-radius:0}
 .abbr span.c-scopus{background:#2a8c4a}
 .abbr span.c-kci{background:#00369f}
+.goal{margin-top:.35rem}
+.goal summary{cursor:pointer;font-size:.85rem;font-weight:600;color:var(--accent);list-style:none;display:inline-flex;align-items:center;gap:.3rem}
+.goal summary::-webkit-details-marker{display:none}
+.goal summary::after{content:"▸";transition:transform .15s}
+.goal[open] summary::after{transform:rotate(90deg)}
+.goal>div{margin-top:.45rem;padding:.7rem .9rem;background:var(--bg2,rgba(127,127,127,.07));border-left:3px solid var(--accent);border-radius:4px;font-size:.9rem;line-height:1.65;color:var(--text)}
+.goal p{margin:0}.cv .goal ul{list-style:disc;margin:.4rem 0 0;padding-left:1.2rem}.cv .goal li{display:list-item;padding:0;margin:.15rem 0;border:0}

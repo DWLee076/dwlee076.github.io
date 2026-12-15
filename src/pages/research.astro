@@ -5,6 +5,8 @@ import profile from "../data/profile.json";
 import projects from "../data/projects.json";
 const en = (s) => s.replace("현재", "Current");
 const now = new Date().toISOString().slice(0, 7).replace("-", ".");
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const goal = (g) => !g ? "" : Array.isArray(g) ? `<p>${esc(g[0])}</p><ul>${g.slice(1).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p>${esc(g)}</p>`;
 const ongoing = (p) => { const e = p.period.split("–")[1]?.trim() || ""; return e === "현재" || e >= now; };
 ---
 <Base title="research" active="research">
@@ -17,7 +19,8 @@ const ongoing = (p) => { const e = p.period.split("–")[1]?.trim() || ""; retur
     {projects.map((p) => (
       <li><div class="when"><T ko={p.period} en={en(p.period)} /></div>
         <div class="what"><span class={`role ${p.role === "RA" ? "ra" : ""}`}><T ko={p.role === "PI" ? "연구책임자" : "참여연구원"} en={p.role} /></span><T ko={p.titleKo || p.title} en={p.title || p.titleKo} />{ongoing(p) && <span class="live"><T ko="수행 중" en="Ongoing" /></span>}
-          <div class="sub"><T ko={p.program ? `${p.fundingKo} · ${p.program}` : p.fundingKo} en={p.funding} /></div></div></li>
+          <div class="sub"><T ko={[p.agencyKo, p.programKo].filter(Boolean).join(" · ")} en={[p.agency, p.program].filter(Boolean).join(" · ")} /></div>
+          {(p.goalKo || p.goal) && <details class="goal"><summary><T ko="연구목표" en="Objectives" /></summary><T as="div" html ko={goal(p.goalKo || p.goal)} en={goal(p.goal || p.goalKo)} /></details>}</div></li>
     ))}
   </ul></div>
 </Base>

@@ -3,84 +3,174 @@
     "period": "2026.03 – 2031.02",
     "role": "PI",
     "titleKo": "실시간 구조물 헬스모니터링을 위한 양자 영감 그래프 신경망 기반 물리정보 역문제 해법",
-    "title": "",
-    "program": "세종과학펠로우십",
-    "funding": "NRF, Ministry of Science and ICT",
-    "fundingKo": "한국연구재단 (과학기술정보통신부)"
+    "title": "Physics-Informed Inverse Problem Solving with Quantum-Inspired Graph Neural Networks for Real-time Structural Health Monitoring",
+    "agencyKo": "한국연구재단",
+    "agency": "National Research Foundation of Korea (NRF)",
+    "programKo": "우수연구-세종과학펠로우십(국내트랙)",
+    "program": "Sejong Science Fellowship (Domestic Track)",
+    "goalKo": [
+      "양자 메타휴리스틱스 최적화 기반 그래프 신경망을 활용하여 물리정보가 내재된 실시간 구조물 헬스 모니터링 프레임워크를 개발하는 것을 최종 목표로 하며, 아래의 세 가지 핵심 알고리즘 개발과 실험적 검증을 수행한다.",
+      "(핵심 알고리즘 Ⅰ) 큐비트 중첩 상태로 하이퍼파라미터를 탐색하고 양자 터널링으로 국소 최적해를 탈출하는 QI-Optimizer 구현",
+      "(핵심 알고리즘 Ⅱ) 평형방정식과 변형 적합성을 손실 함수에 내재시켜 센서 응답으로부터 손상을 역추정하는 Physics-Informed 역문제 프레임워크 개발",
+      "(핵심 알고리즘 Ⅲ) 양자 간섭 원리로 GNN 모델을 결합하여 신뢰구간을 제공하는 QI-Ensemble 구축",
+      "(통합 시스템 개발) 센서 네트워크·GPU 기반 손상 추정 엔진·실시간 대시보드를 End-to-End로 연결한 통합 SHM 시스템을 개발하고, 실제 건축물 3개소에서 6개월 이상 검증하여 TRL 5 달성"
+    ],
+    "goal": [
+      "The final goal is a physics-informed, real-time structural health monitoring framework built on graph neural networks optimized by quantum metaheuristics, through three core algorithms and experimental validation.",
+      "(Core algorithm I) QI-Optimizer: explores hyperparameters with qubit superposition and escapes local optima through quantum tunneling",
+      "(Core algorithm II) A physics-informed inverse-problem framework that embeds equilibrium equations and strain compatibility in the loss function to back-estimate damage from sensor responses",
+      "(Core algorithm III) QI-Ensemble: combines GNN models through quantum interference to provide confidence intervals",
+      "(Integrated system) An end-to-end SHM system linking the sensor network, a GPU-based damage estimation engine and a real-time dashboard, validated on three real buildings for over six months to reach TRL 5"
+    ]
   },
   {
     "period": "2023.06 – 2026.05",
     "role": "PI",
-    "titleKo": "트러스 및 돔구조물의 최적 설계를 위한 양자 전산 기반 최적화 알고리즘 개발 및 신경망 구조를 이용한 위상 예측",
+    "titleKo": "트러스 및 돔 구조물의 최적 설계를 위한 양자전산 기반 최적화 알고리즘 개발 및 신경망 구조를 이용한 위상 예측",
     "title": "Development of Quantum-Based Optimization Algorithm for Optimal Design of Truss and Dome Structures and Prediction of Topology Using Neural Network",
-    "program": "학문균형발전지원사업(창의도전)",
-    "funding": "National Research Foundation of Korea (NRF), Ministry of Education",
-    "fundingKo": "한국연구재단 (교육부)"
+    "agencyKo": "한국연구재단",
+    "agency": "National Research Foundation of Korea (NRF)",
+    "programKo": "창의도전연구기반지원",
+    "program": "Creative Challenge Research Program",
+    "goalKo": "Q-bit의 확률 정보 누적을 통해 연산하는 양자전산 기반의 QCS(Quantum based Crow Search) 알고리즘을 개발하여 트러스 및 돔 구조물의 최소중량 설계를 수행하고, 좌표로 표현된 설계 결과와 신경망 구조 시스템을 이용하여 최소중량을 갖는 구조물을 예측하는 것을 최종 목표로 한다.",
+    "goal": "Develop QCS (Quantum-based Crow Search), a quantum-computing-based algorithm that computes by accumulating the probability information of Q-bits, apply it to minimum-weight design of truss and dome structures, and predict minimum-weight structures from coordinate-based design results using a neural network."
   },
   {
     "period": "2026.04 – 2030.12",
     "role": "RA",
     "titleKo": "200m급 목구조 대공간 건축물 건설 기술 개발",
-    "title": "",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
-    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
+    "title": "Development of 200m-scale Wooden Large Space Structure Building Technology",
+    "agencyKo": "국토교통과학기술진흥원",
+    "agency": "Korea Agency for Infrastructure Technology Advancement (KAIA)",
+    "goalKo": "건설 분야 탄소중립 실현을 위한 비정형 목조 대공간 건축물의 재료·설계·환경·시공 및 유지관리 기술 자립화 및 글로벌 시장 선도",
+    "goal": "Achieve self-reliance in materials, design, environment, construction and maintenance technologies for free-form timber large-space buildings, toward carbon neutrality in construction, and lead the global market."
   },
   {
     "period": "2024.05 – 2029.04",
     "role": "RA",
     "titleKo": "목강 하이브리드 전개형 가변형상 구조물의 형태 및 응력의 최적제어",
-    "title": "Optimal Form-finding and Stress Control of Deployable Type Variable-geometry Structures with Timber and Steel Hybrid",
-    "program": "개인기초연구(중견)",
-    "funding": "NRF, Ministry of Science and ICT",
-    "fundingKo": "한국연구재단 (과학기술정보통신부)"
+    "title": "Optimal Form-finding and Stress Control of Deployable Typed Variable Geometry Structures with Timber and Steel Hybrid",
+    "agencyKo": "한국연구재단",
+    "agency": "National Research Foundation of Korea (NRF)",
+    "programKo": "우수연구-중견연구/후속(유형1)",
+    "program": "Mid-career Researcher Program, Follow-up (Type 1)",
+    "goalKo": "2019.03 ~ 2024.02 5년간 수행한 과제의 후속 연구로, 선행연구에서 개발·제안된 하이브리드 구조물 구동장치의 해석 알고리즘, 구동방식에 따른 제어 기술, 변위 제어 기술 등을 목강 하이브리드 구조물, 전개형 구조물, 텐세그리티 구조 시스템과 같은 가변형상 구조물의 제어 기술에 적용하여 미래형 구조물의 선도적 기술을 개발한다.",
+    "goal": "A follow-up to the five-year project of 2019.03 – 2024.02. The analysis algorithms for hybrid-structure drive units, drive-dependent control and displacement control developed in that project are applied to the control of variable-geometry structures such as timber–steel hybrid, deployable and tensegrity systems, to develop leading technology for future structures."
   },
   {
     "period": "2023.09 – 2024.08",
     "role": "RA",
-    "title": "Development Planning of 200m-scale Wooden Large space Structure Building Technology",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
-    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
+    "titleKo": "200m급 목구조 대공간 건축물 건설 기술 개발 기획",
+    "title": "Development Planning of 200m-scale Wooden Large Space Structure Building Technology",
+    "agencyKo": "국토교통과학기술진흥원",
+    "agency": "Korea Agency for Infrastructure Technology Advancement (KAIA)",
+    "programKo": "국토교통연구기획",
+    "program": "MOLIT R&D Planning",
+    "goalKo": "2050 탄소중립 실현을 위해 목재를 활용한 200m급 대공간 목구조 건축물의 설계·시공·유지관리 핵심기술 개발 및 실증 기획",
+    "goal": "Plan the development and demonstration of core design, construction and maintenance technologies for 200m-scale timber large-space buildings, toward 2050 carbon neutrality."
   },
   {
-    "period": "2019.05 – 2024.02",
+    "period": "2019.03 – 2024.02",
     "role": "RA",
-    "title": "Optimal Driving System and Displacement Control Techniques for Open/Deploy Hybrid Space Structures",
-    "funding": "NRF, Ministry of Science and ICT",
-    "fundingKo": "한국연구재단 (과학기술정보통신부)"
+    "titleKo": "개폐/전개식 하이브리드 공간구조물의 최적구동시스템과 변위제어기법",
+    "title": "Optimal Driving System and Displacement Control Method for the Retractable/Deployable Hybrid Spacial Structures",
+    "agencyKo": "한국연구재단",
+    "agency": "National Research Foundation of Korea (NRF)",
+    "programKo": "(유형1-2) 중견연구",
+    "program": "Mid-career Researcher Program (Type 1-2)",
+    "goalKo": "케이블·막·쉘·공간구조는 넓은 공간을 형성하기 쉬워 개폐식 지붕 등에 적용되기 시작했으나, 국내 연구는 초기 단계이며 구동·제어 알고리즘을 적용한 효율적인 구조 연구는 많지 않다. 본 연구는 개폐/전개식 하이브리드 공간구조물의 최적구동시스템과 변위제어기법에 관한 실험적·해석적 연구와 관련 해석프로그램 개발을 목표로 한다.",
+    "goal": "Cable, membrane, shell and spatial structures are increasingly used for retractable roofs, but domestic research is at an early stage and few studies apply drive and control algorithms. This project carries out experimental and analytical research on the optimal driving system and displacement control of retractable/deployable hybrid spatial structures, and develops the related analysis programs."
   },
   {
     "period": "2015.07 – 2022.12",
     "role": "RA",
+    "titleKo": "구동시스템 및 시공기술 개발",
     "title": "Development of Drive System and Construction Technology",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
-    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
+    "agencyKo": "국토교통과학기술진흥원",
+    "agency": "Korea Agency for Infrastructure Technology Advancement (KAIA)",
+    "programKo": "도시건축연구사업(R&D)",
+    "program": "Urban Architecture Research Program",
+    "goalKo": [
+      "기존 대비 10% 향상된 경제성과 최소 50년 개폐 성능이 확보된 개폐식 대공간 건축물의 설계 엔지니어링 핵심기술을 개발하여 해당 기술의 국산화 및 해외시장 진출을 지향한다.",
+      "연성 개폐식 대공간 건축물 통합설계시스템 개발",
+      "구동시스템 및 시공기술 개발",
+      "스마트 제어 및 운영기술 개발"
+    ],
+    "goal": [
+      "Develop core design-engineering technologies for retractable large-space buildings with 10% better cost efficiency and at least 50 years of opening/closing performance, for localization and entry into overseas markets.",
+      "Integrated design system for flexible retractable large-space buildings",
+      "Drive system and construction technology",
+      "Smart control and operation technology"
+    ]
   },
   {
     "period": "2015.06 – 2016.05",
     "role": "RA",
+    "titleKo": "지진에너지 흡수형 브라켓을 사용한 내진성능 보증형 무용접 하지철물의 개발",
     "title": "Development of Earthquake Resistant Performance Guaranteed Non-welded Building Hardware Using Earthquake Energy Absorption Bracket",
-    "funding": "Korea Technology and Information Promotion Agency for SMEs",
-    "fundingKo": "중소기업기술정보진흥원"
+    "agencyKo": "중소기업기술정보진흥원",
+    "agency": "Korea Technology and Information Promotion Agency for SMEs (TIPA)",
+    "programKo": "첫걸음R&D-주관기관(단독과제)",
+    "program": "First Step R&D Program",
+    "goalKo": [
+      "국내외 내진설계 기준을 만족하는 내진성능 보장형 무용접 트러스 하지철물 개발",
+      "장선의 패스너 유격 거리의 정량화",
+      "장선의 패스너 유격 거리를 활용한 구조체의 횡방향 및 종방향 변형 추종성능의 정량화",
+      "시제품의 개발 및 진동대 실험을 통한 내진성능 검증",
+      "검증된 내진성능을 활용한 신제품 생산"
+    ],
+    "goal": [
+      "Non-welded truss sub-framing with guaranteed seismic performance that meets domestic and international seismic design codes",
+      "Quantifying the fastener clearance of joists",
+      "Quantifying the lateral and longitudinal deformation-following performance of the structure using that clearance",
+      "Prototype development and seismic verification by shaking-table tests",
+      "New product production based on the verified seismic performance"
+    ]
+  },
+  {
+    "period": "2014.10 – 2015.06",
+    "role": "RA",
+    "titleKo": "건축물 대상 3D 프린팅 장비 및 설계기술 개발 기획",
+    "title": "",
+    "agencyKo": "국토교통과학기술진흥원",
+    "agency": "Korea Agency for Infrastructure Technology Advancement (KAIA)",
+    "programKo": "국토교통연구기획",
+    "program": "MOLIT R&D Planning",
+    "goalKo": [
+      "기획 산출물인 건축 3D 프린팅 융합기술이 글로벌 시장 리드형 기술로 자리매김할 수 있는 연구기획을 목표로 한다.",
+      "글로벌 시장에서 통용 가능한 기술 개발을 위한 소요기술 도출과 연구우선순위 결정",
+      "연구단계·연구전략·핵심역량을 고려한 세세부별 연구과제 로드맵 작성",
+      "3D 프린팅 기반 스마트 건축물과 차세대 와해성 기술융합을 통한 신규 산업 창출이 가능한 기획 결과물 도출"
+    ],
+    "goal": [
+      "Plan research so that 3D-printing convergence technology for buildings can become a global market-leading technology.",
+      "Derive the technologies needed to compete globally and set research priorities",
+      "Draw up a roadmap of sub-projects considering research stages, strategy and core competencies",
+      "Produce a plan enabling new industries through 3D-printing-based smart buildings and next-generation disruptive technologies"
+    ]
   },
   {
     "period": "2014.05 – 2017.04",
     "role": "RA",
+    "titleKo": "강재절감형 혁신적 강판 판넬 건축 구조시스템의 개발",
     "title": "Development of Structural System Based on Innovative and Material Saving Steel Panel",
-    "funding": "NRF, Ministry of Science and ICT",
-    "fundingKo": "한국연구재단 (과학기술정보통신부)"
+    "agencyKo": "한국연구재단",
+    "agency": "National Research Foundation of Korea (NRF)",
+    "programKo": "도약연구지원",
+    "program": "Leap Research Program",
+    "goalKo": "강판 판넬 골의 역학적 우수성을 활용한 강재 절감형 철골조 구조시스템과, 강판 판넬의 골을 지진에너지 흡수장치로 활용한 내진·제진 디바이스를 개발한다. 형상탐색 및 형상 최적화 프로그램, 재하실험 및 Pseudo-dynamic Test, 재료·기하학적 비선형 지진응답해석 프로그램, 통합설계 프로그램 등 핵심기술을 통해 형상이 최적화되고 성능이 보증된 강판 판넬 구조시스템과 그 설계법을 제시하는 것을 최종 목표로 한다.",
+    "goal": "Develop a material-saving steel-frame system that exploits the mechanical advantages of corrugated steel panels, and seismic/damping devices that use the corrugations as earthquake-energy absorbers. Through shape-finding and shape-optimization programs, loading and pseudo-dynamic tests, a materially and geometrically nonlinear seismic response analysis program and an integrated design program, the final goal is a shape-optimized, performance-guaranteed steel panel structural system and its design method."
   },
   {
     "period": "2012.04 – 2015.02",
     "role": "RA",
+    "titleKo": "비정형 곡면구조 솔라패널 최적배치 프로그램 개발 및 시제품 개발",
     "title": "Development of Solar Panel Optimal Arrangement Program for Maximizing Solar Power Efficiency of Freeform Structures",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
-    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
-  },
-  {
-    "period": "2012.04 – 2015.02",
-    "role": "RA",
-    "title": "Development of Damper System for Construction Using Curved Corrugated Steel Plate",
-    "funding": "KAIA, Ministry of Land, Infrastructure and Transport",
-    "fundingKo": "국토교통과학기술진흥원 (국토교통부)"
+    "agencyKo": "국토교통과학기술진흥원",
+    "agency": "Korea Agency for Infrastructure Technology Advancement (KAIA)",
+    "programKo": "창의도전연구",
+    "program": "Creative Challenge Research",
+    "goalKo": "비정형 구조물의 재생에너지 활용 방안으로, 비정형 구조체에 대한 솔라패널의 적용기법과 설계 시스템을 연구하여 비정형 곡면구조 솔라패널 최적배치 프로그램과 시제품을 개발한다. 1차년도에는 정형 곡면구조를, 2차년도에는 비정형 파사드 구조물로 곡면의 차수를 확장하여 삼각형 솔라패치 구조모델링을 연구한다.",
+    "goal": "As a way to use renewable energy on free-form structures, study application techniques and a design system for solar panels on free-form bodies, and develop an optimal solar-panel arrangement program and prototype. Triangular solar-patch modeling is studied on regular curved surfaces in year 1 and extended to free-form façades in year 2."
   }
 ]
