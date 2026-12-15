@@ -10,7 +10,7 @@ const en = (s) => s.replace("현재", "Current");
 const awardItems = awards.map((a) => {
   const o = names.orgs[a.org] || { ko: a.org, en: a.org };
   const t = names.awards[a.award];
-  return { when: a.date.replace("-", "."), ko: `${t.ko}, ${o.ko}`, en: `${t.en}, ${o.en}`, detail: a.paper };
+  return { when: a.date.replace("-", "."), ko: `${t.ko}, ${o.ko}`, en: `${t.en}, ${o.en}`, detail: a.paper, detailKo: a.paperKo };
 });
 ---
 <Base title="cv" active="cv">

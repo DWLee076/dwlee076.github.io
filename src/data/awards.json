@@ -1,15 +1,107 @@
 [
-  { "date": "2025-11", "org": "KASS", "award": "best", "paper": "Derivation of Pareto Optimal Front for Reinforced Concrete Frame Structure Using NSGA-Ⅱ" },
-  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Maximum Inter-story Drift Prediction of RC Structure Using Graph Neural Networks" },
-  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Study on the Exploration-exploitation Balance in Truss Optimization Based on the PS-QDE Algorithm" },
-  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Development of an Optimization Framework for Embodied Carbon Reduction of Multi-material Truss Structures" },
-  { "date": "2025-11", "org": "KASS", "award": "excellent", "paper": "Nonlinear Structural Response Prediction Using Physics-informed Deep Learning with Dynamic Weights" },
-  { "date": "2025-04", "org": "AIK", "award": "encouragement", "paper": "Study on the Necessity of a Safety Review in Steps Through the Demolition Simulation of Buildings" },
-  { "date": "2025-03", "org": "KASS", "award": "excellent", "paper": "A Study on the Hyper-parameter Optimization Using Meta-heuristics Algorithm" },
-  { "date": "2023-02", "org": "KOREATECH", "award": "president", "paper": "Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures" },
-  { "date": "2022-03", "org": "KASS", "award": "excellent", "paper": "Verification of Convergence Performance of Q-HS Algorithm Using Benchmark Function" },
-  { "date": "2022-03", "org": "KASS", "award": "excellent", "paper": "Design and Structural Analysis of Drone Protective Cage Using Carbon Materials" },
-  { "date": "2018-11", "org": "KAIS", "award": "excellent", "paper": "Development of Performance Evaluation Robot for Large Space Membrane Structures with ICT Drones" },
-  { "date": "2017-03", "org": "KASS", "award": "excellent", "paper": "A Study on Horizontal Displacement Following Ability of Welded and Non-welded Building Hardware" },
-  { "date": "2016-03", "org": "KSMI", "award": "excellent", "paper": "Dynamical Instability and Critical Load of SDOF Space-Structures under the Beating Load" }
+  {
+    "date": "2026-06",
+    "org": "KASS",
+    "award": "bestPres",
+    "paperKo": "개선된 PI-LSTM 기반 구조물 비선형 거동 및 파라미터 예측",
+    "paper": "Prediction of Nonlinear Structural Behavior and Parameters Based on an Improved PI-LSTM"
+  },
+  {
+    "date": "2026-06",
+    "org": "KASS",
+    "award": "bestPres",
+    "paperKo": "KOSHA 산업안전보건실태조사를 활용한 건설현장 사고 영향 분석",
+    "paper": "An Analysis of Construction Site Accident Influencing Factors Based on KOSHA Industrial Safety and Health Survey Data"
+  },
+  {
+    "date": "2025-11",
+    "org": "KASS",
+    "award": "bestPres",
+    "paperKo": "NSGA-Ⅱ를 이용한 철근콘크리트 프레임 구조의 파레토 최적 전선 도출",
+    "paper": "Derivation of Pareto Optimal Front for Reinforced Concrete Frame Structure Using NSGA-Ⅱ"
+  },
+  {
+    "date": "2025-11",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "그래프 신경망을 이용한 RC 건축물의 최대층간변위 예측",
+    "paper": "Maximum Inter-story Drift Prediction of RC Structure Using Graph Neural Networks"
+  },
+  {
+    "date": "2025-11",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "PS-QDE 기반 트러스 최적화의 탐색-활용 균형에 관한 연구",
+    "paper": "Study on the Exploration-exploitation Balance in Truss Optimization Based on the PS-QDE Algorithm"
+  },
+  {
+    "date": "2025-11",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "내재탄소 저감을 위한 다중재료 트러스 구조물의 최적화 프레임워크 개발",
+    "paper": "Development of an Optimization Framework for Embodied Carbon Reduction of Multi-material Truss Structures"
+  },
+  {
+    "date": "2025-11",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "동적 가중치를 활용한 물리 기반 딥러닝의 구조물 비선형 응답 예측",
+    "paper": "Nonlinear Structural Response Prediction Using Physics-informed Deep Learning with Dynamic Weights"
+  },
+  {
+    "date": "2025-05",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "메타휴리스틱스 알고리즘을 활용한 하이퍼파라미터 최적화 연구",
+    "paper": "A Study on the Hyper-parameter Optimization Using Meta-heuristics Algorithm"
+  },
+  {
+    "date": "2025-04",
+    "org": "AIK",
+    "award": "encouragement",
+    "paperKo": "건축물 해체 시뮬레이션을 통한 단계별 안전성 검토의 필요성 연구",
+    "paper": "Study on the Necessity of a Safety Review in Steps Through the Demolition Simulation of Buildings"
+  },
+  {
+    "date": "2023-02",
+    "org": "KOREATECH",
+    "award": "president",
+    "paperKo": "트러스 구조물의 중량 최적화를 위한 양자 전산 기반 Q-HS 알고리즘 개발",
+    "paper": "Development of Quantum-Based Q-HS Algorithm for Weight Optimization of Truss Structures"
+  },
+  {
+    "date": "2022-05",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "Benchmark Function을 이용한 Q-HS 알고리즘의 수렴성능 검증",
+    "paper": "Verification of Convergence Performance of Q-HS Algorithm Using Benchmark Function"
+  },
+  {
+    "date": "2022-05",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "카본소재를 활용한 Drone Protective Cage의 설계 및 구조해석",
+    "paper": "Design and Structural Analysis of Drone Protective Cage Using Carbon Materials"
+  },
+  {
+    "date": "2018-11",
+    "org": "KAIS",
+    "award": "excellent",
+    "paperKo": "ICT 드론 접목형 대공간 막구조물의 성능평가 로봇 개발",
+    "paper": "Development of Performance Evaluation Robot for Large Space Membrane Structures with ICT Drones"
+  },
+  {
+    "date": "2017-05",
+    "org": "KASS",
+    "award": "excellentPres",
+    "paperKo": "변위추종능력이 개선된 십자형 브라켓 하지철물의 내진성능에 관한 연구",
+    "paper": "A Study on Seismic Performance of Displacement Following Ability Improved Cross-Shaped Building Hardware"
+  },
+  {
+    "date": "2016-10",
+    "org": "KSMI",
+    "award": "excellentPres",
+    "paperKo": "맥놀이 하중을 받는 SDOF 공간구조물의 동적 불안정 현상과 임계하중",
+    "paper": "Dynamical Instability and Critical Load of SDOF Space-Structures under the Beating Load"
+  }
 ]
