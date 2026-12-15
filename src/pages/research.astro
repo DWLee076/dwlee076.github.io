@@ -3,6 +3,12 @@ import Base from "../layouts/Base.astro";
 import T from "../components/T.astro";
 import profile from "../data/profile.json";
 import projects from "../data/projects.json";
+import pubs from "../data/publications.json";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const paper = (t) => pubs.find((p) => p.title.startsWith(t));
+const plink = (p) => (p.doi ? `https://doi.org/${p.doi}` : p.url || (p.pdf ? `${base}/files/papers/${p.pdf}` : "#"));
+const proj = (t) => projects.find((p) => (p.titleKo || p.title).startsWith(t));
+const short = (p) => p.period.slice(0, 4) + "–" + (p.period.split("–")[1] || "").trim().slice(0, 4);
 const en = (s) => s.replace("현재", "Current");
 const now = new Date().toISOString().slice(0, 7).replace("-", ".");
 const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
@@ -11,9 +17,21 @@ const ongoing = (p) => { const e = p.period.split("–")[1]?.trim() || ""; retur
 ---
 <Base title="research" active="research">
   <h1 class="title"><T ko="연구" en="research" /></h1>
-  <p class="desc"><T ko="관심 연구 분야와 수행 연구과제입니다." en="Fields of interest and funded research projects." /></p>
-  <h2><T ko="관심 분야" en="fields of interest" /></h2>
-  <div class="kw">{profile.keywords.map((k) => <span class="tag">{k}</span>)}</div>
+  <p class="desc"><T ko="주요 연구 주제와 수행 연구과제입니다." en="Research themes and funded research projects." /></p>
+  <h2><T ko="연구 주제" en="research themes" /></h2>
+  <div class="rts">
+    {profile.themes.map((t, i) => (
+      <section class="rt">
+        <div class="rt-n">{String(i + 1).padStart(2, "0")}</div>
+        <h3><T ko={t.ko} en={t.en} /></h3>
+        <p class="rt-d"><T ko={t.descKo} en={t.desc} /></p>
+        {t.projects.length > 0 && <div class="rt-k"><T ko="관련 과제" en="Projects" /></div>}
+        {t.projects.length > 0 && <ul class="rt-pj">{t.projects.map(proj).filter(Boolean).map((p) => <li><span class={`role ${p.role === "RA" ? "ra" : ""}`}><T ko={p.role === "PI" ? "연구책임자" : "참여연구원"} en={p.role} /></span><T ko={p.titleKo || p.title} en={p.title || p.titleKo} /> <span class="rt-y">({short(p)})</span></li>)}</ul>}
+        <div class="rt-k"><T ko="대표 논문" en="Selected papers" /></div>
+        <ul class="rt-pp">{t.papers.map(paper).filter(Boolean).map((p) => <li><a href={plink(p)} target="_blank" rel="noopener">{p.title}</a> <span class="rt-y">{p.abbr} {p.year}</span></li>)}</ul>
+      </section>
+    ))}
+  </div>
   <h2><T ko="연구과제" en="research projects" /></h2>
   <div class="cv"><ul>
     {projects.map((p) => (

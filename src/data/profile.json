@@ -18,20 +18,83 @@
       "en": "Structural Optimization"
     },
     {
-      "ko": "양자 기반 알고리즘",
+      "ko": "양자 영감 알고리즘",
       "en": "Quantum-inspired Algorithms"
     },
     {
-      "ko": "인공지능·머신러닝",
-      "en": "AI & Machine Learning"
+      "ko": "물리정보 인공지능",
+      "en": "Physics-informed AI"
     },
     {
-      "ko": "지진 응답 예측",
-      "en": "Seismic Response Prediction"
+      "ko": "구조 헬스모니터링",
+      "en": "Structural Health Monitoring"
     },
     {
-      "ko": "목재·강재 하이브리드 구조",
-      "en": "Timber–Steel Hybrid Structures"
+      "ko": "대공간·가변형상 구조",
+      "en": "Large-span & Variable-geometry Structures"
+    }
+  ],
+  "themes": [
+    {
+      "ko": "양자 영감 최적화와 구조 최적설계",
+      "en": "Quantum-inspired Optimization & Structural Design",
+      "descKo": "큐비트의 중첩과 확률 정보를 메타휴리스틱에 접목한 양자 영감 알고리즘(Q-HS, QCS, PS-QDE)을 개발하고, 이를 트러스·돔 구조물의 최소중량 설계와 위상 최적화, RC 골조의 다목적 최적설계, 내재탄소 최소화 설계에 적용합니다.",
+      "desc": "We develop quantum-inspired metaheuristics (Q-HS, QCS, PS-QDE) that bring qubit superposition and probability information into optimization, and apply them to minimum-weight and topology design of trusses and domes, multi-objective design of RC frames, and embodied-carbon minimization.",
+      "projects": [
+        "트러스 및 돔 구조물의 최적 설계"
+      ],
+      "papers": [
+        "Size and Topology Optimization of Truss",
+        "Weight Optimization of Discrete Truss",
+        "Development of Crow Search Algorithm Using",
+        "Improved Convergence Performance",
+        "Practical multi-objective"
+      ]
+    },
+    {
+      "ko": "물리정보 AI 기반 지진응답 예측과 구조 헬스모니터링",
+      "en": "Physics-informed AI for Seismic Response & Structural Health Monitoring",
+      "descKo": "그래프 신경망(GNN), 물리정보 신경망(PINN), 양자 회로 기반 신경망을 활용해 지진 시 구조물의 응답과 손상을 예측하고 불확실성을 정량화합니다. 나아가 센서 응답으로부터 손상을 역추정하는 실시간 구조 헬스모니터링 시스템으로 확장합니다.",
+      "desc": "Using graph neural networks, physics-informed neural networks and quantum-circuit-enhanced networks, we predict seismic response and damage of structures and quantify their uncertainty, and extend this to real-time structural health monitoring that back-estimates damage from sensor data.",
+      "projects": [
+        "실시간 구조물 헬스모니터링"
+      ],
+      "papers": [
+        "Seismic response prediction of reinforced",
+        "Parameterized quantum circuit",
+        "Performance Improvement of Seismic Response",
+        "Spatially-Adaptive"
+      ]
+    },
+    {
+      "ko": "대공간·가변형상 구조",
+      "en": "Large-span & Variable-geometry Structures",
+      "descKo": "개폐식·전개식 대공간 구조물의 구동 시스템과 변위 제어, 목재-강재 하이브리드 구조의 형태 탐색과 응력 제어, 200m급 목구조 대공간 건축 기술을 연구합니다. 쉘형 트러스의 동적 좌굴 등 구조 안정성 연구가 그 바탕입니다.",
+      "desc": "We study drive systems and displacement control of retractable and deployable large-span structures, form-finding and stress control of timber–steel hybrid structures, and 200m-scale timber large-space buildings, building on our work on structural stability such as dynamic buckling of shell-type trusses.",
+      "projects": [
+        "200m급 목구조 대공간 건축물 건설 기술 개발",
+        "목강 하이브리드",
+        "개폐/전개식",
+        "구동시스템 및 시공기술"
+      ],
+      "papers": [
+        "재료 불확실성을 고려한",
+        "목재-강재 하이브리드 트러스 구조의 내재탄소",
+        "케이블 기반 개폐 막 지붕의 오픈형",
+        "얕은 쉘형"
+      ]
+    },
+    {
+      "ko": "건설재료의 데이터 기반 성능 예측",
+      "en": "Data-driven Prediction of Construction Materials",
+      "descKo": "머신러닝으로 콘크리트와 모르타르의 압축강도를 예측하고, 혼화재 특성의 표현 방법과 하이퍼파라미터 튜닝이 예측 성능에 미치는 영향을 분석합니다. 보고된 예측 성능과 실제 성능 사이의 차이처럼 데이터 기반 연구의 신뢰성 문제도 다룹니다.",
+      "desc": "We predict the compressive strength of concrete and mortar with machine learning, analyze how featurization of supplementary materials and hyperparameter tuning affect accuracy, and examine the reliability of data-driven studies, such as gaps between reported and actual performance.",
+      "projects": [],
+      "papers": [
+        "Discrepancies Between",
+        "Featurization strategies",
+        "Comparative Study on Hyperparameter"
+      ]
     }
   ]
 }
