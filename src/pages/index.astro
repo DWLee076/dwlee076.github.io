@@ -16,7 +16,7 @@ const stats = [
   ["SCIE", "SCIE", n((p) => /SCIE/.test(p.index || ""))],
   ["국내 학술지", "Domestic J.", n((p) => p.type === "dj")],
   ["학술대회", "Conferences", n((p) => p.type === "ic" || p.type === "dc")],
-  ["특허", "Patents", n((p) => p.type === "pat")],
+  ["특허 등록", "Patents Granted", n((p) => p.type === "pat" && /등록/.test(p.abbr || ""))],
 ];
 ---
 <Base active="about" home>
