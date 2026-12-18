@@ -2,6 +2,17 @@
   {
     "type": "ij",
     "year": 2026,
+    "date": "2026-12",
+    "abbr": "CACAIE",
+    "index": "SCIE",
+    "authors": "Lee, D., Lee, S., Kusunoki, K., & So, J.",
+    "title": "Calibrated uncertainty quantification for quantum-enhanced graph neural networks: Conformal wrapping and risk-weighted decision support for seismic damage assessment of RC frames",
+    "venue": "Computer-Aided Civil and Infrastructure Engineering, 53, 100294",
+    "doi": "10.1016/j.cacaie.2026.100294"
+  },
+  {
+    "type": "ij",
+    "year": 2026,
     "date": "2026-09-21",
     "abbr": "IJCSM",
     "index": "SCIE",
